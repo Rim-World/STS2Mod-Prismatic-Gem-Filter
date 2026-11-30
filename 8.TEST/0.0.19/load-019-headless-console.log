@@ -3024,3 +3024,8 @@ LoadoutPanelRoot has been initialized. Attaching to overlay layer.
 [INFO] Preloading 'Loadout select screen startup catalogs' Complete: assets=782 time_elapsed=617ms
 [INFO] [Loadout] Select screen 'startup catalogs' threaded resource preload complete: assets=782, elapsed=618ms, success=True.
 [INFO] [Loadout] Startup shared resource loading: 619.0ms.
+[AncientWaifus Mod] TextureRect 배경 씬 감지! 울트라와이드 보정 적용 시도...
+[AncientWaifus Mod] 자동 등록됨: Touch_Box_Head, 매핑: Touch_Head, 뼈타겟: Head_Con, 단일(홀드): False, 시각적제한박스: False
+[AncientWaifus Mod] 자동 등록됨: Touch_Box_Rod, 매핑: Touch_Rod, 뼈타겟: , 단일(홀드): False, 시각적제한박스: False
+[AncientWaifus Mod] 자동 등록됨: Touch_Box_Look, 매핑: Touch_Look, 뼈타겟: Head_Con, 단일(홀드): False, 시각적제한박스: False
+[AncientWaifus Mod] 절대 방어 LayoutEnforcer 부착 완료 (UI 증발 없이 버그 완벽 차단)
