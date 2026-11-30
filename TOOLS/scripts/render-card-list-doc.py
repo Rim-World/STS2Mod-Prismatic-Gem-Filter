@@ -27,7 +27,7 @@ OUTPUT = ROOT / "3.DOCS" / "024-T-卡牌过滤名单.md"
 EXCLUSION = ROOT / "9.SRC" / "src" / "ExclusionTable.cs"
 
 DOC_DATE = "2026-12-01"
-VERSION = "0.0.17"
+VERSION = "0.0.19"
 
 # 分组标识、中文界面名、判据、默认值。成员与张数从 CSV 读。
 GROUPS = OrderedDict([
@@ -36,6 +36,7 @@ GROUPS = OrderedDict([
     ("summon", ("召唤牌", "`SummonVar`", "亡灵契约师")),
     ("doom", ("灾厄牌", "`DoomPower`", "亡灵契约师")),
     ("soul", ("灵魂牌", "源码引用 `Soul`", "亡灵契约师")),
+    ("ethereal", ("虚无牌", "类名枚举：与虚无牌互动", "亡灵契约师")),
     ("orb", ("充能球牌", "引用 `OrbCmd`", "故障机器人")),
     ("focus", ("集中牌", "`FocusPower`", "故障机器人")),
     ("sly", ("奇巧牌", "`CardKeyword.Sly`", "静默猎手")),
@@ -56,6 +57,7 @@ CSV_GROUP_TO_ID = {
     "召唤牌": "summon",
     "灾厄牌": "doom",
     "灵魂牌": "soul",
+    "虚无牌": "ethereal",
     "球牌（含激发、球位）": "orb",
     "集中牌": "focus",
     "箭矢牌": "arrow",
@@ -76,6 +78,7 @@ DESCRIPTIONS = {
     "summon": "召唤或强化奥斯提",
     "doom": "施加或消耗灾厄",
     "soul": "生成或利用灵魂",
+    "ethereal": "与虚无牌互动",
     "orb": "生成、激发充能球，或增加栏位",
     "focus": "获得或施加集中",
     "sly": "带奇巧关键字",
@@ -324,6 +327,7 @@ def build():
         "- 0.0.12：暴涨移回充能球组；豁免改为按卡牌记录。",
         "- 0.0.15：新增灵魂牌组；彼岸一瞥与灵魂绑定加入多人组；守墓人、捕捉灵魂、降灵默认豁免。",
         "- 0.0.17：箭矢牌改为默认勾选；刻薄加入默认豁免。",
+        "- 0.0.19：新增虚无牌组 6 张，默认勾选、无默认豁免；默认池 157。",
     ]
     return "\n".join(lines) + "\n"
 
