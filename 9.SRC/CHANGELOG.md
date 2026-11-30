@@ -4,6 +4,28 @@
 
 ## [Unreleased]
 
+## [0.0.19] - 2026-12-01
+
+### Added
+
+- 新增「虚无牌」分组，默认勾选，固定 6 张：刺破帷幕（`VEILPIERCER`）、亡魂牵引（`PULL_FROM_BELOW`）、书页风暴（`PAGESTORM`）、灰烬之灵（`SPIRIT_OF_ASH`）、女妖之嚎（`BANSHEES_CRY`）、幻景（`EIDOLON`）。组内无默认豁免；非亡灵契约师时进入过滤池，亡灵契约师时按本职业卡池门控保留。
+- 新增独立 `PrismaticGemFilter.pck`，在游戏自带 Mod 信息页显示 1∶1 封面；`mod_manifest.json` 的 `has_pck` 改为 `true`。封面资源路径为 `res://PrismaticGemFilter/mod_image.png`。
+- 新增 ADR-018 与 022-S 施工计划，更新 PRD、SPEC、SDD、README 与版本日志。
+
+### Changed
+
+- 分组总数由 17 增至 18，默认勾选由 14 项增至 15 项；0.114 可见 18 组，0.111 可见 14 组。
+- 默认过滤池由 151 张增至 157 张；0.111 可见池由 116 张增至 122 张。设置架构版本仍为 8。
+- 项目版本、程序集版本与清单版本升到 0.0.19。
+- 移除 RitsuLib 设置页的封面展示代码、嵌入封面资源与相关文案。封面只放在游戏 Mod 信息页。
+
+### Notes
+
+- 数据级：18 组、15 个默认启用、0.114 可见 18 组、0.111 可见 14 组；虚无牌组 6 张顺序正确并默认全部在池中；默认池 157。
+- 0.114.0 铁甲战士场景：`candidates=514 removed=145 kept=369`，较 0.0.18 的 `removed=139` 多 6 张。
+- PCK 资源加载：`LOAD_PACK=true`、`EXISTS=true`、`TEX=true`、`SIZE=(1200.0, 1200.0)`；0.114.0 无头日志加载 `PrismaticGemFilter.pck`。
+- 游戏 Mod 信息页封面目视、0.111.1 本轮加载与亡灵契约师本职业门控场景未验证。
+
 ## [0.0.18] - 2026-12-01
 
 ### Changed

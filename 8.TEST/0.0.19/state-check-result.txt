@@ -1,0 +1,21 @@
+  正在确定要还原的项目…
+  所有项目均是最新的，无法还原。
+  state-check -> C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.19\state-check\bin\Debug\net9.0\state-check.dll
+SentryGodotInitializer: Sentry GDExtension not loaded in this process; skipping. If you see this in a running game (not during project export or IDE script analysis), check Godot's log for extension load failures.
+PASS group count 18
+PASS default groups 18
+PASS default enabled 15
+PASS default 114 visible 18
+PASS default 111 visible 14
+PASS ethereal section necrobinder
+PASS ethereal explicit
+PASS ethereal default enabled
+PASS ethereal member order
+PASS ethereal visible 0.111
+PASS ethereal all default excluded
+PASS default pool 157
+PASS pool 114 has six
+PASS pool 111 has six
+PASS missing group key defaults true
+failures=0
+EXIT=0

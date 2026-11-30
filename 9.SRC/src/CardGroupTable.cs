@@ -78,6 +78,14 @@ internal static class CardGroupTable
         ("soul", "SEVERANCE", "NecrobinderCardPool"),
         ("soul", "SOUL_STORM", "NecrobinderCardPool"),
 
+        // ethereal：6 张
+        ("ethereal", "VEILPIERCER", "NecrobinderCardPool"),
+        ("ethereal", "PULL_FROM_BELOW", "NecrobinderCardPool"),
+        ("ethereal", "PAGESTORM", "NecrobinderCardPool"),
+        ("ethereal", "SPIRIT_OF_ASH", "NecrobinderCardPool"),
+        ("ethereal", "BANSHEES_CRY", "NecrobinderCardPool"),
+        ("ethereal", "EIDOLON", "NecrobinderCardPool"),
+
         // orb：25 张
         ("orb", "BALL_LIGHTNING", "DefectCardPool"),
         ("orb", "BULK_UP", "DefectCardPool"),

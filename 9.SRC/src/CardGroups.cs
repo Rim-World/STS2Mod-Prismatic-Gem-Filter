@@ -32,8 +32,8 @@ internal sealed record CardGroup(
     string[] Members);
 
 /// <summary>
-///     17 个分组开关的静态定义。成员来自 <see cref="CardGroupTable" />，该表由名单 CSV 生成。
-///     <para>默认值依据 SP-012：14 项勾选、3 项不勾。0.111 上愚者相关的组会被隐藏，见 SP-030。</para>
+///     18 个分组开关的静态定义。成员来自 <see cref="CardGroupTable" />，该表由名单 CSV 生成。
+///     <para>默认值依据 SP-012：15 项勾选、3 项不勾。0.111 上愚者相关的组会被隐藏，见 SP-030。</para>
 /// </summary>
 internal static class CardGroups
 {
@@ -73,6 +73,7 @@ internal static class CardGroups
             ("summon", "necrobinder", GroupKind.Marker, true, false),
             ("doom", "necrobinder", GroupKind.Marker, true, false),
             ("soul", "necrobinder", GroupKind.Explicit, true, false),
+            ("ethereal", "necrobinder", GroupKind.Explicit, true, false),
             ("orb", "defect", GroupKind.Marker, true, false),
             ("focus", "defect", GroupKind.Marker, true, false),
             ("sly", "silent", GroupKind.Marker, true, false),

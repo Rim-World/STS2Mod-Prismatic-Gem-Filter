@@ -12,6 +12,8 @@ Slay the Spire 2 模组。玩家持有遗物「棱彩宝石」时，按玩家勾
 
 ## 状态
 
+0.0.19 新增默认勾选的「虚无牌」组，固定 6 张；玩家不是亡灵契约师时按普通组过滤，本职业卡池门控保证亡灵契约师本人不被排除。新增独立 `PrismaticGemFilter.pck`，在游戏自带的 Mod 信息页显示 1∶1 封面；封面不再放进 RitsuLib 设置页。设置架构版本仍为 8，旧档缺 `ethereal` 键时按默认勾选处理。
+
 0.0.18 把「过滤时机」说明改为「不确定就保持默认。切换模式会让万花筒、海玻璃等卡牌奖励也进入过滤。」，并删除 0.0.17 中关于无色牌「飞溅」的错误提示；简体、繁体、英文三份文案同步。设置架构版本仍为 8，过滤行为未变。
 
 0.0.17 把「箭矢牌」改为默认勾选，把「刻薄」加入默认豁免；设置页「过滤时机」说明加入无色牌「飞溅」的提示（0.0.18 已删除）；作者信息改为两行。设置架构版本升到 8，旧档首次启动重置。
@@ -54,7 +56,7 @@ Slay the Spire 2 模组。玩家持有遗物「棱彩宝石」时，按玩家勾
 dotnet build PrismaticGemFilter.csproj -c Release
 ```
 
-构建完成后自动把 `PrismaticGemFilter.dll` 与 `mod_manifest.json` 复制到游戏目录的 `mods/PrismaticGemFilter/`。
+构建完成后自动把 `PrismaticGemFilter.dll`、`mod_manifest.json` 与 `PrismaticGemFilter.pck` 复制到游戏目录的 `mods/PrismaticGemFilter/`。PCK 只承载 Mod 信息页的 `PrismaticGemFilter/mod_image.png` 及其导入资源；它不是可选的散装图片。
 
 本机路径写在 csproj 里，换机器时覆盖即可：
 
@@ -79,7 +81,7 @@ dotnet build PrismaticGemFilter.csproj -c Release "/p:Sts2Dir=D:\Steam\steamapps
 | `src/Plugin.cs` | 模组入口 |
 | `src/CardFilter.cs` | 判定规则，纯函数 |
 | `src/CardCreationPatch.cs` | 候选牌枚举处的后置补丁，含成员自检 |
-| `src/CardGroups.cs` | 17 个分组的定义与界面分节顺序 |
+| `src/CardGroups.cs` | 18 个分组的定义与界面分节顺序 |
 | `src/CardGroupTable.cs` | 分组与卡牌标识的对照表，由脚本生成，不要手改 |
 | `src/ExclusionTable.cs` | 默认豁免与默认过滤池：默认开启分组成员并集减显式默认豁免 |
 | `src/FilterState.cs` | 分组开关、全局豁免、实际池构建与张数统计 |
@@ -90,6 +92,7 @@ dotnet build PrismaticGemFilter.csproj -c Release "/p:Sts2Dir=D:\Steam\steamapps
 | `src/ModSettings.cs` | 设置模型、绑定、设置页与持久化 |
 | `localization/*.json` | 三份界面文案，作为嵌入资源打进 DLL |
 | `mod_manifest.json` | 模组清单 |
+| `PrismaticGemFilter.pck` | 游戏 Mod 信息页封面 PCK；内含 `PrismaticGemFilter/mod_image.png`、`.import` 与 `.ctex` |
 
 ## 设置
 
@@ -108,7 +111,7 @@ dotnet build PrismaticGemFilter.csproj -c Release "/p:Sts2Dir=D:\Steam\steamapps
 
 「铁甲战士牌」组在 0.0.16 成立，固定 12 张，默认勾选，没有默认豁免。玩家不是铁甲战士时，这 12 张不进入战斗奖励候选；玩家是铁甲战士时，它们属于本职业卡池，不因本组被排除。
 
-0.111 没有愚者角色。设置页在该版本上隐藏愚者分节与「箭矢牌」「扎穿牌」「悲伤相关牌」「现版本有 bug 的牌」四个空组；「其他」分节因唯一分组被隐藏而一并隐藏；「多人专属牌」只显示 11 张，其余 13 个分组照常显示。判定按游戏程序集里有没有 `FoolCardPool` 类型，见 `4.ADR/013-设置项按游戏版本显隐.md`。
+0.111 没有愚者角色。设置页在该版本上隐藏愚者分节与「箭矢牌」「扎穿牌」「悲伤相关牌」「现版本有 bug 的牌」四个空组；「其他」分节因唯一分组被隐藏而一并隐藏；「多人专属牌」只显示 11 张，其余 14 个分组照常显示。判定按游戏程序集里有没有 `FoolCardPool` 类型，见 `4.ADR/013-设置项按游戏版本显隐.md`。
 
 「现版本有 bug 的牌」组在 0.0.7 成立，成员是「遮天蔽日」。这张牌的效果从玩者职业卡池里筛射箭牌，别的职业拿到后效果异常。玩者自己是愚者时，这张牌在其职业卡池内，开关勾不勾都保留。
 

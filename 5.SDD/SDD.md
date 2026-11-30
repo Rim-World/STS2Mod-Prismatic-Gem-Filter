@@ -2,8 +2,8 @@
 
 ## 状态
 
-- 项目版本：0.0.18
-- 代码状态：`9.SRC` 已实现 17 个分组开关（0.111 上可见 13 个）、总开关、独立的分组开关与全局豁免名单、按两者重算的实际过滤池、设置页、界面本地化、配置重置与按游戏版本能力显隐。
+- 项目版本：0.0.19
+- 代码状态：`9.SRC` 已实现 18 个分组开关（0.111 上可见 14 个）、总开关、独立的分组开关与全局豁免名单、按两者重算的实际过滤池、设置页、界面本地化、配置重置与按游戏版本能力显隐。
 - 说明：SDD 的每条设计描述都对应一个源码符号。未实现的组件只登记职责，标注「未建立」。
 
 ## 上下文与范围
@@ -22,7 +22,7 @@
 | 入口 | `src/Plugin.cs` 的 `Plugin.Initialize` | 建日志、注册程序集、注册设置、注册补丁；补丁应用失败时停用本模组 | 不实现过滤判定，不读写存档 |
 | 拦截层 | `src/CardCreationPatch.cs` 的 `CardCreationPatch.Postfix` | 在 `GetPossibleCards` 之后介入，按总开关与判定模式决定是否继续，取候选、调判定、写回结果、打日志、异常兜底 | 不解释开关含义，不做逐张判定，不建索引 |
 | 判定规则 | `src/CardFilter.cs` 的 `CardFilter.Apply` | 逐张判定保留或排除，输出统计 | 不接触游戏对象以外的状态，不读玩家遗物，不读设置，不消耗随机数 |
-| 分组定义 | `src/CardGroups.cs` 的 `CardGroups.All` 与 `CardGroups.Visible`，数据来自 `src/CardGroupTable.cs` | 登记 17 个分组的标识、所属分节、判定方式、默认勾选状态、是否多人专属与成员；按当前游戏版本剔除愚者卡池成员，另维护可见分组与界面分节顺序 `Sections` | 不保存勾选状态，不建索引，不探测版本 |
+| 分组定义 | `src/CardGroups.cs` 的 `CardGroups.All` 与 `CardGroups.Visible`，数据来自 `src/CardGroupTable.cs` | 登记 18 个分组的标识、所属分节、判定方式、默认勾选状态、是否多人专属与成员；按当前游戏版本剔除愚者卡池成员，另维护可见分组与界面分节顺序 `Sections` | 不保存勾选状态，不建索引，不探测版本 |
 | 固定表 | `src/ExclusionTable.cs` | 提供 14 张显式默认豁免与默认组开关下的初始过滤池；初始池按默认开启分组的成员并集减去显式默认豁免，按全表行计算，含当前版本隐藏的愚者卡 | 不判断卡池归属，不读用户设置，不参与运行期判定 |
 | 状态代数 | `src/FilterState.cs` | 分组开关读写、全局豁免读写、实际过滤池构建与张数统计；分组与豁免互不写入 | 不读写存档，不接触 `CardModel` |
 | 过滤池 | `src/FilterIndex.cs` 的 `FilterIndex.Get` | 遍历当前版本可见且已开启的分组，把未豁免成员加入池；设置变过则重建 | 不逐张判定，不接触 `CardModel` |
@@ -53,7 +53,7 @@
 | `Groups` | `Dictionary<string,bool>?` | 每组开关；缺键取分组默认值 |
 | `Exemptions` | `List<string>?` | 全局豁免名单；缺省取 14 张默认豁免 |
 
-`null` 表示玩家从未改过。默认 `Groups` 为 17 个分组按 `DefaultEnabled` 填满；默认 `Exemptions` 为 SP-021 的 14 张牌。默认实际池为默认开启分组成员并集减默认豁免，共 151 张。默认池按 `CardGroupTable.Rows` 全表与 `CardGroups.All` 的默认值计算，含当前版本隐藏的愚者卡；0.111 可见部分为 116 张。
+`null` 表示玩家从未改过。默认 `Groups` 为 18 个分组按 `DefaultEnabled` 填满；默认 `Exemptions` 为 SP-021 的 14 张牌。默认实际池为默认开启分组成员并集减默认豁免，共 157 张。默认池按 `CardGroupTable.Rows` 全表与 `CardGroups.All` 的默认值计算，含当前版本隐藏的愚者卡；0.111 可见部分为 122 张。
 
 分组开关独立落盘。它只决定该组是否向实际池贡献牌，不修改 `Exemptions`。单卡开关只读写 `Exemptions`，不修改 `Groups`。实际池由 `FilterState.BuildPool` 从两者重算，不落盘。规则见 SP-031 至 SP-039，取舍见 [ADR-016](../4.ADR/016-分组开关与卡牌豁免分层.md)。
 
@@ -73,7 +73,7 @@
 
 `Sections` 的顺序就是设置页分节的顺序。前六节对应职业（`ironclad`、`necrobinder`、`defect`、`silent`、`regent`、`fool`），第七节 `cross` 是跨职业，第八节 `other` 收纳不按职业归类的组。0.0.7 之前该数组叫 `Characters`，字段叫 `Character`；改名原因是第 14 组不属于任何职业。文案键 `pgf.char.<分节>` 与 `pgf.section.<分节>` 未改名。
 
-`CardGroups.Build(bool hasFool)` 在建表时按卡池过滤成员：`hasFool` 为假时剔除所有 `CardGroupTable` 里 `Pool == "FoolCardPool"` 的行。`All` 保留 17 个组用于默认值与绑定标识，`Visible` 只保留 `Members.Length > 0` 的组用于设置页与过滤池。0.111 的 `Visible` 为 13 组，「多人专属牌」由 12 张降为 11 张；0.114 为 17 组。规则见 SP-030，取舍见 [ADR-013](../4.ADR/013-设置项按游戏版本显隐.md)。
+`CardGroups.Build(bool hasFool)` 在建表时按卡池过滤成员：`hasFool` 为假时剔除所有 `CardGroupTable` 里 `Pool == "FoolCardPool"` 的行。`All` 保留 18 个组用于默认值与绑定标识，`Visible` 只保留 `Members.Length > 0` 的组用于设置页与过滤池。0.111 的 `Visible` 为 14 组，「多人专属牌」由 12 张降为 11 张；0.114 为 18 组。规则见 SP-030，取舍见 [ADR-013](../4.ADR/013-设置项按游戏版本显隐.md)。
 
 `GameFeatures.HasFool` 先查 `typeof(CardModel).Assembly.GetType("MegaCrit.Sts2.Core.Models.CardPools.FoolCardPool")`。类型探测抛异常时退回 `ReleaseInfoManager.Instance.SemVer`，`Major > 0` 或 `Minor >= 113` 视为真；两条都失败时返回 `true`。这样 0.111 不加载 Godot 文件接口也能判定。`Minor >= 113` 是 0.113 时代的后备阈值；0.113.1 已停支持，该阈值仍覆盖 0.114 及以后版本。限制：`GetType` 返回 `null` 时不走版本号兜底，直接返回假；未来类型改名会被误判为无愚者。见「偏差与限制」。
 
@@ -89,12 +89,12 @@
 - `CountExempt`：本组有多少成员被全局豁免。
 - `SetExempt`：单卡加入或移出豁免名单，返回排序去重的新列表。
 - `IsGroupEnabled`：分组是否开启；缺键时取 `DefaultEnabled`。
-- `DefaultGroups`：17 个分组的默认开关字典。
+- `DefaultGroups`：18 个分组的默认开关字典。
 - `SetGroupEnabled`：改写一个分组开关，返回完整的新字典。
 - `BuildPool`：由已开启组与全局豁免重算实际过滤池。
 - `CountInPool`：给定成员集合里有多少张在池中。
 
-`ExclusionTable.ExplicitExemptionKeys` 是 14 张显式默认豁免：精神过载、血肉戏法、洁净、唤起、聚变、暴涨、大爆炸、汇流、超能光束、活跃气氛、刻薄、守墓人、捕捉灵魂、降灵。`DefaultExcludedKeys` 是默认组开关下的初始池，共 151 张。见 SP-021 与 SP-041。
+`ExclusionTable.ExplicitExemptionKeys` 是 14 张显式默认豁免：精神过载、血肉戏法、洁净、唤起、聚变、暴涨、大爆炸、汇流、超能光束、活跃气氛、刻薄、守墓人、捕捉灵魂、降灵。`DefaultExcludedKeys` 是默认组开关下的初始池，共 157 张。见 SP-021 与 SP-041。
 
 `BIG_BANG` 与 `THE_SMITH` 同属铸造与辉星，`DIRGE` 同属召唤与灵魂。三者在 `Exemptions` 中各只有一条状态；任一页改动后，另一页读同一条。分组开关关闭其中一组时，只要另一组仍开启且该卡未豁免，它仍进入实际池。
 
@@ -102,7 +102,7 @@
 
 `CardGroupTable` 存的是 `ModelId.Entry` 字符串，不是完整 `ModelId`。理由：`Entry` 等于卡牌类名转大写蛇形（`StringHelper.Slugify`），与类别 slug 的写法无关；判定时读 `card.Id.Entry`，不拼接字符串，不产生分配。
 
-该表由 `TOOLS/scripts/build-card-group-table.py` 从 `3.DOCS/024-卡牌名单/` 的 CSV 生成，204 行、去重 201 张、17 个分组。脚本在参考库存在时跑四道核对：卡名存在性、稀有度不在禁止集合、多人限定卡只在多人卡牌组、跨组重复只有双组卡；不过则以非零码退出、不写盘。参考库缺失时脚本只提示，跳过依赖反编译的核验并继续写盘；这是当前限制，见偏差与 `6.SPEC` 的 SP-023。
+该表由 `TOOLS/scripts/build-card-group-table.py` 从 `3.DOCS/024-卡牌名单/` 的 CSV 生成，210 行、去重 207 张、18 个分组。脚本在参考库存在时跑四道核对：卡名存在性、稀有度不在禁止集合、多人限定卡只在多人卡牌组、跨组重复只有双组卡；不过则以非零码退出、不写盘。参考库缺失时脚本只提示，跳过依赖反编译的核验并继续写盘；这是当前限制，见偏差与 `6.SPEC` 的 SP-023。
 
 ### 池门控的数据来源
 
@@ -178,11 +178,12 @@ pool = ⋃ 当前版本可见且已开启的分组（成员） − 全局豁免
 |---|---|
 | 目标框架 | `net9.0` |
 | 程序集名 | `PrismaticGemFilter.dll`，必须与清单 `id` 相同 |
-| 清单 | `9.SRC/mod_manifest.json`，`has_pck` 为 false |
+| 清单 | `9.SRC/mod_manifest.json`，`has_pck` 为 true |
 | 嵌入资源 | `9.SRC/localization/{eng,zhs,zht}.json`，逻辑名 `PrismaticGemFilter.localization.<语言>.json` |
 | 编译期引用 | 游戏目录 `sts2.dll`、`0Harmony.dll`；创意工坊 RitsuLib 的 `compat/0.114.0/` 与 `shared/` |
 | 全部引用 | `Private=false`，不进产物 |
-| 部署 | 构建后复制 DLL 与清单到 `mods/PrismaticGemFilter/` |
+| 展示资源 | `9.SRC/PrismaticGemFilter.pck`，内含 `PrismaticGemFilter/mod_image.png`、`.import` 与 `.ctex` |
+| 部署 | 构建后复制 DLL、清单与 PCK 到 `mods/PrismaticGemFilter/` |
 | 版本一致性 | 构建前校验清单 `version` 与项目 `Version` 相同 |
 
 ## 需求追溯
@@ -215,6 +216,8 @@ pool = ⋃ 当前版本可见且已开启的分组（成员） − 全局豁免
 | RQ-024 | 状态代数、分组定义、固定表、设置模型、设置页、过滤池、本地化 |
 | RQ-025 | 分组定义、固定表、设置页、本地化、构建脚本 |
 | RQ-026 | 分组定义、固定表、设置页、本地化、构建脚本 |
+| RQ-027 | 资源与构建视图、`PrismaticGemFilter.pck` |
+| RQ-028 | 分组定义、固定表、设置页、本地化、过滤池 |
 
 ## 偏差与限制
 
@@ -226,7 +229,7 @@ pool = ⋃ 当前版本可见且已开启的分组（成员） − 全局豁免
 - 默认豁免清单是代码常量，与名单一样不随游戏版本变化。0.114.0 的稀有度与多人限制已核对，0.111.0 继续沿用同一名单规则，见 `3.DOCS/013-T`。
 - 分组开关是独立状态，不是单卡状态的聚合。关闭一组不修改该组单卡豁免，重新打开也不会清除原有的单卡调整。取舍见 [ADR-016](../4.ADR/016-分组开关与卡牌豁免分层.md)。
 - 分组说明主行的「本组过滤」只表示本组开关的贡献。组关闭时固定为 0；组内跨组牌可能仍被其他开启组过滤，必须看第二行。这个口径由 SP-035 与 SP-038 固定。
-- 0.111 的默认实际池为 116 张，0.114 为 151 张；`Groups` 保留 17 个分组的开关，`Exemptions` 保留 14 张默认豁免。0.113 自 2026-11-30 起不再支持。
+- 0.111 的默认实际池为 122 张，0.114 为 157 张；`Groups` 保留 18 个分组的开关，`Exemptions` 保留 14 张默认豁免。0.113 自 2026-11-30 起不再支持。
 - 设置层状态与实际发牌可能因总开关、判定模式、本职业卡池门控与空结果回退而不同。它们是作用域覆盖，不是第二份卡牌状态，见 [DOCS/021](../3.DOCS/021-R-隐式状态机审查.md) 的 S9。
 - `GameFeatures.HasFool` 的 `GetType` 返回 `null` 时直接返回假，不查版本号；未来 `FoolCardPool` 改名会把含愚者的版本误判为无愚者。确认方法：改名后启动并检查 `[compat] fool=` 行。修复方向：`null` 时也走 `SemVer` 兜底；本轮只登记，不改代码。
 - 模组自身的显示名与页面标题取自嵌入资源，不合并进游戏的本地化表。因此游戏模组列表里的名字仍是清单的 `name` 字段，与界面内标题可能不一致。
@@ -255,3 +258,5 @@ pool = ⋃ 当前版本可见且已开启的分组（成员） − 全局豁免
 | 2026-11-30 19:41 | 0.111.1 的 0.0.16 实机复测通过：`fool=False`、`groups=10/13`、`entries=166`、`filtered=116`、`pages=14`；57 次过滤、完整自动局 victory、退出码 0。设计未变 |
 | 2026-12-01 00:35 | 项目版本 0.0.17。`arrow` 改为默认勾选，`VITRIOL` 加入默认豁免；默认启用 14 组、默认豁免 14 张，0.114 默认池 151，0.111 可见池 116；架构版本升到 8。设置页过滤时机说明加入飞溅提示，作者改为两行。设计结构未变 |
 | 2026-12-01 04:46 | 文档同步。项目版本改为 0.0.18；补 0.0.18 的文案变更记录；设计与代码未变 |
+
+| 2026-12-01 06:51 | 项目版本 0.0.19。新增 `ethereal` 虚无牌组 6 张，默认勾选、无默认豁免；默认启用 15 组，默认池 157，0.111 可见池 122，分组 18、0.111 可见 14。新增独立 `PrismaticGemFilter.pck` 承载 Mod 信息页封面，`has_pck=true`；设置页封面方案移除。追溯表补 RQ-027、RQ-028 |

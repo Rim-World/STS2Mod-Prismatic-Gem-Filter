@@ -67,6 +67,7 @@ GROUP_IDS = {
     "召唤牌": "summon",
     "灾厄牌": "doom",
     "灵魂牌": "soul",
+    "虚无牌": "ethereal",
     "球牌（含激发、球位）": "orb",
     "集中牌": "focus",
     "箭矢牌": "arrow",
@@ -84,7 +85,7 @@ GROUP_IDS = {
 # 输出顺序。按职业排，便于设置页按职业分节。
 GROUP_ORDER = [
     "ironclad",
-    "osty", "summon", "doom", "soul",
+    "osty", "summon", "doom", "soul", "ethereal",
     "orb", "focus",
     "sly", "shiv", "poison",
     "forge", "star",

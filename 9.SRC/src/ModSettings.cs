@@ -146,7 +146,7 @@ internal static class ModSettings
                 }),
             static () => true);
 
-    /// <summary>分组开关的父绑定。缺省时取 17 个分组的默认值。</summary>
+    /// <summary>分组开关的父绑定。缺省时取 18 个分组的默认值。</summary>
     private static IModSettingsValueBinding<Dictionary<string, bool>> GroupsBinding { get; } =
         ModSettingsBindings.WithDefault(
             ModSettingsBindings.Global<SettingsModel, Dictionary<string, bool>>(
@@ -160,7 +160,7 @@ internal static class ModSettings
                 }),
             FilterState.DefaultGroups);
 
-    /// <summary>全局豁免名单的父绑定。缺省时取 SP-021 的 13 张默认豁免。</summary>
+    /// <summary>全局豁免名单的父绑定。缺省时取 SP-021 的 14 张默认豁免。</summary>
     private static IModSettingsValueBinding<List<string>> ExemptionsBinding { get; } =
         ModSettingsBindings.WithDefault(
             ModSettingsBindings.Global<SettingsModel, List<string>>(
