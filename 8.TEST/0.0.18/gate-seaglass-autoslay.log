@@ -1,0 +1,123 @@
+03:05:21.139 [INFO] [AutoSlay] Starting run with seed=GATE111SEAGLASS
+03:05:21.140 [INFO] [AutoSlay] Godot log: C:/Users/13167/AppData/Roaming/SlayTheSpire2\logs\godot.log
+03:05:21.147 [INFO] [AutoSlay] Action: Playing main menu
+03:05:21.149 [INFO] [AutoSlay] Action: Abandoning existing run
+03:05:23.322 [INFO] [AutoSlay] Action: Confirming abandon
+03:05:23.964 [INFO] [AutoSlay] Action: Clicking singleplayer
+03:05:24.803 [INFO] [AutoSlay] Action: Clicking standard run
+03:05:25.687 [INFO] [AutoSlay] Action: Selecting character: CHARACTER.IRONCLAD
+03:05:25.802 [INFO] [AutoSlay] Action: Confirming character
+03:05:26.197 [INFO] [AutoSlay] [Watchdog] No progress for 5.1s (last: Playing main menu)
+03:05:26.700 [INFO] [AutoSlay] [MemProfile] context=baseline | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=266.2MB(+0B) Objects=33279(+0) Resources=4786(+0) Nodes=10224(+0) Orphans=1083(+0) CachedAssets=589(+0) MissedCache=4(+0) RootSizeSignals=60(+0) GC0=522(+0) GC1=96(+0) GC2=10(+0)
+03:05:31.222 [INFO] [AutoSlay] [Watchdog] No progress for 10.1s (last: Playing main menu)
+03:05:33.099 [INFO] [AutoSlay] Entering Event room (Act 1, Floor 1)
+03:05:33.100 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act1:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=196.8MB(-69.4MB) Objects=41262(+7983) Resources=8588(+3802) Nodes=11599(+1375) Orphans=1085(+2) CachedAssets=722(+133) MissedCache=0(-4) RootSizeSignals=55(-5) GC0=552(+30) GC1=102(+6) GC2=13(+3)
+03:05:33.102 [INFO] [AutoSlay] Action: Waiting for event room
+03:05:33.463 [INFO] [AutoSlay] Detected Ancient event, clicking through dialogue
+03:05:33.463 [INFO] [AutoSlay] Ancient dialogue finished, 3 options available
+03:05:33.464 [INFO] [AutoSlay] Action: Selecting event option: NEOW (option: 羽翼之靴)
+03:05:34.192 [INFO] [AutoSlay] Action: Selecting event option: NEOW (option: 继续)
+03:05:34.405 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+03:05:34.405 [INFO] [AutoSlay] Action: Event room completed
+03:05:34.411 [INFO] [AutoSlay] Finished Event room
+03:05:34.917 [INFO] [AutoSlay] Map already open, no proceed needed
+03:05:34.918 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act1:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=194.5MB(-71.7MB) Objects=41567(+8288) Resources=8598(+3812) Nodes=11675(+1451) Orphans=1085(+2) CachedAssets=728(+139) MissedCache=2(-2) RootSizeSignals=56(-4) GC0=560(+38) GC1=105(+9) GC2=14(+4) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-2.3MB Objects=+305 Nodes=+76 Orphans=+0
+03:05:34.941 [INFO] [AutoSlay] Auto-selected 15 card(s) for selection prompt
+03:05:35.544 [INFO] [AutoSlay] Entering Event room (Act 1, Floor 1)
+03:05:35.544 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act1:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=191.7MB(-74.5MB) Objects=41664(+8385) Resources=8618(+3832) Nodes=12191(+1967) Orphans=575(-508) CachedAssets=728(+139) MissedCache=2(-2) RootSizeSignals=56(-4) GC0=561(+39) GC1=106(+10) GC2=14(+4) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-2.9MB Objects=+97 Nodes=+516 Orphans=-510
+03:05:35.544 [INFO] [AutoSlay] Action: Waiting for event room
+03:05:35.544 [INFO] [AutoSlay] Detected Ancient event, clicking through dialogue
+03:05:35.544 [INFO] [AutoSlay] Ancient dialogue finished, 1 options available
+03:05:35.545 [INFO] [AutoSlay] Action: Selecting event option: NEOW (option: 继续)
+03:05:36.035 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+03:05:36.035 [INFO] [AutoSlay] Action: Event room completed
+03:05:36.045 [INFO] [AutoSlay] Finished Event room
+03:05:36.557 [INFO] [AutoSlay] Map already open, no proceed needed
+03:05:36.558 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act1:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=194.3MB(-71.9MB) Objects=41734(+8455) Resources=8618(+3832) Nodes=12191(+1967) Orphans=575(-508) CachedAssets=729(+140) MissedCache=3(-1) RootSizeSignals=56(-4) GC0=567(+45) GC1=108(+12) GC2=14(+4) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+2.6MB Objects=+70 Nodes=+0 Orphans=+0
+03:05:36.559 [INFO] [AutoSlay] Handling screen: NMapScreen
+03:05:36.561 [INFO] [AutoSlay] Action: Selecting room at (1, 1)
+03:05:38.098 [INFO] [AutoSlay] Finished screen: NMapScreen
+03:05:38.098 [INFO] [AutoSlay] Entering Monster room (Act 1, Floor 2)
+03:05:38.098 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act1:F2 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=190.1MB(-76.1MB) Objects=42746(+9467) Resources=8706(+3920) Nodes=12737(+2513) Orphans=600(-483) CachedAssets=733(+144) MissedCache=0(-4) RootSizeSignals=60(+0) GC0=579(+57) GC1=118(+22) GC2=15(+5) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-4.2MB Objects=+1012 Nodes=+546 Orphans=+25
+03:05:38.100 [INFO] [AutoSlay] Action: Waiting for combat to start
+03:05:38.100 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+03:05:38.674 [INFO] [AutoSlay] Action: Turn 1: playing cards
+03:05:38.676 [INFO] [AutoSlay] Playing BASH
+03:05:39.076 [INFO] [AutoSlay] Playing DEFEND_IRONCLAD
+03:05:39.478 [INFO] [AutoSlay] Playing OFFERING
+03:05:40.252 [INFO] [AutoSlay] Playing HELLRAISER
+03:05:40.692 [INFO] [AutoSlay] Playing STRIKE_IRONCLAD
+03:05:41.034 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+03:05:41.433 [INFO] [AutoSlay] Playing INFERNO
+03:05:41.816 [INFO] [AutoSlay] Playing TRUE_GRIT
+03:05:42.216 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+03:05:43.128 [INFO] [AutoSlay] Action: Turn 2: playing cards
+03:05:43.129 [INFO] [AutoSlay] Playing RAGE
+03:05:43.533 [INFO] [AutoSlay] Playing DEFEND_IRONCLAD
+03:05:43.928 [INFO] [AutoSlay] Playing ONE_TWO_PUNCH
+03:05:44.329 [INFO] [AutoSlay] Playing TEAR_ASUNDER
+03:05:44.733 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+03:05:44.779 [INFO] [AutoSlay] Action: Combat finished
+03:05:44.789 [INFO] [AutoSlay] Finished Monster room
+03:05:44.790 [INFO] [AutoSlay] Action: Waiting for rewards screen
+03:05:45.089 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+03:05:45.089 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+03:05:45.706 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+03:05:46.510 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+03:05:46.510 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+03:05:46.627 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+03:05:47.045 [INFO] [AutoSlay] Action: Selecting card reward
+03:05:47.054 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+03:05:47.160 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+03:05:47.160 [INFO] [AutoSlay] Action: Clicking proceed
+03:05:47.277 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+03:05:47.294 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+03:05:47.294 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act1:F2 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=198.8MB(-67.4MB) Objects=43512(+10233) Resources=8721(+3935) Nodes=12078(+1854) Orphans=1027(-56) CachedAssets=745(+156) MissedCache=12(+8) RootSizeSignals=59(-1) GC0=693(+171) GC1=177(+81) GC2=15(+5) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+8.7MB Objects=+766 Nodes=-659 Orphans=+427
+03:05:47.294 [INFO] [AutoSlay] Handling screen: NMapScreen
+03:05:47.295 [INFO] [AutoSlay] Action: Selecting room at (2, 1)
+03:05:48.517 [INFO] [AutoSlay] Finished screen: NMapScreen
+03:05:48.517 [INFO] [AutoSlay] Entering Event room (Act 1, Floor 3)
+03:05:48.518 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act1:F3 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=189.6MB(-76.6MB) Objects=42502(+9223) Resources=8735(+3949) Nodes=11672(+1448) Orphans=1438(+355) CachedAssets=727(+138) MissedCache=0(-4) RootSizeSignals=59(-1) GC0=705(+183) GC1=186(+90) GC2=16(+6) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-9.2MB Objects=-1010 Nodes=-406 Orphans=+411
+03:05:48.518 [INFO] [AutoSlay] Action: Waiting for event room
+03:05:48.518 [INFO] [AutoSlay] Action: Selecting event option: BYRDONIS_NEST (option: 带走这颗蛋)
+03:05:49.118 [INFO] [AutoSlay] Action: Selecting event option: BYRDONIS_NEST (option: 继续)
+03:05:49.228 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+03:05:49.228 [INFO] [AutoSlay] Action: Event room completed
+03:05:49.247 [INFO] [AutoSlay] Finished Event room
+03:05:49.760 [INFO] [AutoSlay] Map already open, no proceed needed
+03:05:49.761 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act1:F3 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=191.3MB(-74.9MB) Objects=41576(+8297) Resources=8669(+3883) Nodes=11691(+1467) Orphans=1027(-56) CachedAssets=727(+138) MissedCache=0(-4) RootSizeSignals=55(-5) GC0=714(+192) GC1=192(+96) GC2=16(+6) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+1.7MB Objects=-926 Nodes=+19 Orphans=-411
+03:05:49.761 [INFO] [AutoSlay] Handling screen: NMapScreen
+03:05:49.762 [INFO] [AutoSlay] Action: Selecting room at (3, 0)
+03:05:50.715 [INFO] [AutoSlay] Finished screen: NMapScreen
+03:05:50.715 [INFO] [AutoSlay] Entering Event room (Act 1, Floor 4)
+03:05:50.715 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act1:F4 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=189.1MB(-77.1MB) Objects=41729(+8450) Resources=8665(+3879) Nodes=11695(+1471) Orphans=1057(-26) CachedAssets=726(+137) MissedCache=0(-4) RootSizeSignals=55(-5) GC0=725(+203) GC1=201(+105) GC2=17(+7) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-2.3MB Objects=+153 Nodes=+4 Orphans=+30
+03:05:50.715 [INFO] [AutoSlay] Action: Waiting for event room
+03:05:50.715 [INFO] [AutoSlay] Action: Selecting event option: SAPPHIRE_SEED (option: 种植培育)
+03:05:50.718 [INFO] [AutoSlay] Auto-selected 1 card(s) for selection prompt
+03:05:52.641 [INFO] [AutoSlay] Action: Selecting event option: SAPPHIRE_SEED (option: 继续)
+03:05:52.751 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+03:05:52.751 [INFO] [AutoSlay] Action: Event room completed
+03:05:52.768 [INFO] [AutoSlay] Finished Event room
+03:05:53.268 [INFO] [AutoSlay] Map already open, no proceed needed
+03:05:53.268 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act1:F4 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=191.3MB(-74.9MB) Objects=41657(+8378) Resources=8628(+3842) Nodes=11734(+1510) Orphans=993(-90) CachedAssets=728(+139) MissedCache=2(-2) RootSizeSignals=55(-5) GC0=734(+212) GC1=206(+110) GC2=17(+7) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+2.2MB Objects=-72 Nodes=+39 Orphans=-64
+03:05:53.268 [INFO] [AutoSlay] Handling screen: NMapScreen
+03:05:53.270 [INFO] [AutoSlay] Action: Selecting room at (4, 0)
+03:05:54.362 [INFO] [AutoSlay] Finished screen: NMapScreen
+03:05:54.362 [INFO] [AutoSlay] Entering Monster room (Act 1, Floor 5)
+03:05:54.362 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act1:F5 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=190.7MB(-75.5MB) Objects=42759(+9480) Resources=8699(+3913) Nodes=12250(+2026) Orphans=1025(-58) CachedAssets=735(+146) MissedCache=0(-4) RootSizeSignals=59(-1) GC0=746(+224) GC1=216(+120) GC2=18(+8) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-599KB Objects=+1102 Nodes=+516 Orphans=+32
+03:05:54.363 [INFO] [AutoSlay] Action: Waiting for combat to start
+03:05:54.363 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+03:05:54.911 [INFO] [AutoSlay] Action: Turn 1: playing cards
+03:05:54.912 [INFO] [AutoSlay] Playing ONE_TWO_PUNCH
+03:05:55.311 [INFO] [AutoSlay] Playing HELLRAISER
+03:05:55.694 [INFO] [AutoSlay] Playing DEFEND_IRONCLAD
+03:05:56.097 [INFO] [AutoSlay] Playing UPPERCUT
+03:05:56.511 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+03:05:57.374 [INFO] [AutoSlay] Action: Turn 2: playing cards
+03:05:57.374 [INFO] [AutoSlay] Playing INFERNO
+03:05:57.732 [INFO] [AutoSlay] Playing DEFEND_IRONCLAD
+03:05:58.133 [INFO] [AutoSlay] Playing STOKE
+03:05:58.583 [INFO] [AutoSlay] Playing CASCADE
+03:06:01.400 [INFO] [AutoSlay] Playing BLOODLETTING
+03:06:01.804 [INFO] [AutoSlay] Playing TEAR_ASUNDER
+03:06:02.200 [INFO] [AutoSlay] Action: No more playable cards, ending turn

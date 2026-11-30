@@ -1,0 +1,60 @@
+02:50:10.421 [INFO] [AutoSlay] Starting run with seed=GATE111LOST
+02:50:10.422 [INFO] [AutoSlay] Godot log: C:/Users/13167/AppData/Roaming/SlayTheSpire2\logs\godot.log
+02:50:10.431 [INFO] [AutoSlay] Action: Playing main menu
+02:50:10.433 [INFO] [AutoSlay] Action: Abandoning existing run
+02:50:12.073 [INFO] [AutoSlay] Action: Confirming abandon
+02:50:12.873 [INFO] [AutoSlay] Action: Clicking singleplayer
+02:50:13.358 [INFO] [AutoSlay] Action: Clicking standard run
+02:50:13.943 [INFO] [AutoSlay] Action: Selecting character: CHARACTER.NECROBINDER
+02:50:14.394 [INFO] [AutoSlay] Action: Confirming character
+02:50:15.157 [INFO] [AutoSlay] [MemProfile] context=baseline | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=238.6MB(+0B) Objects=33113(+0) Resources=4647(+0) Nodes=10248(+0) Orphans=1083(+0) CachedAssets=581(+0) MissedCache=5(+0) RootSizeSignals=60(+0) GC0=527(+0) GC1=101(+0) GC2=15(+0)
+02:50:15.477 [INFO] [AutoSlay] [Watchdog] No progress for 5.0s (last: Playing main menu)
+02:50:20.587 [INFO] [AutoSlay] [Watchdog] No progress for 10.2s (last: Playing main menu)
+02:50:21.504 [INFO] [AutoSlay] Entering Event room (Act 1, Floor 1)
+02:50:21.504 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act1:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=193.6MB(-45MB) Objects=40893(+7780) Resources=8253(+3606) Nodes=11595(+1347) Orphans=1085(+2) CachedAssets=723(+142) MissedCache=0(-5) RootSizeSignals=55(-5) GC0=555(+28) GC1=108(+7) GC2=19(+4)
+02:50:21.508 [INFO] [AutoSlay] Action: Waiting for event room
+02:50:22.015 [INFO] [AutoSlay] Detected Ancient event, clicking through dialogue
+02:50:22.016 [INFO] [AutoSlay] Ancient dialogue finished, 3 options available
+02:50:22.017 [INFO] [AutoSlay] Action: Selecting event option: NEOW (option: 营养牡蛎)
+02:50:22.245 [INFO] [AutoSlay] Action: Overlay screen opened during event, deferring to drain loop
+02:50:22.245 [INFO] [AutoSlay] Action: Event room completed
+02:50:22.246 [INFO] [AutoSlay] Finished Event room
+02:50:22.754 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+02:50:22.755 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+02:50:23.402 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+02:50:24.349 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+02:50:24.349 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+02:50:24.465 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+02:50:24.882 [INFO] [AutoSlay] Action: Selecting card reward
+02:50:24.918 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+02:50:25.035 [INFO] [AutoSlay] Action: Clicking event proceed option
+02:50:25.199 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act1:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=189.3MB(-49.3MB) Objects=41438(+8325) Resources=8264(+3617) Nodes=11729(+1481) Orphans=1051(-32) CachedAssets=729(+148) MissedCache=3(-2) RootSizeSignals=56(-4) GC0=582(+55) GC1=118(+17) GC2=20(+5) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-4.3MB Objects=+545 Nodes=+134 Orphans=-34
+02:50:25.200 [INFO] [AutoSlay] Handling screen: NMapScreen
+02:50:25.203 [INFO] [AutoSlay] Action: Selecting room at (1, 0)
+02:50:26.951 [INFO] [AutoSlay] Finished screen: NMapScreen
+02:50:26.951 [INFO] [AutoSlay] Entering Monster room (Act 1, Floor 2)
+02:50:26.952 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act1:F2 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=188.3MB(-50.3MB) Objects=42399(+9286) Resources=8345(+3698) Nodes=12247(+1999) Orphans=1113(+30) CachedAssets=734(+153) MissedCache=1(-4) RootSizeSignals=60(+0) GC0=593(+66) GC1=125(+24) GC2=21(+6) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-1004.9KB Objects=+961 Nodes=+518 Orphans=+62
+02:50:26.954 [INFO] [AutoSlay] Action: Waiting for combat to start
+02:50:26.955 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+02:50:27.515 [INFO] [AutoSlay] Action: Turn 1: playing cards
+02:50:27.516 [INFO] [AutoSlay] Action: Using 1 potion(s)
+02:50:27.516 [INFO] [AutoSlay] Using potion: ENERGY_POTION
+02:50:27.862 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+02:50:28.332 [INFO] [AutoSlay] Playing BODYGUARD
+02:50:28.734 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+02:50:29.131 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+02:50:29.537 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+02:50:29.953 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+02:50:30.635 [INFO] [AutoSlay] Action: Turn 2: playing cards
+02:50:30.636 [INFO] [AutoSlay] Playing HOLOGRAM
+02:50:30.911 [INFO] [AutoSlay] Auto-selected 1 card(s) for selection prompt
+02:50:31.168 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+02:50:31.584 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+02:50:31.987 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+02:50:32.385 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+02:50:32.785 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+02:50:33.184 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+02:50:33.870 [INFO] [AutoSlay] Action: Turn 3: playing cards
+02:50:33.870 [INFO] [AutoSlay] Playing UNLEASH
+02:50:34.269 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+02:50:34.668 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
