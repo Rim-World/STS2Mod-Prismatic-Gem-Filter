@@ -17,10 +17,10 @@ GATE_NO_GEM=1 SteamAppId=2868840 ./SlayTheSpire2.exe --headless --autoslay --see
 [filter] 0 条
 PRISMATIC_GEM 关键字 0 次
 候选探针:755 条
-- 6 条 count=86：Neow「万花筒」事件的跨职业单卡候选。
+- 6 条 count=86：涅奥「万花筒」事件的跨职业单卡候选。
 - 749 条 count=85：普通发牌候选，全部与本职业 85 张卡池逐卡相同。
 发牌探针:33 条
-- 6 条 count=1：Neow「万花筒」事件给出的跨职业单卡，CONQUEROR、WISP、SLICE、DEATHBRINGER、COLD_SNAP、SNAKEBITE。
+- 6 条 count=1：涅奥「万花筒」事件给出的跨职业单卡，CONQUEROR、WISP、SLICE、DEATHBRINGER、COLD_SNAP、SNAKEBITE。
 - 27 条 count=3：普通三选一奖励，共 81 张，全部属于本职业 85 张卡池。
 对局结束:
 [AutoSlay] Action: Victory! Run completed and returned to main menu
@@ -29,7 +29,7 @@ PRISMATIC_GEM 关键字 0 次
 退出码 0。
 
 说明:
-6 张跨职业牌来自 Neow「万花筒」事件，不是棱彩宝石，也不是本模组的过滤入口。
+6 张跨职业牌来自涅奥「万花筒」事件，不是棱彩宝石，也不是本模组的过滤入口。
 无宝石时本模组不添加、不修改任何候选牌，也不产生 [filter] 行。
 本次对照组证明「未持有棱彩宝石时不触发过滤」，不证明「与未安装模组逐卡相同」；后者没有单独跑无模组对局。
 证据:

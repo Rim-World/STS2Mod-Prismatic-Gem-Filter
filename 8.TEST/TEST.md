@@ -116,7 +116,7 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | 普通候选一致性 | 749 条 85 张集合逐卡相同 |
 | 发牌探针 | 33 条：6 条万花筒单卡，27 条普通三选一 |
 | 普通奖励 | 27 条三选一共 81 张，全部属于本职业 85 张卡池 |
-| 万花筒 | `CONQUEROR`、`WISP`、`SLICE`、`DEATHBRINGER`、`COLD_SNAP`、`SNAKEBITE`；来自 Neow 事件，不是棱彩宝石 |
+| 万花筒 | `CONQUEROR`、`WISP`、`SLICE`、`DEATHBRINGER`、`COLD_SNAP`、`SNAKEBITE`；来自涅奥事件，不是棱彩宝石 |
 | 结束 | `Victory!`，退出码 0 |
 
 万花筒的 6 张跨职业单卡不构成过滤证据。本组只证明无宝石时不触发过滤，不证明与未安装模组逐卡相同。
