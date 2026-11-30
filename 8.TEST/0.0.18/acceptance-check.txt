@@ -1,0 +1,32 @@
+PASS orrery exit => EXIT=0
+PASS lostcoffer exit => EXIT=0
+PASS glasseye exit => EXIT=0
+PASS prayer-2 exit => EXIT=0
+PASS white exit => EXIT=0
+PASS dream-2 exit => EXIT=0
+PASS hunt-2 exit => EXIT=0
+PASS crystal-3 exit => EXIT=0
+PASS trial exit => EXIT=0
+PASS shop exit => EXIT=0
+PASS event exit => EXIT=0
+PASS kaleido exit => EXIT=0
+PASS seaglass exit => EXIT=0
+PASS colorful exit => EXIT=0
+PASS character exit => EXIT=0
+PASS A7 orrery filters>=15 => 15
+PASS A7 lostcoffer filters>=3 => 3
+PASS A7 glasseye filters>=15 => 15
+PASS A7 prayer filters>=6 => 6
+PASS A7 white filters>=6 => 6
+PASS A7 dream filters>=3 => 6
+PASS A4-1 hunt filters>=6 => 9
+PASS A4-2 crystal filters>=9 => 12
+PASS A4-3 trial filters>=6 => 12
+PASS A5-6 character marker => present
+PASS A5-1 shop no filter marker => present
+PASS A5-2 event reward => present
+PASS A5-3 kaleido probes => 42
+PASS A5-4 seaglass probes => present
+PASS A5-5 colorful probes => 3
+PASS A4-2 crystal three items => present
+failures= 0
