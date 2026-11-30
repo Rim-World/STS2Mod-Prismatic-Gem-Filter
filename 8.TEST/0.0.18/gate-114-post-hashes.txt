@@ -1,0 +1,2 @@
+0cd97f935926a0485d36348c60919cf0bb739dc8b222e651c26337fdc6793556  /c/Users/13167/AppData/Roaming/SlayTheSpire2/steam/76561198869461680/settings.save
+930e272146ff0464ae1865436c184a2ebe2b3c3901abecb249f6ef411ebf1248  /c/Users/13167/AppData/Roaming/SlayTheSpire2/steam/76561198869461680/mod_data/PrismaticGemFilter/settings.json

@@ -258,6 +258,24 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 
 2026-12-01 在 0.111.1 上完成 A4-1/A4-2/A4-3、A5 前五项与 A7 六个遗物入口。A4-4 Blitz 因 0.111 无此模式阻塞；A5-6 只验证修正器分支。每个成功场景保留 console、AutoSlay 与退出码三类文件。失败或重复的中间运行已移入 `TMP/0.0.18/extra-runs/`，中间构建日志已移入 `TMP/0.0.18/build-logs/`；这些不作为验收证据。详细分析见 `3.DOCS/031-T-0.111-A4A5A7验收.md`。
 
+### 0.0.18 0.114 A4-4/A5-6 补测
+
+| 文件名 | 创建时间 | 是否清理 | 文件大小（KB） | 用途 | 引用和复用 |
+|---|---|---|---:|---|---|
+| `AutoSlayGate114/` | 2026-12-01 03:54 | 否 | 170 | 0.114 验收测试门源码与构建产物：Blitz 场景等待、自定义对局启动、宝石注入、候选/奖励探针 | 是 |
+| `AutoSlayGate114-build-final.log` | 2026-12-01 03:54 | 否 | 2 | 最终测试门构建：3 个可空/未等待警告，0 错误 | 是 |
+| `acceptance-114-result.md` | 2026-12-01 04:00 | 否 | 2 | A4-4 Blitz 与 A5-6 完整自定义对局验收摘要 | 是 |
+| `acceptance-check-114.txt` | 2026-12-01 04:00 | 否 | 1 | 14 项验收断言全部 PASS | 是 |
+| `gate-114-pre-hashes.txt` | 2026-12-01 03:54 | 否 | 0.3 | 测试前设置文件 SHA-256 | 是 |
+| `gate-114-post-hashes.txt` | 2026-12-01 04:00 | 否 | 0.3 | 测试后设置文件 SHA-256，与前值相同 | 是 |
+| `gate-blitz114-console.log` | 2026-12-01 03:58 | 否 | 698 | A4-4 Blitz：开局十选三无过滤；商店 `candidates=514 removed=139`；退出码 0（控制台与验收证据） | 是 |
+| `gate-blitz114-autoslay.log` | 2026-12-01 03:58 | 否 | 54 | A4-4 Blitz 的 AutoSlay 日志 | 是 |
+| `gate-blitz114-exit.txt` | 2026-12-01 03:58 | 否 | 0.0 | A4-4 Blitz 退出码 0 | 是 |
+| `gate-custom114-console.log` | 2026-12-01 03:58 | 否 | 368 | A5-6：`isCustom=True`、`CHARACTER_CARDS`、过滤 139 张、奖励 3 张中 2 张他职业牌；退出码 0 | 是 |
+| `gate-custom114-exit.txt` | 2026-12-01 03:58 | 否 | 0.0 | A5-6 退出码 0 | 是 |
+
+2026-12-01 03:54 至 04:00 在 0.114.0 上完成 A4-4 Blitz 与 A5-6 完整自定义对局。A4-4 的 Blitz 开局十选三为 10 张本职业牌、无过滤；Act 1 商店的棱彩宝石加宽奖励 `candidates=514 removed=139 kept=375`，AutoSlay 完成购买并继续推进，退出码 0。A5-6 用测试门启动 `isCustomGame=true` 的对局，修正器 `CHARACTER_CARDS`；真实 `CardFactory.CreateForReward` 过滤 139 张，奖励 3 张中 2 张为他职业牌，退出码 0。测试门已移出游戏目录，设置文件前后 SHA-256 相同。详细分析见 `3.DOCS/032-T-0.114-A4A4A5A6补测.md`。
+
 ## 0.0.17
 
 | 文件名 | 创建时间 | 是否清理 | 文件大小（KB） | 用途 | 引用和复用 |

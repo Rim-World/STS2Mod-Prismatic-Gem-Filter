@@ -1,0 +1,15 @@
+PASS blitz exit => EXIT=0
+PASS custom exit => EXIT=0
+PASS blitz mode => present
+PASS blitz opening reward 10 => present
+PASS blitz opening no filter => no [filter] before case wait
+PASS blitz shop filter removed => removed=139
+PASS blitz shop completed => present
+PASS blitz no filter abandoned => none
+PASS custom is custom game => present
+PASS custom modifier => present
+PASS custom filter removed => removed=139
+PASS custom reward 3 => count=3
+PASS custom no filter abandoned => none
+PASS custom quit => present
+failures= 0
