@@ -423,7 +423,7 @@ internal static class ModSettings
                 static value => value == FilterMode.PrismaticGemOnly
                     ? Localization.Text("pgf.mode.gem", "Only while Prismatic Gem applies")
                     : Localization.Text("pgf.mode.any", "Whenever another class's card appears"),
-                Localization.Text("pgf.mode.desc", "If unsure, keep the default. Switching modes may significantly weaken the colorless card Splash."),
+                Localization.Text("pgf.mode.desc", "If unsure, keep the default. Switching modes also filters card rewards from Kaleidoscope, Sea Glass, and other sources."),
                 ModSettingsChoicePresentation.Dropdown);
     }
 

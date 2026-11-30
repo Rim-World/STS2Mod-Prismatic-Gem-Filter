@@ -8,7 +8,7 @@
   "pgf.master.name": "启用过滤",
   "pgf.master.desc": "关掉后和没装本模组一样。",
   "pgf.mode.name": "过滤时机",
-  "pgf.mode.desc": "不确定就保持默认，切换模式可能导致无色牌“飞溅”强度大幅下降。",
+  "pgf.mode.desc": "不确定就保持默认。切换模式会让万花筒、海玻璃等卡牌奖励也进入过滤。",
   "pgf.mode.gem": "与棱彩宝石生效时机相同",
   "pgf.mode.any": "当奖励中含有其他职业牌",
   "pgf.char.necrobinder": "亡灵契约师",
