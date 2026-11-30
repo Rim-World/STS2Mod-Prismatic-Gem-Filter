@@ -1,0 +1,43 @@
+SentryGodotInitializer: Sentry GDExtension not loaded in this process; skipping. If you see this in a running game (not during project export or IDE script analysis), check Godot's log for extension load failures.
+PASS default groups cover 17
+PASS default enabled 14
+PASS explicit exemptions 14
+PASS default pool 151
+PASS default 114 pool 151
+PASS default 111 pool 116
+PASS 0.111 visible groups 13
+PASS 0.114 visible groups 17
+PASS ironclad group 12
+PASS ironclad default filtered 12
+PASS ironclad no default exemption
+PASS ironclad visible in 0.111
+PASS twin shot belongs to arrow
+PASS rapid shot removed from arrow
+PASS optimism belongs to sadness
+PASS sadness group 13
+PASS arrow default filtered 13
+PASS sadness default filtered 11
+PASS vitriol default exempt
+PASS soul group 9
+PASS soul default exempt 3
+PASS soul default filtered 6
+PASS soul group visible in 0.111
+PASS multiplayer group 12
+PASS 0.111 multiplayer group 11
+PASS dirge belongs to summon and soul
+PASS group switch does not mutate source
+PASS forge off disables forge
+PASS forge off leaves star on
+PASS forge off keeps cross-group card
+PASS forge off cross count 1
+PASS both off removes shared card
+PASS forge on restores shared card
+PASS forge on filters non-exempt forge cards
+PASS 13/1 group filters 12
+PASS 13/1 group off own 0
+PASS 13/1 group off still cross 1
+PASS shared card non-exempt is global
+PASS shared card exempt is global
+PASS card switch re-add sorted
+PASS source exemption list not mutated
+failures=0

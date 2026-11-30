@@ -8,7 +8,7 @@
   "pgf.master.name": "啟用過濾",
   "pgf.master.desc": "關掉後和沒裝本模組一樣。",
   "pgf.mode.name": "過濾時機",
-  "pgf.mode.desc": "不確定就保持預設。",
+  "pgf.mode.desc": "不確定就保持預設，切換模式可能導致無色牌「飛濺」強度大幅下降。",
   "pgf.mode.gem": "與稜彩寶石生效時機相同",
   "pgf.mode.any": "當獎勵中含有其他職業牌",
   "pgf.char.necrobinder": "縛亡者",

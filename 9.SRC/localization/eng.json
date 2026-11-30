@@ -8,7 +8,7 @@
   "pgf.master.name": "Enable filtering",
   "pgf.master.desc": "Off makes this mod do nothing.",
   "pgf.mode.name": "When to filter",
-  "pgf.mode.desc": "Keep the default value if you are not sure.",
+  "pgf.mode.desc": "If unsure, keep the default. Switching modes may significantly weaken the colorless card Splash.",
   "pgf.mode.gem": "Same timing as Prismatic Gem",
   "pgf.mode.any": "When rewards contain another class's cards",
   "pgf.char.necrobinder": "Necrobinder",

@@ -95,8 +95,11 @@ internal static class ModSettings
     ///     <para>
     ///         0.0.15 升到 7：新增灵魂牌组与 3 张默认豁免；旧档整份重置。见 SP-040 与 SP-041。
     ///     </para>
+    ///     <para>
+    ///         0.0.17 升到 8：箭矢牌组改为默认勾选，刻薄加入默认豁免；旧档整份重置。
+    ///     </para>
     /// </summary>
-    public const int CurrentSchema = 7;
+    public const int CurrentSchema = 8;
 
     private const string FileName = "settings.json";
 
@@ -420,7 +423,7 @@ internal static class ModSettings
                 static value => value == FilterMode.PrismaticGemOnly
                     ? Localization.Text("pgf.mode.gem", "Only while Prismatic Gem applies")
                     : Localization.Text("pgf.mode.any", "Whenever another class's card appears"),
-                Localization.Text("pgf.mode.desc", "Keep the default value if you are not sure."),
+                Localization.Text("pgf.mode.desc", "If unsure, keep the default. Switching modes may significantly weaken the colorless card Splash."),
                 ModSettingsChoicePresentation.Dropdown);
     }
 

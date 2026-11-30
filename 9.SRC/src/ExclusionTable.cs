@@ -55,6 +55,9 @@ internal static class ExclusionTable
         // 悲伤牌组：活跃气氛。它同时给悲伤与喜悦，用户 2026-11-17 01:42 点名默认不过滤。
         "BRIGHTEN_UP",
 
+        // 悲伤牌组：刻薄。用户 2026-12-01 00:19 点名默认豁免。
+        "VITRIOL",
+
         // 灵魂牌组：守墓人、捕捉灵魂、降灵。用户 2026-11-24 00:49 点名默认豁免。
         "GRAVE_WARDEN",
         "CAPTURE_SPIRIT",
