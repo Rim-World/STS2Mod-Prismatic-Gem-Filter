@@ -1,0 +1,38 @@
+0.111.1 无宝石对照组（0.0.16）
+时间:2026-11-30 20:10 至 20:18
+游戏:v0.111.1
+模组:0.0.16
+测试门:AutoSlayGate 0.0.2（0.111 分支，从游戏 mods/ 移出）
+角色:CHARACTER.IRONCLAD
+种子:GEM111
+启动:
+GATE_NO_GEM=1 SteamAppId=2868840 ./SlayTheSpire2.exe --headless --autoslay --seed=GEM111
+启动与加载:
+[gate] AutoSlayGate 载入（0.111 分支），准备翻转 IsReleaseGame
+[gate] GATE_NO_GEM=1，跳过棱彩宝石注入（对照组）
+[gate] 补丁完成：IsReleaseGame→false，宝石注入已排队，候选集合与发牌结果探针已挂
+[settings] registered. mode=PrismaticGemOnly master=True groups=10/13 entries=166 filtered=116 exemptions=13 schema=7 pages=14
+补丁:1 applied, 0 ignored, 0 failed, 1 total
+过滤:
+[filter] 0 条
+PRISMATIC_GEM 关键字 0 次
+候选探针:755 条
+- 6 条 count=86：Neow「万花筒」事件的跨职业单卡候选。
+- 749 条 count=85：普通发牌候选，全部与本职业 85 张卡池逐卡相同。
+发牌探针:33 条
+- 6 条 count=1：Neow「万花筒」事件给出的跨职业单卡，CONQUEROR、WISP、SLICE、DEATHBRINGER、COLD_SNAP、SNAKEBITE。
+- 27 条 count=3：普通三选一奖励，共 81 张，全部属于本职业 85 张卡池。
+对局结束:
+[AutoSlay] Action: Victory! Run completed and returned to main menu
+[AutoSlay] Run completed successfully with seed=GEM111
+[AutoSlay] Action: Quitting game with exit code 0
+退出码 0。
+
+说明:
+6 张跨职业牌来自 Neow「万花筒」事件，不是棱彩宝石，也不是本模组的过滤入口。
+无宝石时本模组不添加、不修改任何候选牌，也不产生 [filter] 行。
+本次对照组证明「未持有棱彩宝石时不触发过滤」，不证明「与未安装模组逐卡相同」；后者没有单独跑无模组对局。
+证据:
+8.TEST/0.0.16/autoslay-111-nogem-godot.log
+SHA-256 ed5ac49764789f6853261aedd6a1c5f7046be26ec5547d3762253988d5351d08
+8.TEST/0.0.16/autoslay-111-nogem-console.log
