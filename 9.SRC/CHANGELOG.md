@@ -23,7 +23,7 @@
 ### Notes
 
 - 名单门禁：204 行、201 张、17 组、3 条跨组重复、多人组 12 行。
-- 数据级：30 项 PASS，`failures=0`；铁甲战士组 12 张、默认过滤 12、默认豁免 0。
+- 数据级：38 项 PASS，`failures=0`；铁甲战士组 12 张、默认过滤 12、默认豁免 0。
 - 0.114.0 无头：`groups=13/17 entries=204 filtered=139 exemptions=13 schema=7 pages=18`，补丁 1 应用 0 失败。
 - 0.114.0 实机：亡灵契约师、种子 `A8GEM114`，注入棱彩宝石后 `[filter] candidates=514 removed=105 kept=409`；过滤后 12 张铁甲战士牌全不在，`OPTIMISM` 不在，`TWIN_SHOT` 在。
 - 0.111.1 的 0.0.16 运行与设置页观感未验证。

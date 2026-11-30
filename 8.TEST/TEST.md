@@ -14,7 +14,7 @@
 
 2026-11-24 22:37 完成 0.113.1 的无宝石对照组。3 次候选探针均为 85 张，`[filter]` 0 条，奖励全为本职业牌，场景退出码 0。RQ-005 的两版本边界均已验证。0.113.1 界面渲染与多人对局仍未验证。
 
-2026-11-30 18:40 至 19:03 完成 0.0.16 的 0.114.0 适配验证。数据级 30 项全过；0.114.0 无头 `groups=13/17`、`entries=204`、`filtered=139`、`pages=18`，补丁 1/1；亡灵契约师实机过滤 `removed=105`，过滤后 12 张铁甲战士牌全部不在，`OPTIMISM` 不在，`TWIN_SHOT` 在。0.111.1 的 0.0.16 运行与设置页观感仍未验证。
+2026-11-30 18:40 至 19:03 完成 0.0.16 的 0.114.0 适配验证。数据级 38 项全过；0.114.0 无头 `groups=13/17`、`entries=204`、`filtered=139`、`pages=18`，补丁 1/1；亡灵契约师实机过滤 `removed=105`，过滤后 12 张铁甲战士牌全部不在，`OPTIMISM` 不在，`TWIN_SHOT` 在。0.111.1 的 0.0.16 运行与设置页观感仍未验证。
 
 ## 本地门禁
 
@@ -85,8 +85,8 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 |---|---|---|---|---|---|
 | `state-check/` | 2026-11-30 18:50 | 否 | 11 | 0.0.16 数据级测试：17 组、13 个默认启用、13 个默认豁免、0.114 池 139、0.111 池 116、铁甲战士组 12 张 | 是 |
 | `build-0.0.16-final.log` | 2026-11-30 19:07 | 否 | 0.5 | 最终 Release 构建：0 警告 0 错误，未部署 | 是 |
-| `state-check-result-final.txt` | 2026-11-30 19:07 | 否 | 1.5 | 最终数据级 30 项复跑，全部 PASS，`failures=0` | 是 |
-| `state-check-result.txt` | 2026-11-30 18:50 | 否 | 1.4 | 数据级 30 项结果，全部 PASS，退出码 0 | 是 |
+| `state-check-result-final.txt` | 2026-11-30 19:07 | 否 | 1.5 | 最终数据级 38 项复跑，全部 PASS，`failures=0` | 是 |
+| `state-check-result.txt` | 2026-11-30 18:50 | 否 | 1.4 | 数据级 38 项结果，全部 PASS，退出码 0 | 是 |
 | `load-114-headless.log` | 2026-11-30 18:52 | 否 | 346 | 0.114.0 无头加载：`groups=13/17`、`entries=204`、`filtered=139`、`pages=18`，补丁 1/1 | 是 |
 | `AutoSlayGate/` | 2026-11-30 18:54 | 否 | 6 | 无宝石注入的测试门源码，用于确认 0.114.0 自动局与候选探针 | 是 |
 | `GemGate/` | 2026-11-30 18:56 | 否 | 14 | 含棱彩宝石注入与 A9 探针的测试门源码 | 是 |
@@ -291,8 +291,6 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | `自动测试-111-autoslay-0.0.13-state-godot.log` | 2026-11-18 20:43 | 否 | 262 | 0.0.13 在 0.111.1 的对局日志。`[state]` 五行验证分组开关与单卡开关共用同一集合；`[index] groups=8 filtered=99`；3 条 `[filter] removed=99` | 是 |
 | `state-check/Program.cs` | 2026-11-18 20:38 | 否 | 7 | 数据级状态代数测试。反射加载 DLL，验证默认集合、0.111/0.113 可见排除数、活跃组数、跨组卡一致性、分组批量写入、列表不可变与排序去重 | 是 |
 | `state-check/state-check.csproj` | 2026-11-18 20:38 | 否 | 1.3 | 上面的测试工程文件，引用 0.111 `sts2.dll` 与 0.0.13 DLL | 是 |
-| `build-0.0.16-final.log` | 2026-11-30 19:07 | 否 | 0.5 | 最终 Release 构建：0 警告 0 错误，未部署 | 是 |
-| `state-check-result-final.txt` | 2026-11-30 19:07 | 否 | 1.5 | 最终数据级 30 项复跑，全部 PASS，`failures=0` | 是 |
 | `state-check-result.txt` | 2026-11-18 20:58 | 否 | 1.4 | 数据级测试输出。16 项 PASS，`failures=0` | 是 |
 | `自检-0.0.13-111设置注册-2-godot.log` | 2026-11-18 20:58 | 否 | 132 | 最终构建的无头启动日志。`registered ... groups=11 entries=143 filtered=99 stored=121 pages=12`、`ready ... filtered=121 schema=5` | 是 |
 | `自动测试-111-autoslay-0.0.13-state-2-godot.log` | 2026-11-18 20:59 | 否 | 282 | 最终构建的对局日志。`[state]` 五行与首轮相同；`[index] groups=8 filtered=99`；3 条 `[filter] removed=99` | 是 |
@@ -357,8 +355,6 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 |---|---|---|---|---|---|
 | `state-check/Program.cs` | 2026-11-19 01:32 | 否 | 9.1 | 数据级分层状态测试。验证默认池、0.111 可见池、13 张 1 豁免、跨组 `BIG_BANG`、分组与豁免互不写入 | 是 |
 | `state-check/state-check.csproj` | 2026-11-19 01:32 | 否 | 2.2 | 数据级测试工程。引用 0.0.14 DLL、0.113.1 游戏程序集与 RitsuLib | 是 |
-| `build-0.0.16-final.log` | 2026-11-30 19:07 | 否 | 0.5 | 最终 Release 构建：0 警告 0 错误，未部署 | 是 |
-| `state-check-result-final.txt` | 2026-11-30 19:07 | 否 | 1.5 | 最终数据级 30 项复跑，全部 PASS，`failures=0` | 是 |
 | `state-check-result.txt` | 2026-11-19 01:33 | 否 | 1 | 数据级测试输出。23 项 PASS、0 项 FAIL | 是 |
 | `自检-0.0.14-113设置注册-godot.log` | 2026-11-19 01:35 | 否 | 211 | 0.113.1 无头启动日志。schema 5 到 6 重置、默认池 121、无头注册与补丁应用 | 是 |
 | `headless-014-console.log` | 2026-11-19 01:34 | 否 | 213 | 无头启动的控制台输出。首次运行因 70 秒超时结束，仅作过程留档 | 否 |
@@ -397,8 +393,6 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 |---|---|---|---|---|---|
 | `state-check/Program.cs` | 2026-11-24 01:02 | 否 | 10 | 数据级 30 项测试：默认池 126、0.111 可见池 104、灵魂组 9 张、默认豁免 3 张、跨组 `DIRGE` | 是 |
 | `state-check/state-check.csproj` | 2026-11-24 01:02 | 否 | 3 | 测试工程文件，引用 0.113.1 游戏程序集与 0.0.15 DLL | 是 |
-| `build-0.0.16-final.log` | 2026-11-30 19:07 | 否 | 0.5 | 最终 Release 构建：0 警告 0 错误，未部署 | 是 |
-| `state-check-result-final.txt` | 2026-11-30 19:07 | 否 | 1.5 | 最终数据级 30 项复跑，全部 PASS，`failures=0` | 是 |
 | `state-check-result.txt` | 2026-11-24 01:02 | 否 | 2 | 数据级测试输出，30 项 PASS，`failures=0` | 是 |
 | `自检-0.0.15-111设置注册-godot.log` | 2026-11-24 01:04 | 否 | 394 | 0.0.15 在 0.111.1 的无头启动日志。`reset. schema 6 -> 7, groups=12/16 exemptions=13 filtered=126`、`registered ... groups=9/12 entries=154 filtered=104 exemptions=13 schema=7 pages=13`、`ready ... groups=12 entries=154 filtered=104` | 是 |
 | `自动测试-111-autoslay-0.0.15-灵魂牌-godot.log` | 2026-11-24 01:11 | 否 | 910 | 0.111.1 对局日志，种子 `SOUL15`，铁甲战士。3 条 `[filter] candidates=429 removed=70`；候选保留 3 张默认豁免灵魂牌，6 张未豁免灵魂牌不在；自动局 300 秒超时终止 | 是 |
