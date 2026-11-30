@@ -16,6 +16,8 @@
 
 2026-11-30 18:40 至 19:03 完成 0.0.16 的 0.114.0 适配验证。数据级 38 项全过；0.114.0 无头 `groups=13/17`、`entries=204`、`filtered=139`、`pages=18`，补丁 1/1；亡灵契约师实机过滤 `removed=105`，过滤后 12 张铁甲战士牌全部不在，`OPTIMISM` 不在，`TWIN_SHOT` 在。2026-11-30 19:36 至 19:41 完成 0.0.16 的 0.111.1 实机复测：模组原先在游戏设置中为禁用，首轮未加载；临时启用后加载成功，`groups=10/13 entries=166 filtered=116 pages=14`，补丁 1/1，铁甲战士种子 `GEM111` 的完整自动局在 57 次过滤后以 victory 和退出码 0 结束。2026-11-30 20:10 至 20:18 完成 0.0.16 的 0.111.1 无宝石对照组：普通候选 85 张、`[filter]` 0 条、27 次普通三选一奖励全为本职业牌、victory、退出码 0。设置页观感仍未验证。
 
+2026-11-30 21:33 至 22:01 完成 0.0.16 的 0.114.0 完整自动局与灵魂牌专项。持宝石完整局：亡灵契约师，75 条 `[filter]`，`candidates=514 removed=105 kept=409`，索引 1 次，`Victory!`、49 层、退出码 0。灵魂牌专项：铁甲战士，84 条 `[filter]`，`candidates=514 removed=127 kept=387`；普通候选 387 张中，6 张默认过滤灵魂牌不在，3 张默认豁免牌在；`Victory!`、48 层、退出码 0。0.114.0 无宝石完整局也通过，`[filter]` 0 条、退出码 0；该轮由环境残留 `GATE_NO_GEM=1` 意外形成，保留为对照组。设置与测试门已恢复。
+
 ## 本地门禁
 
 `CI-CD/` 放本机跑的门禁，不随版本清理。
@@ -98,6 +100,15 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | `autoslay-111-gem-console.log` | 2026-11-30 19:41 | 否 | 1911 | 上述有效运行的控制台输出 | 是 |
 | `autoslay-111-disabled-godot.log` | 2026-11-30 19:36 | 否 | 1229 | 首轮无效运行：模组在游戏设置中为禁用，日志为 `Skipping loading mod ... disabled`，无 `[filter]`；不作为过滤证据 | 是 |
 | `autoslay-111-disabled-console.log` | 2026-11-30 19:36 | 否 | 1125 | 首轮无效运行的控制台输出 | 否 |
+| `autoslay-114-full-gem-result.txt` | 2026-11-30 22:03 | 否 | 1.0 | 0.114.0 完整持宝石局摘要：75 条过滤、索引 1 次、49 层、victory、退出码 0 | 是 |
+| `autoslay-114-full-gem-console.log` | 2026-11-30 21:52 | 否 | 841 | 0.114.0 完整持宝石局控制台输出；`candidates=514 removed=105 kept=409` | 是 |
+| `autoslay-114-full-gem.log` | 2026-11-30 21:52 | 否 | 135 | 上述运行的 AutoSlay 日志 | 是 |
+| `autoslay-114-soul-result.txt` | 2026-11-30 22:03 | 否 | 1.4 | 灵魂牌专项摘要：84 条过滤，普通候选 387 张，6 张默认过滤牌不在，3 张默认豁免牌在 | 是 |
+| `autoslay-114-soul-console.log` | 2026-11-30 22:01 | 否 | 1900 | 灵魂牌专项控制台输出；`candidates=514 removed=127 kept=387`，含 767 条候选探针 | 是 |
+| `autoslay-114-soul.log` | 2026-11-30 22:01 | 否 | 141 | 上述灵魂牌专项的 AutoSlay 日志 | 是 |
+| `autoslay-114-full-nogem-result.txt` | 2026-11-30 22:03 | 否 | 0.8 | 0.114.0 无宝石完整局摘要：测试环境残留 `GATE_NO_GEM=1`，`[filter]` 0 条，victory、退出码 0 | 是 |
+| `autoslay-114-full-nogem-console.log` | 2026-11-30 21:42 | 否 | 847 | 0.114.0 无宝石完整局控制台输出 | 是 |
+| `autoslay-114-full-nogem.log` | 2026-11-30 21:42 | 否 | 142 | 上述无宝石运行的 AutoSlay 日志 | 是 |
 | `autoslay-114-result.txt` | 2026-11-30 19:03 | 否 | 1.2 | 上述实机验证的结论摘要：12 张目标牌全不在，`OPTIMISM` 不在，`TWIN_SHOT` 在 | 是 |
 | `autoslay-114-gem-a9-console.log` | 2026-11-30 19:00 | 否 | 607 | 0.114.0 实机运行：亡灵契约师、种子 `A8GEM114`；过滤后 12 张铁甲战士牌全不在，`OPTIMISM` 不在，`TWIN_SHOT` 在 | 是 |
 | `autoslay-114-gem-a9.log` | 2026-11-30 19:00 | 否 | 17 | 上述运行的 AutoSlay 日志 | 是 |

@@ -1,0 +1,1626 @@
+21:45:19.999 [INFO] [AutoSlay] Starting run with seed=A8GEM114
+21:45:20.000 [INFO] [AutoSlay] Godot log: C:/Users/13167/AppData/Roaming/SlayTheSpire2\logs\godot.log
+21:45:20.001 [INFO] [AutoSlay] Mode: Standard
+21:45:20.009 [INFO] [AutoSlay] Action: Playing main menu
+21:45:20.011 [INFO] [AutoSlay] Action: Clicking singleplayer
+21:45:22.089 [INFO] [AutoSlay] Action: Clicking standard run
+21:45:22.552 [INFO] [AutoSlay] Action: Selecting character: CHARACTER.NECROBINDER
+21:45:22.662 [INFO] [AutoSlay] Action: Embarking
+21:45:23.541 [INFO] [AutoSlay] Run started: mode=Standard, character=CHARACTER.NECROBINDER, ascension=10, seed=A8GEM114, acts=[ACT.UNDERDOCKS, ACT.HIVE, ACT.GLORY], rotatingCharacter=False
+21:45:23.544 [INFO] [AutoSlay] [MemProfile] context=baseline | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=211MB(+0B) Objects=37185(+0) Resources=5039(+0) Nodes=11098(+0) Orphans=1053(+0) CachedAssets=1279(+0) MissedCache=8(+0) RootSizeSignals=65(+0) GC0=341(+0) GC1=82(+0) GC2=9(+0)
+21:45:25.062 [INFO] [AutoSlay] [Watchdog] Still on 'Playing main menu' after 5.1s (stalls at 30s)
+21:45:29.106 [INFO] [AutoSlay] Act 1 entered: act=UNDERDOCKS, boss=SOUL_FYSH_BOSS, map=StandardActMap, dominion=none
+21:45:29.107 [INFO] [AutoSlay] Entering Event room (Act 1, Floor 1)
+21:45:29.107 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act1:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=197.1MB(-13.9MB) Objects=44161(+6976) Resources=8568(+3529) Nodes=12100(+1002) Orphans=1055(+2) CachedAssets=1407(+128) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=353(+12) GC1=89(+7) GC2=13(+4)
+21:45:29.109 [INFO] [AutoSlay] Action: Waiting for event room
+21:45:29.486 [INFO] [AutoSlay] Detected Ancient event, clicking through dialogue
+21:45:29.487 [INFO] [AutoSlay] Ancient dialogue finished, 3 options available
+21:45:29.488 [INFO] [AutoSlay] Action: Selecting event option: NEOW (option: 药瓶皮套)
+21:45:29.836 [INFO] [AutoSlay] Action: Selecting event option: NEOW (option: 继续)
+21:45:29.994 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+21:45:29.994 [INFO] [AutoSlay] Action: Event room completed
+21:45:29.995 [INFO] [AutoSlay] Finished Event room
+21:45:30.505 [INFO] [AutoSlay] Run already left the event, no proceed needed
+21:45:30.505 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act1:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=198.2MB(-12.8MB) Objects=44557(+7372) Resources=8577(+3538) Nodes=12221(+1123) Orphans=1055(+2) CachedAssets=1412(+133) MissedCache=2(-6) RootSizeSignals=56(-9) GC0=362(+21) GC1=91(+9) GC2=14(+5) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+1MB Objects=+396 Nodes=+121 Orphans=+0
+21:45:30.506 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:45:30.508 [INFO] [AutoSlay] Action: Selecting room at (1, 1)
+21:45:32.069 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:45:32.069 [INFO] [AutoSlay] Entering Monster room (Act 1, Floor 2)
+21:45:32.069 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act1:F2 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=193.1MB(-17.9MB) Objects=45790(+8605) Resources=8668(+3629) Nodes=12839(+1741) Orphans=1081(+28) CachedAssets=1419(+140) MissedCache=2(-6) RootSizeSignals=60(-5) GC0=373(+32) GC1=94(+12) GC2=15(+6) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-5.1MB Objects=+1233 Nodes=+618 Orphans=+26
+21:45:32.072 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:45:32.072 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:45:32.638 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:45:32.639 [INFO] [AutoSlay] Action: Using 2 potion(s)
+21:45:32.640 [INFO] [AutoSlay] Using potion: FIRE_POTION
+21:45:32.987 [INFO] [AutoSlay] Using potion: SPEED_POTION
+21:45:33.304 [INFO] [AutoSlay] Playing BODYGUARD
+21:45:33.742 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:45:34.161 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:45:34.562 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:45:34.960 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:45:35.349 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:45:36.080 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:45:36.081 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:45:36.500 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:45:36.899 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:45:37.300 [INFO] [AutoSlay] Playing UNLEASH
+21:45:37.699 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:45:38.352 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:45:38.352 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:45:38.752 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:45:39.132 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:45:39.249 [INFO] [AutoSlay] Playing BODYGUARD
+21:45:39.350 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:45:39.467 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:45:39.503 [INFO] [AutoSlay] Action: Combat finished
+21:45:39.775 [INFO] [AutoSlay] Finished Monster room
+21:45:39.775 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:45:39.777 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:45:39.777 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:45:40.411 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:45:41.044 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:45:41.829 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:45:41.829 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:45:41.945 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:45:42.364 [INFO] [AutoSlay] Action: Selecting card reward
+21:45:42.375 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:45:42.478 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:45:42.478 [INFO] [AutoSlay] Action: Clicking proceed
+21:45:42.595 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:45:42.612 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:45:42.612 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act1:F2 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=202.9MB(-8.1MB) Objects=46722(+9537) Resources=8681(+3642) Nodes=12811(+1713) Orphans=902(-151) CachedAssets=1427(+148) MissedCache=10(+2) RootSizeSignals=59(-6) GC0=485(+144) GC1=150(+68) GC2=15(+6) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+9.8MB Objects=+932 Nodes=-28 Orphans=-179
+21:45:42.612 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:45:42.613 [INFO] [AutoSlay] Action: Selecting room at (2, 0)
+21:45:44.082 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:45:44.082 [INFO] [AutoSlay] Entering Shop room (Act 1, Floor 3)
+21:45:44.083 [INFO] [AutoSlay] [MemProfile] context=pre-room:Shop:Act1:F3 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=194.4MB(-16.6MB) Objects=46796(+9611) Resources=8728(+3689) Nodes=12810(+1712) Orphans=1302(+249) CachedAssets=1410(+131) MissedCache=0(-8) RootSizeSignals=60(-5) GC0=497(+156) GC1=160(+78) GC2=16(+7) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-8.5MB Objects=+74 Nodes=-1 Orphans=+400
+21:45:44.084 [INFO] [AutoSlay] Action: Waiting for shop room
+21:45:44.084 [INFO] [AutoSlay] Action: Opening merchant inventory
+21:45:44.589 [INFO] [AutoSlay] Action: Buying NMerchantCard (cost: 24)
+21:45:44.906 [INFO] [AutoSlay] Action: Buying NMerchantPotion (cost: 52)
+21:45:45.220 [INFO] [AutoSlay] Action: No more affordable items to buy
+21:45:45.221 [INFO] [AutoSlay] Action: Closing inventory
+21:45:45.637 [INFO] [AutoSlay] Action: Clicking proceed
+21:45:45.754 [INFO] [AutoSlay] Finished Shop room
+21:45:46.271 [INFO] [AutoSlay] [MemProfile] context=post-room:Shop:Act1:F3 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=198.5MB(-12.5MB) Objects=45805(+8620) Resources=8660(+3621) Nodes=12773(+1675) Orphans=737(-316) CachedAssets=1413(+134) MissedCache=3(-5) RootSizeSignals=56(-9) GC0=518(+177) GC1=178(+96) GC2=16(+7) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+4.1MB Objects=-991 Nodes=-37 Orphans=-565
+21:45:46.271 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:45:46.272 [INFO] [AutoSlay] Action: Selecting room at (3, 0)
+21:45:47.418 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:45:47.418 [INFO] [AutoSlay] Entering Monster room (Act 1, Floor 4)
+21:45:47.418 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act1:F4 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=192.8MB(-18.2MB) Objects=46356(+9171) Resources=8756(+3717) Nodes=12735(+1637) Orphans=1335(+282) CachedAssets=1420(+141) MissedCache=1(-7) RootSizeSignals=60(-5) GC0=530(+189) GC1=188(+106) GC2=17(+8) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-5.7MB Objects=+551 Nodes=-38 Orphans=+598
+21:45:47.418 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:45:47.418 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:45:47.971 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:45:47.971 [INFO] [AutoSlay] Action: Using 2 potion(s)
+21:45:47.971 [INFO] [AutoSlay] Using potion: SKILL_POTION
+21:45:47.975 [INFO] [AutoSlay] Auto-selected 1 card(s) for selection prompt
+21:45:48.313 [INFO] [AutoSlay] Using potion: ENERGY_POTION
+21:45:48.632 [INFO] [AutoSlay] Playing AFTERLIFE
+21:45:49.029 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:45:49.429 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:45:49.829 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:45:50.229 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:45:50.629 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:45:51.296 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:45:51.296 [INFO] [AutoSlay] Playing UNLEASH
+21:45:51.698 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:45:52.096 [INFO] [AutoSlay] Playing BODYGUARD
+21:45:52.496 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:45:52.896 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:45:53.279 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:45:53.295 [INFO] [AutoSlay] Action: Combat finished
+21:45:53.468 [INFO] [AutoSlay] Finished Monster room
+21:45:53.468 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:45:53.469 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:45:53.469 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:45:54.099 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:45:54.793 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:45:54.793 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:45:54.926 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:45:55.326 [INFO] [AutoSlay] Action: Selecting card reward
+21:45:55.329 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:45:55.476 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:45:55.476 [INFO] [AutoSlay] Action: Clicking proceed
+21:45:55.593 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:45:55.610 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:45:55.610 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act1:F4 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=201.3MB(-9.7MB) Objects=46555(+9370) Resources=8720(+3681) Nodes=12788(+1690) Orphans=879(-174) CachedAssets=1425(+146) MissedCache=6(-2) RootSizeSignals=59(-6) GC0=638(+297) GC1=244(+162) GC2=17(+8) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+8.5MB Objects=+199 Nodes=+53 Orphans=-456
+21:45:55.611 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:45:55.612 [INFO] [AutoSlay] Action: Selecting room at (4, 0)
+21:45:56.963 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:45:56.963 [INFO] [AutoSlay] Entering Shop room (Act 1, Floor 5)
+21:45:56.963 [INFO] [AutoSlay] [MemProfile] context=pre-room:Shop:Act1:F5 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=194.6MB(-16.4MB) Objects=46552(+9367) Resources=8733(+3694) Nodes=12846(+1748) Orphans=1126(+73) CachedAssets=1412(+133) MissedCache=0(-8) RootSizeSignals=60(-5) GC0=651(+310) GC1=250(+168) GC2=18(+9) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-6.7MB Objects=-3 Nodes=+58 Orphans=+247
+21:45:56.963 [INFO] [AutoSlay] Action: Waiting for shop room
+21:45:56.963 [INFO] [AutoSlay] Action: Opening merchant inventory
+21:45:57.475 [INFO] [AutoSlay] Action: Buying NMerchantPotion (cost: 48)
+21:45:57.790 [INFO] [AutoSlay] Action: No more affordable items to buy
+21:45:57.790 [INFO] [AutoSlay] Action: Closing inventory
+21:45:58.206 [INFO] [AutoSlay] Action: Clicking proceed
+21:45:58.340 [INFO] [AutoSlay] Finished Shop room
+21:45:58.840 [INFO] [AutoSlay] [MemProfile] context=post-room:Shop:Act1:F5 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=197.8MB(-13.2MB) Objects=45753(+8568) Resources=8672(+3633) Nodes=12801(+1703) Orphans=679(-374) CachedAssets=1415(+136) MissedCache=3(-5) RootSizeSignals=56(-9) GC0=675(+334) GC1=260(+178) GC2=18(+9) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+3.3MB Objects=-799 Nodes=-45 Orphans=-447
+21:45:58.840 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:45:58.842 [INFO] [AutoSlay] Action: Selecting room at (5, 1)
+21:45:59.975 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:45:59.975 [INFO] [AutoSlay] Entering Event room (Act 1, Floor 6)
+21:45:59.975 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act1:F6 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=193.4MB(-17.6MB) Objects=45380(+8195) Resources=8704(+3665) Nodes=12186(+1088) Orphans=1336(+283) CachedAssets=1414(+135) MissedCache=0(-8) RootSizeSignals=56(-9) GC0=687(+346) GC1=267(+185) GC2=19(+10) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-4.4MB Objects=-373 Nodes=-615 Orphans=+657
+21:45:59.975 [INFO] [AutoSlay] Action: Waiting for event room
+21:45:59.976 [INFO] [AutoSlay] Action: Selecting event option: THE_LEGENDS_WERE_TRUE (option: 顺走地图)
+21:46:00.290 [INFO] [AutoSlay] Action: Selecting event option: THE_LEGENDS_WERE_TRUE (option: 继续)
+21:46:00.400 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+21:46:00.400 [INFO] [AutoSlay] Action: Event room completed
+21:46:00.416 [INFO] [AutoSlay] Finished Event room
+21:46:00.933 [INFO] [AutoSlay] Run already left the event, no proceed needed
+21:46:00.933 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act1:F6 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=195.3MB(-15.7MB) Objects=44493(+7308) Resources=8658(+3619) Nodes=12208(+1110) Orphans=879(-174) CachedAssets=1414(+135) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=696(+355) GC1=275(+193) GC2=19(+10) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+1.9MB Objects=-887 Nodes=+22 Orphans=-457
+21:46:00.933 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:46:00.934 [INFO] [AutoSlay] Action: Selecting room at (6, 1)
+21:46:02.116 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:46:02.116 [INFO] [AutoSlay] Entering RestSite room (Act 1, Floor 7)
+21:46:02.116 [INFO] [AutoSlay] [MemProfile] context=pre-room:RestSite:Act1:F7 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=193.8MB(-17.1MB) Objects=44924(+7739) Resources=8744(+3705) Nodes=12331(+1233) Orphans=909(-144) CachedAssets=1416(+137) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=709(+368) GC1=286(+204) GC2=20(+11) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-1.5MB Objects=+431 Nodes=+123 Orphans=+30
+21:46:02.117 [INFO] [AutoSlay] Action: Waiting for rest site room
+21:46:02.118 [INFO] [AutoSlay] Action: Selecting rest site option: SmithRestSiteOption
+21:46:02.123 [INFO] [AutoSlay] Auto-selected 1 card(s) for selection prompt
+21:46:02.554 [INFO] [AutoSlay] Action: Clicking proceed
+21:46:02.679 [INFO] [AutoSlay] Finished RestSite room
+21:46:03.188 [INFO] [AutoSlay] [MemProfile] context=post-room:RestSite:Act1:F7 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=196.4MB(-14.6MB) Objects=44898(+7713) Resources=8698(+3659) Nodes=12318(+1220) Orphans=879(-174) CachedAssets=1416(+137) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=723(+382) GC1=290(+208) GC2=20(+11) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+2.5MB Objects=-26 Nodes=-13 Orphans=-30
+21:46:03.188 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:46:03.190 [INFO] [AutoSlay] Action: Selecting room at (7, 2)
+21:46:04.333 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:46:04.333 [INFO] [AutoSlay] Entering Monster room (Act 1, Floor 8)
+21:46:04.334 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act1:F8 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=193.1MB(-17.9MB) Objects=45934(+8749) Resources=8804(+3765) Nodes=12789(+1691) Orphans=980(-73) CachedAssets=1420(+141) MissedCache=1(-7) RootSizeSignals=59(-6) GC0=737(+396) GC1=299(+217) GC2=21(+12) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-3.3MB Objects=+1036 Nodes=+471 Orphans=+101
+21:46:04.334 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:46:04.334 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:46:04.875 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:46:04.875 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:46:04.875 [INFO] [AutoSlay] Using potion: STRENGTH_POTION
+21:46:05.188 [INFO] [AutoSlay] Playing INVOKE
+21:46:05.588 [INFO] [AutoSlay] Playing BODYGUARD
+21:46:05.994 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:06.392 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:06.796 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:07.191 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:07.845 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:46:07.846 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:08.245 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:46:08.645 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:46:09.045 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:09.445 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:10.114 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:46:10.115 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:10.443 [INFO] [AutoSlay] Playing UNLEASH
+21:46:10.555 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:10.657 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:10.772 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:10.791 [INFO] [AutoSlay] Action: Combat finished
+21:46:10.969 [INFO] [AutoSlay] Finished Monster room
+21:46:10.969 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:46:10.969 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:46:10.969 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:46:11.600 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:46:12.233 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:46:12.927 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:46:12.927 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:46:13.027 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:46:13.445 [INFO] [AutoSlay] Action: Selecting card reward
+21:46:13.448 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:46:13.577 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:46:13.577 [INFO] [AutoSlay] Action: Clicking proceed
+21:46:13.694 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:46:13.712 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:46:13.712 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act1:F8 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=205.7MB(-5.3MB) Objects=46891(+9706) Resources=8831(+3792) Nodes=12854(+1756) Orphans=724(-329) CachedAssets=1431(+152) MissedCache=12(+4) RootSizeSignals=59(-6) GC0=870(+529) GC1=379(+297) GC2=21(+12) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+12.6MB Objects=+957 Nodes=+65 Orphans=-256
+21:46:13.712 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:46:13.716 [INFO] [AutoSlay] Action: Selecting room at (8, 2)
+21:46:14.780 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:46:14.781 [INFO] [AutoSlay] Entering RestSite room (Act 1, Floor 9)
+21:46:14.781 [INFO] [AutoSlay] [MemProfile] context=pre-room:RestSite:Act1:F9 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=195MB(-16MB) Objects=45790(+8605) Resources=8762(+3723) Nodes=12335(+1237) Orphans=1360(+307) CachedAssets=1416(+137) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=884(+543) GC1=388(+306) GC2=22(+13) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-10.7MB Objects=-1101 Nodes=-519 Orphans=+636
+21:46:14.781 [INFO] [AutoSlay] Action: Waiting for rest site room
+21:46:14.781 [INFO] [AutoSlay] Action: Selecting rest site option: HealRestSiteOption
+21:46:15.243 [INFO] [AutoSlay] Action: Clicking proceed
+21:46:15.379 [INFO] [AutoSlay] Finished RestSite room
+21:46:15.894 [INFO] [AutoSlay] [MemProfile] context=post-room:RestSite:Act1:F9 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=200.8MB(-10.2MB) Objects=44667(+7482) Resources=8701(+3662) Nodes=12279(+1181) Orphans=756(-297) CachedAssets=1416(+137) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=900(+559) GC1=397(+315) GC2=22(+13) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+5.7MB Objects=-1123 Nodes=-56 Orphans=-604
+21:46:15.894 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:46:15.896 [INFO] [AutoSlay] Action: Selecting room at (9, 2)
+21:46:16.891 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:46:16.891 [INFO] [AutoSlay] Entering Treasure room (Act 1, Floor 10)
+21:46:16.891 [INFO] [AutoSlay] [MemProfile] context=pre-room:Treasure:Act1:F10 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=197.3MB(-13.7MB) Objects=44781(+7596) Resources=8718(+3679) Nodes=12286(+1188) Orphans=883(-170) CachedAssets=1413(+134) MissedCache=0(-8) RootSizeSignals=56(-9) GC0=914(+573) GC1=405(+323) GC2=23(+14) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-3.4MB Objects=+114 Nodes=+7 Orphans=+127
+21:46:16.892 [INFO] [AutoSlay] Action: Waiting for treasure room
+21:46:16.893 [INFO] [AutoSlay] Action: Opening chest
+21:46:18.014 [INFO] [AutoSlay] Action: Picking up relic
+21:46:18.648 [INFO] [AutoSlay] Action: Clicking proceed
+21:46:18.764 [INFO] [AutoSlay] Finished Treasure room
+21:46:19.281 [INFO] [AutoSlay] [MemProfile] context=post-room:Treasure:Act1:F10 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=198.1MB(-12.9MB) Objects=44805(+7620) Resources=8634(+3595) Nodes=12296(+1198) Orphans=757(-296) CachedAssets=1415(+136) MissedCache=2(-6) RootSizeSignals=56(-9) GC0=949(+608) GC1=427(+345) GC2=23(+14) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+816.4KB Objects=+24 Nodes=+10 Orphans=-126
+21:46:19.281 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:46:19.282 [INFO] [AutoSlay] Action: Selecting room at (10, 2)
+21:46:20.417 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:46:20.417 [INFO] [AutoSlay] Entering Elite room (Act 1, Floor 11)
+21:46:20.417 [INFO] [AutoSlay] [MemProfile] context=pre-room:Elite:Act1:F11 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=194.1MB(-16.9MB) Objects=45641(+8456) Resources=8724(+3685) Nodes=12791(+1693) Orphans=869(-184) CachedAssets=1422(+143) MissedCache=2(-6) RootSizeSignals=60(-5) GC0=965(+624) GC1=438(+356) GC2=24(+15) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-4MB Objects=+836 Nodes=+495 Orphans=+112
+21:46:20.417 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:46:20.417 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:46:20.975 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:46:20.975 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:46:20.975 [INFO] [AutoSlay] Using potion: POWER_POTION
+21:46:20.977 [INFO] [AutoSlay] Auto-selected 1 card(s) for selection prompt
+21:46:21.312 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:21.712 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:22.129 [INFO] [AutoSlay] Playing FRIENDSHIP
+21:46:22.512 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:46:22.915 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:46:23.314 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:23.954 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:46:23.954 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:24.355 [INFO] [AutoSlay] Playing UNLEASH
+21:46:24.754 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:46:25.152 [INFO] [AutoSlay] Playing INVOKE
+21:46:25.553 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:26.195 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:46:26.195 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:26.593 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:26.978 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:27.095 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:27.210 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:27.327 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:27.344 [INFO] [AutoSlay] Action: Combat finished
+21:46:27.537 [INFO] [AutoSlay] Finished Elite room
+21:46:27.537 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:46:27.537 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:46:27.537 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:46:28.163 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:46:28.780 [INFO] [AutoSlay] Action: Clicking reward button: RelicReward
+21:46:29.398 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:46:30.050 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:46:30.050 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:46:30.167 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:46:30.584 [INFO] [AutoSlay] Action: Selecting card reward
+21:46:30.587 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:46:30.732 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:46:30.732 [INFO] [AutoSlay] Action: Clicking proceed
+21:46:30.851 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:46:30.868 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:46:30.868 [INFO] [AutoSlay] [MemProfile] context=post-room:Elite:Act1:F11 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=202.1MB(-8.9MB) Objects=46737(+9552) Resources=8846(+3807) Nodes=12841(+1743) Orphans=602(-451) CachedAssets=1437(+158) MissedCache=17(+9) RootSizeSignals=59(-6) GC0=1127(+786) GC1=544(+462) GC2=24(+15) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+8MB Objects=+1096 Nodes=+50 Orphans=-267
+21:46:30.868 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:46:30.869 [INFO] [AutoSlay] Action: Selecting room at (11, 3)
+21:46:31.925 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:46:31.925 [INFO] [AutoSlay] Entering Monster room (Act 1, Floor 12)
+21:46:31.925 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act1:F12 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=195.8MB(-15.2MB) Objects=46435(+9250) Resources=8755(+3716) Nodes=12893(+1795) Orphans=1179(+126) CachedAssets=1422(+143) MissedCache=1(-7) RootSizeSignals=63(-2) GC0=1142(+801) GC1=552(+470) GC2=25(+16) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-6.3MB Objects=-302 Nodes=+52 Orphans=+577
+21:46:31.925 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:46:31.925 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:46:32.465 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:46:32.465 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:46:32.465 [INFO] [AutoSlay] Using potion: HEART_OF_IRON
+21:46:32.782 [INFO] [AutoSlay] Playing BODYGUARD
+21:46:33.182 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:33.582 [INFO] [AutoSlay] Playing INVOKE
+21:46:33.988 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:34.387 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:46:34.783 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:35.444 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:46:35.444 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:46:36.014 [INFO] [AutoSlay] Playing SHIV
+21:46:36.413 [INFO] [AutoSlay] Playing SHIV
+21:46:36.811 [INFO] [AutoSlay] Playing SHIV
+21:46:37.210 [INFO] [AutoSlay] Playing SHIV
+21:46:37.610 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:38.269 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:46:38.269 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:38.668 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:46:39.068 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:39.471 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:39.868 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:40.613 [INFO] [AutoSlay] Action: Turn 4: playing cards
+21:46:40.613 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:46:40.986 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:41.087 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:41.203 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:46:41.304 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:41.420 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:41.439 [INFO] [AutoSlay] Action: Combat finished
+21:46:41.622 [INFO] [AutoSlay] Finished Monster room
+21:46:41.622 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:46:41.622 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:46:41.623 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:46:42.235 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:46:42.969 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:46:42.969 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:46:43.105 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:46:43.519 [INFO] [AutoSlay] Action: Selecting card reward
+21:46:43.522 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:46:43.652 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:46:43.653 [INFO] [AutoSlay] Action: Clicking proceed
+21:46:43.769 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:46:43.788 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:46:43.788 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act1:F12 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=208MB(-3MB) Objects=47047(+9862) Resources=8826(+3787) Nodes=12921(+1823) Orphans=414(-639) CachedAssets=1433(+154) MissedCache=12(+4) RootSizeSignals=59(-6) GC0=1330(+989) GC1=684(+602) GC2=25(+16) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+12.2MB Objects=+612 Nodes=+28 Orphans=-765
+21:46:43.788 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:46:43.790 [INFO] [AutoSlay] Action: Selecting room at (12, 2)
+21:46:44.825 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:46:44.825 [INFO] [AutoSlay] Entering Monster room (Act 1, Floor 13)
+21:46:44.825 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act1:F13 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=198MB(-13MB) Objects=46053(+8868) Resources=8723(+3684) Nodes=12793(+1695) Orphans=1069(+16) CachedAssets=1422(+143) MissedCache=2(-6) RootSizeSignals=63(-2) GC0=1346(+1005) GC1=693(+611) GC2=26(+17) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-10MB Objects=-994 Nodes=-128 Orphans=+655
+21:46:44.825 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:46:44.825 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:46:45.384 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:46:45.384 [INFO] [AutoSlay] Playing BODYGUARD
+21:46:45.798 [INFO] [AutoSlay] Playing UNLEASH
+21:46:46.197 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:46:46.597 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:47.230 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:46:47.231 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:47.617 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:48.018 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:46:48.486 [INFO] [AutoSlay] Playing SHIV
+21:46:48.887 [INFO] [AutoSlay] Playing SHIV
+21:46:49.283 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:49.955 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:46:49.955 [INFO] [AutoSlay] Playing CINDER
+21:46:50.337 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:50.451 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:46:50.568 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:46:50.687 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:50.800 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:50.819 [INFO] [AutoSlay] Action: Combat finished
+21:46:50.997 [INFO] [AutoSlay] Finished Monster room
+21:46:50.997 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:46:50.997 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:46:50.997 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:46:51.629 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:46:52.261 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:46:52.934 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:46:52.934 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:46:53.061 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:46:53.464 [INFO] [AutoSlay] Action: Selecting card reward
+21:46:53.466 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:46:53.598 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:46:53.598 [INFO] [AutoSlay] Action: Clicking proceed
+21:46:53.711 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:46:53.731 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:46:53.731 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act1:F13 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=205.7MB(-5.3MB) Objects=46182(+8997) Resources=8842(+3803) Nodes=12883(+1785) Orphans=257(-796) CachedAssets=1430(+151) MissedCache=10(+2) RootSizeSignals=59(-6) GC0=1492(+1151) GC1=790(+708) GC2=26(+17) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+7.7MB Objects=+129 Nodes=+90 Orphans=-812
+21:46:53.731 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:46:53.733 [INFO] [AutoSlay] Action: Selecting room at (13, 2)
+21:46:54.698 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:46:54.698 [INFO] [AutoSlay] Entering Event room (Act 1, Floor 14)
+21:46:54.699 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act1:F14 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=197.9MB(-13.1MB) Objects=44801(+7616) Resources=8715(+3676) Nodes=12223(+1125) Orphans=931(-122) CachedAssets=1415(+136) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=1505(+1164) GC1=803(+721) GC2=27(+18) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-7.7MB Objects=-1381 Nodes=-660 Orphans=+674
+21:46:54.699 [INFO] [AutoSlay] Action: Waiting for event room
+21:46:54.699 [INFO] [AutoSlay] Action: Selecting event option: WATERLOGGED_SCRIPTORIUM (option: 触手羽毛笔)
+21:46:54.703 [INFO] [AutoSlay] Auto-selected 1 card(s) for selection prompt
+21:46:55.271 [INFO] [AutoSlay] Action: Selecting event option: WATERLOGGED_SCRIPTORIUM (option: 继续)
+21:46:55.381 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+21:46:55.382 [INFO] [AutoSlay] Action: Event room completed
+21:46:55.398 [INFO] [AutoSlay] Finished Event room
+21:46:55.898 [INFO] [AutoSlay] Run already left the event, no proceed needed
+21:46:55.898 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act1:F14 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=200.5MB(-10.5MB) Objects=43594(+6409) Resources=8659(+3620) Nodes=12242(+1144) Orphans=257(-796) CachedAssets=1416(+137) MissedCache=1(-7) RootSizeSignals=55(-10) GC0=1515(+1174) GC1=812(+730) GC2=27(+18) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+2.5MB Objects=-1207 Nodes=+19 Orphans=-674
+21:46:55.898 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:46:55.899 [INFO] [AutoSlay] Action: Selecting room at (14, 2)
+21:46:57.003 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:46:57.003 [INFO] [AutoSlay] Entering Elite room (Act 1, Floor 15)
+21:46:57.003 [INFO] [AutoSlay] [MemProfile] context=pre-room:Elite:Act1:F15 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=196.2MB(-14.8MB) Objects=44722(+7537) Resources=8778(+3739) Nodes=12847(+1749) Orphans=263(-790) CachedAssets=1422(+143) MissedCache=2(-6) RootSizeSignals=59(-6) GC0=1531(+1190) GC1=823(+741) GC2=28(+19) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-4.3MB Objects=+1128 Nodes=+605 Orphans=+6
+21:46:57.003 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:46:57.003 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:46:57.578 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:46:57.578 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:46:57.578 [INFO] [AutoSlay] Using potion: WEAK_POTION
+21:46:57.895 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:46:58.296 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:46:58.693 [INFO] [AutoSlay] Playing CINDER
+21:46:59.111 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:46:59.793 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:46:59.793 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:47:00.197 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:00.595 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:00.993 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:47:01.393 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:02.178 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:47:02.178 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:47:02.576 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:47:02.977 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:47:03.477 [INFO] [AutoSlay] Playing SHIV
+21:47:03.876 [INFO] [AutoSlay] Playing SHIV
+21:47:04.276 [INFO] [AutoSlay] Playing SHIV
+21:47:04.676 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:05.362 [INFO] [AutoSlay] Action: Turn 4: playing cards
+21:47:05.362 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:47:05.762 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:06.148 [INFO] [AutoSlay] Playing UNLEASH
+21:47:06.260 [INFO] [AutoSlay] Playing LEAP
+21:47:06.361 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:47:06.479 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:06.498 [INFO] [AutoSlay] Action: Combat finished
+21:47:06.709 [INFO] [AutoSlay] Finished Elite room
+21:47:06.710 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:47:06.710 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:47:06.710 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:47:07.340 [INFO] [AutoSlay] Action: Clicking reward button: RelicReward
+21:47:07.972 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:47:08.617 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:47:08.617 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:47:08.736 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:47:09.149 [INFO] [AutoSlay] Action: Selecting card reward
+21:47:09.151 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:47:09.301 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:47:09.301 [INFO] [AutoSlay] Action: Clicking proceed
+21:47:09.416 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:47:09.433 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:47:09.434 [INFO] [AutoSlay] [MemProfile] context=post-room:Elite:Act1:F15 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=203.5MB(-7.5MB) Objects=46501(+9316) Resources=8756(+3717) Nodes=12841(+1743) Orphans=267(-786) CachedAssets=1431(+152) MissedCache=11(+3) RootSizeSignals=59(-6) GC0=1742(+1401) GC1=982(+900) GC2=28(+19) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+7.3MB Objects=+1779 Nodes=-6 Orphans=+4
+21:47:09.434 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:47:09.435 [INFO] [AutoSlay] Action: Selecting room at (15, 2)
+21:47:10.481 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:47:10.481 [INFO] [AutoSlay] Entering RestSite room (Act 1, Floor 16)
+21:47:10.482 [INFO] [AutoSlay] [MemProfile] context=pre-room:RestSite:Act1:F16 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=197.5MB(-13.5MB) Objects=44992(+7807) Resources=8776(+3737) Nodes=12320(+1222) Orphans=895(-158) CachedAssets=1417(+138) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=1758(+1417) GC1=993(+911) GC2=29(+20) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-6MB Objects=-1509 Nodes=-521 Orphans=+628
+21:47:10.482 [INFO] [AutoSlay] Action: Waiting for rest site room
+21:47:10.482 [INFO] [AutoSlay] Action: Selecting rest site option: SmithRestSiteOption
+21:47:10.482 [INFO] [AutoSlay] Auto-selected 1 card(s) for selection prompt
+21:47:10.924 [INFO] [AutoSlay] Action: Clicking proceed
+21:47:11.058 [INFO] [AutoSlay] Finished RestSite room
+21:47:11.558 [INFO] [AutoSlay] [MemProfile] context=post-room:RestSite:Act1:F16 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=200MB(-11MB) Objects=44102(+6917) Resources=8714(+3675) Nodes=12348(+1250) Orphans=267(-786) CachedAssets=1418(+139) MissedCache=1(-7) RootSizeSignals=55(-10) GC0=1776(+1435) GC1=1008(+926) GC2=29(+20) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+2.5MB Objects=-890 Nodes=+28 Orphans=-628
+21:47:11.558 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:47:11.560 [INFO] [AutoSlay] Action: Selecting room at (16, 3)
+21:47:12.685 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:47:12.685 [INFO] [AutoSlay] Entering Boss room (Act 1, Floor 17)
+21:47:12.685 [INFO] [AutoSlay] [MemProfile] context=pre-room:Boss:Act1:F17 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=197.5MB(-13.5MB) Objects=44917(+7732) Resources=8813(+3774) Nodes=12800(+1702) Orphans=368(-685) CachedAssets=1423(+144) MissedCache=1(-7) RootSizeSignals=59(-6) GC0=1792(+1451) GC1=1022(+940) GC2=30(+21) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-2.4MB Objects=+815 Nodes=+452 Orphans=+101
+21:47:12.686 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:47:12.686 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:47:13.244 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:47:13.244 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:13.643 [INFO] [AutoSlay] Playing SUCKER_PUNCH
+21:47:14.046 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:47:14.443 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:47:14.834 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:15.486 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:47:15.487 [INFO] [AutoSlay] Playing UNLEASH
+21:47:15.890 [INFO] [AutoSlay] Playing BODYGUARD
+21:47:16.288 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:16.687 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:47:17.091 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:17.741 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:47:17.741 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:47:18.138 [INFO] [AutoSlay] Playing BECKON
+21:47:18.541 [INFO] [AutoSlay] Playing LEAP
+21:47:18.941 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:19.309 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:47:19.422 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:19.442 [INFO] [AutoSlay] Action: Combat finished
+21:47:19.663 [INFO] [AutoSlay] Finished Boss room
+21:47:19.663 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:47:19.663 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:47:19.663 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:47:20.279 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:47:20.892 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:47:21.786 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:47:21.786 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:47:21.894 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:47:22.309 [INFO] [AutoSlay] Action: Selecting card reward
+21:47:22.311 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:47:22.462 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:47:22.462 [INFO] [AutoSlay] Action: Clicking proceed
+21:47:23.126 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:47:23.513 [INFO] [AutoSlay] [MemProfile] context=post-room:Boss:Act1:F17 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=201MB(-10MB) Objects=48008(+10823) Resources=8704(+3665) Nodes=13638(+2540) Orphans=904(-149) CachedAssets=1419(+140) MissedCache=8(+0) RootSizeSignals=59(-6) GC0=1959(+1618) GC1=1129(+1047) GC2=32(+23) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+3.5MB Objects=+3091 Nodes=+838 Orphans=+536
+21:47:23.513 [INFO] [AutoSlay] Post-boss transition: room type is now Map
+21:47:23.515 [INFO] [AutoSlay] [MemProfile] context=act-transition:Act2 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=201MB(-10MB) Objects=48008(+10823) Resources=8704(+3665) Nodes=13638(+2540) Orphans=904(-149) CachedAssets=1419(+140) MissedCache=8(+0) RootSizeSignals=59(-6) GC0=1959(+1618) GC1=1129(+1047) GC2=32(+23) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+43.2KB Objects=+0 Nodes=+0 Orphans=+0
+21:47:23.515 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:47:23.629 [INFO] [AutoSlay] Action: Selecting room at (0, 3)
+21:47:24.750 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:47:24.750 [INFO] [AutoSlay] Act 2 entered: act=HIVE, boss=THE_INSATIABLE_BOSS, map=SpoilsActMap, dominion=none
+21:47:24.750 [INFO] [AutoSlay] Entering Event room (Act 2, Floor 1)
+21:47:24.751 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act2:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=196.5MB(-14.5MB) Objects=43644(+6459) Resources=8649(+3610) Nodes=12149(+1051) Orphans=412(-641) CachedAssets=1415(+136) MissedCache=1(-7) RootSizeSignals=56(-9) GC0=1974(+1633) GC1=1139(+1057) GC2=33(+24) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-4.5MB Objects=-4364 Nodes=-1489 Orphans=-492
+21:47:24.751 [INFO] [AutoSlay] Action: Waiting for event room
+21:47:24.751 [INFO] [AutoSlay] Detected Ancient event, clicking through dialogue
+21:47:24.751 [INFO] [AutoSlay] Ancient dialogue finished, 3 options available
+21:47:24.751 [INFO] [AutoSlay] Action: Selecting event option: PAEL (option: 佩尔之牙)
+21:47:24.756 [INFO] [AutoSlay] Auto-selected 5 card(s) for selection prompt
+21:47:25.274 [INFO] [AutoSlay] Action: Selecting event option: PAEL (option: 继续)
+21:47:25.401 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+21:47:25.401 [INFO] [AutoSlay] Action: Event room completed
+21:47:25.421 [INFO] [AutoSlay] Finished Event room
+21:47:25.930 [INFO] [AutoSlay] Run already left the event, no proceed needed
+21:47:25.930 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act2:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=217MB(+6MB) Objects=43490(+6305) Resources=8648(+3609) Nodes=12276(+1178) Orphans=244(-809) CachedAssets=1416(+137) MissedCache=2(-6) RootSizeSignals=56(-9) GC0=1984(+1643) GC1=1142(+1060) GC2=33(+24) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+20.5MB Objects=-154 Nodes=+127 Orphans=-168
+21:47:25.930 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:47:25.933 [INFO] [AutoSlay] Action: Selecting room at (1, 2)
+21:47:27.177 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:47:27.177 [INFO] [AutoSlay] Entering Monster room (Act 2, Floor 2)
+21:47:27.177 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act2:F2 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=195.9MB(-15.1MB) Objects=44774(+7589) Resources=8717(+3678) Nodes=12706(+1608) Orphans=432(-621) CachedAssets=1423(+144) MissedCache=2(-6) RootSizeSignals=60(-5) GC0=2001(+1660) GC1=1156(+1074) GC2=34(+25) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-21.1MB Objects=+1284 Nodes=+430 Orphans=+188
+21:47:27.177 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:47:27.177 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:47:27.727 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:47:27.727 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:47:27.727 [INFO] [AutoSlay] Using potion: FIRE_POTION
+21:47:28.047 [INFO] [AutoSlay] Playing UNLEASH
+21:47:28.432 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:28.829 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:47:29.314 [INFO] [AutoSlay] Playing SHIV
+21:47:29.833 [INFO] [AutoSlay] Playing SHIV
+21:47:30.230 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:47:30.630 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:31.301 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:47:31.301 [INFO] [AutoSlay] Playing INVOKE
+21:47:31.698 [INFO] [AutoSlay] Playing SQUEEZE
+21:47:32.098 [INFO] [AutoSlay] Playing CINDER
+21:47:32.481 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:47:32.591 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:32.616 [INFO] [AutoSlay] Action: Combat finished
+21:47:32.789 [INFO] [AutoSlay] Finished Monster room
+21:47:32.789 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:47:32.789 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:47:32.789 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:47:33.416 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:47:34.165 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:47:34.166 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:47:34.301 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:47:34.717 [INFO] [AutoSlay] Action: Selecting card reward
+21:47:34.719 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:47:34.849 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:47:34.849 [INFO] [AutoSlay] Action: Clicking proceed
+21:47:34.956 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:47:34.967 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:47:34.968 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act2:F2 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=318.4MB(+107.4MB) Objects=45569(+8384) Resources=8722(+3683) Nodes=12726(+1628) Orphans=254(-799) CachedAssets=1431(+152) MissedCache=10(+2) RootSizeSignals=59(-6) GC0=2117(+1776) GC1=1233(+1151) GC2=34(+25) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+122.5MB Objects=+795 Nodes=+20 Orphans=-178
+21:47:34.968 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:47:34.969 [INFO] [AutoSlay] Action: Selecting room at (2, 2)
+21:47:36.266 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:47:36.266 [INFO] [AutoSlay] Entering Monster room (Act 2, Floor 3)
+21:47:36.266 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act2:F3 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=198.5MB(-12.4MB) Objects=45749(+8564) Resources=8721(+3682) Nodes=12888(+1790) Orphans=817(-236) CachedAssets=1422(+143) MissedCache=2(-6) RootSizeSignals=63(-2) GC0=2133(+1792) GC1=1243(+1161) GC2=35(+26) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-119.9MB Objects=+180 Nodes=+162 Orphans=+563
+21:47:36.266 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:47:36.266 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:47:36.793 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:47:36.794 [INFO] [AutoSlay] Playing CINDER
+21:47:37.210 [INFO] [AutoSlay] Playing LEAP
+21:47:37.606 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:38.007 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:47:38.406 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:39.008 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:47:39.008 [INFO] [AutoSlay] Playing BODYGUARD
+21:47:39.407 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:39.809 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:47:40.206 [INFO] [AutoSlay] Playing BULK_UP
+21:47:40.590 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:41.233 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:47:41.233 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:41.632 [INFO] [AutoSlay] Playing INVOKE
+21:47:42.027 [INFO] [AutoSlay] Playing SQUEEZE
+21:47:42.427 [INFO] [AutoSlay] Playing UNLEASH
+21:47:42.827 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:47:43.231 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:43.828 [INFO] [AutoSlay] Action: Turn 4: playing cards
+21:47:43.829 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:47:44.400 [INFO] [AutoSlay] Playing SHIV
+21:47:44.791 [INFO] [AutoSlay] Playing SHIV
+21:47:45.328 [INFO] [AutoSlay] Playing SHIV
+21:47:45.703 [INFO] [AutoSlay] Playing SHIV
+21:47:46.103 [INFO] [AutoSlay] Playing INVOKE
+21:47:46.506 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:47.099 [INFO] [AutoSlay] Action: Turn 5: playing cards
+21:47:47.100 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:47.470 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:47:47.570 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:47:47.688 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:47:47.790 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:47.811 [INFO] [AutoSlay] Action: Combat finished
+21:47:48.002 [INFO] [AutoSlay] Finished Monster room
+21:47:48.002 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:47:48.002 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:47:48.002 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:47:48.618 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:47:49.254 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:47:49.987 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:47:49.987 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:47:50.105 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:47:50.520 [INFO] [AutoSlay] Action: Selecting card reward
+21:47:50.522 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:47:50.671 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:47:50.671 [INFO] [AutoSlay] Action: Clicking proceed
+21:47:50.790 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:47:50.802 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:47:50.803 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act2:F3 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=291.5MB(+80.5MB) Objects=45682(+8497) Resources=8802(+3763) Nodes=12780(+1682) Orphans=297(-756) CachedAssets=1432(+153) MissedCache=12(+4) RootSizeSignals=59(-6) GC0=2366(+2025) GC1=1405(+1323) GC2=36(+27) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+93MB Objects=-67 Nodes=-108 Orphans=-520
+21:47:50.803 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:47:50.804 [INFO] [AutoSlay] Action: Selecting room at (3, 1)
+21:47:51.846 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:47:51.847 [INFO] [AutoSlay] Entering Event room (Act 2, Floor 4)
+21:47:51.847 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act2:F4 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=198.7MB(-12.3MB) Objects=44725(+7540) Resources=8749(+3710) Nodes=12107(+1009) Orphans=959(-94) CachedAssets=1415(+136) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=2379(+2038) GC1=1416(+1334) GC2=37(+28) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-92.9MB Objects=-957 Nodes=-673 Orphans=+662
+21:47:51.847 [INFO] [AutoSlay] Action: Waiting for event room
+21:47:51.847 [INFO] [AutoSlay] Action: Selecting event option: INFESTED_AUTOMATON (option: 学习)
+21:47:52.151 [INFO] [AutoSlay] Action: Selecting event option: INFESTED_AUTOMATON (option: 继续)
+21:47:52.262 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+21:47:52.262 [INFO] [AutoSlay] Action: Event room completed
+21:47:52.278 [INFO] [AutoSlay] Finished Event room
+21:47:52.778 [INFO] [AutoSlay] Run already left the event, no proceed needed
+21:47:52.778 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act2:F4 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=211.6MB(+569.1KB) Objects=43541(+6356) Resources=8701(+3662) Nodes=12127(+1029) Orphans=297(-756) CachedAssets=1416(+137) MissedCache=1(-7) RootSizeSignals=55(-10) GC0=2389(+2048) GC1=1423(+1341) GC2=37(+28) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+12.9MB Objects=-1184 Nodes=+20 Orphans=-662
+21:47:52.778 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:47:52.780 [INFO] [AutoSlay] Action: Selecting room at (4, 0)
+21:47:53.742 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:47:53.742 [INFO] [AutoSlay] Entering Event room (Act 2, Floor 5)
+21:47:53.742 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act2:F5 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=197.4MB(-13.6MB) Objects=43631(+6446) Resources=8754(+3715) Nodes=12149(+1051) Orphans=329(-724) CachedAssets=1415(+136) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=2403(+2062) GC1=1433(+1351) GC2=38(+29) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-14.2MB Objects=+90 Nodes=+22 Orphans=+32
+21:47:53.742 [INFO] [AutoSlay] Action: Waiting for event room
+21:47:53.742 [INFO] [AutoSlay] Action: Selecting event option: BUGSLAYER (option: 学习杀灭的技巧)
+21:47:54.145 [INFO] [AutoSlay] Action: Selecting event option: BUGSLAYER (option: 继续)
+21:47:54.257 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+21:47:54.257 [INFO] [AutoSlay] Action: Event room completed
+21:47:54.272 [INFO] [AutoSlay] Finished Event room
+21:47:54.792 [INFO] [AutoSlay] Run already left the event, no proceed needed
+21:47:54.792 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act2:F5 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=210.2MB(-819.5KB) Objects=43508(+6323) Resources=8704(+3665) Nodes=12171(+1073) Orphans=264(-789) CachedAssets=1415(+136) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=2414(+2073) GC1=1442(+1360) GC2=38(+29) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+12.8MB Objects=-123 Nodes=+22 Orphans=-65
+21:47:54.792 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:47:54.794 [INFO] [AutoSlay] Action: Selecting room at (5, 1)
+21:47:55.916 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:47:55.916 [INFO] [AutoSlay] Entering Monster room (Act 2, Floor 6)
+21:47:55.917 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act2:F6 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=197.7MB(-13.2MB) Objects=44722(+7537) Resources=8773(+3734) Nodes=12782(+1684) Orphans=306(-747) CachedAssets=1421(+142) MissedCache=1(-7) RootSizeSignals=59(-6) GC0=2430(+2089) GC1=1456(+1374) GC2=39(+30) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-12.4MB Objects=+1214 Nodes=+611 Orphans=+42
+21:47:55.917 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:47:55.917 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:47:56.468 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:47:56.468 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:47:56.468 [INFO] [AutoSlay] Using potion: DEXTERITY_POTION
+21:47:56.794 [INFO] [AutoSlay] Playing CINDER
+21:47:57.212 [INFO] [AutoSlay] Playing UNLEASH
+21:47:57.608 [INFO] [AutoSlay] Playing INVOKE
+21:47:58.008 [INFO] [AutoSlay] Playing BULK_UP
+21:47:58.398 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:47:59.061 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:47:59.061 [INFO] [AutoSlay] Playing BUBBLE_BUBBLE
+21:47:59.439 [INFO] [AutoSlay] Playing TOXIC
+21:47:59.836 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:00.236 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:48:00.638 [INFO] [AutoSlay] Playing EXTERMINATE
+21:48:01.039 [INFO] [AutoSlay] Playing TOXIC
+21:48:01.436 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:48:01.840 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:02.485 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:48:02.486 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:02.879 [INFO] [AutoSlay] Playing TOXIC
+21:48:03.385 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:48:03.786 [INFO] [AutoSlay] Playing TOXIC
+21:48:04.188 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:48:04.592 [INFO] [AutoSlay] Playing LEAP
+21:48:04.989 [INFO] [AutoSlay] Playing BODYGUARD
+21:48:05.387 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:06.061 [INFO] [AutoSlay] Action: Turn 4: playing cards
+21:48:06.061 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:48:06.439 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:48:06.541 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:06.658 [INFO] [AutoSlay] Playing SQUEEZE
+21:48:06.772 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:06.794 [INFO] [AutoSlay] Action: Combat finished
+21:48:06.998 [INFO] [AutoSlay] Finished Monster room
+21:48:06.998 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:48:06.998 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:48:06.998 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:48:07.629 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:48:08.253 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:48:08.897 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:48:08.897 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:48:09.009 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:48:09.429 [INFO] [AutoSlay] Action: Selecting card reward
+21:48:09.432 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:48:09.563 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:48:09.563 [INFO] [AutoSlay] Action: Clicking proceed
+21:48:09.677 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:48:09.694 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:48:09.694 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act2:F6 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=297.4MB(+86.4MB) Objects=45492(+8307) Resources=8808(+3769) Nodes=12768(+1670) Orphans=274(-779) CachedAssets=1432(+153) MissedCache=12(+4) RootSizeSignals=59(-6) GC0=2660(+2319) GC1=1626(+1544) GC2=40(+31) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+99.6MB Objects=+770 Nodes=-14 Orphans=-32
+21:48:09.694 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:48:09.695 [INFO] [AutoSlay] Action: Selecting room at (6, 2)
+21:48:10.829 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:48:10.829 [INFO] [AutoSlay] Entering RestSite room (Act 2, Floor 7)
+21:48:10.829 [INFO] [AutoSlay] [MemProfile] context=pre-room:RestSite:Act2:F7 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=200MB(-11MB) Objects=45039(+7854) Resources=8819(+3780) Nodes=12274(+1176) Orphans=906(-147) CachedAssets=1417(+138) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=2677(+2336) GC1=1638(+1556) GC2=41(+32) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-97.4MB Objects=-453 Nodes=-494 Orphans=+632
+21:48:10.829 [INFO] [AutoSlay] Action: Waiting for rest site room
+21:48:10.829 [INFO] [AutoSlay] Action: Selecting rest site option: HealRestSiteOption
+21:48:11.287 [INFO] [AutoSlay] Action: Clicking proceed
+21:48:11.424 [INFO] [AutoSlay] Finished RestSite room
+21:48:11.938 [INFO] [AutoSlay] [MemProfile] context=post-room:RestSite:Act2:F7 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=224.6MB(+13.6MB) Objects=44166(+6981) Resources=8771(+3732) Nodes=12218(+1120) Orphans=306(-747) CachedAssets=1417(+138) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=2696(+2355) GC1=1651(+1569) GC2=41(+32) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+24.6MB Objects=-873 Nodes=-56 Orphans=-600
+21:48:11.938 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:48:11.939 [INFO] [AutoSlay] Action: Selecting room at (7, 3)
+21:48:13.167 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:48:13.167 [INFO] [AutoSlay] Entering Monster room (Act 2, Floor 8)
+21:48:13.168 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act2:F8 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=199.7MB(-11.3MB) Objects=45197(+8012) Resources=8881(+3842) Nodes=12812(+1714) Orphans=434(-619) CachedAssets=1428(+149) MissedCache=5(-3) RootSizeSignals=59(-6) GC0=2714(+2373) GC1=1665(+1583) GC2=42(+33) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-24.9MB Objects=+1031 Nodes=+594 Orphans=+128
+21:48:13.168 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:48:13.168 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:48:13.697 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:48:13.697 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:48:13.698 [INFO] [AutoSlay] Using potion: SWIFT_POTION
+21:48:14.016 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:48:14.400 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:48:14.800 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:15.201 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:48:15.604 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:48:16.002 [INFO] [AutoSlay] Playing BODYGUARD
+21:48:16.402 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:16.800 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:17.432 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:48:17.432 [INFO] [AutoSlay] Playing UNLEASH
+21:48:17.850 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:18.252 [INFO] [AutoSlay] Playing BUBBLE_BUBBLE
+21:48:18.652 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:19.052 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:19.762 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:48:19.762 [INFO] [AutoSlay] Playing LEAP
+21:48:20.157 [INFO] [AutoSlay] Playing SUCKER_PUNCH
+21:48:20.556 [INFO] [AutoSlay] Playing EXTERMINATE
+21:48:20.927 [INFO] [AutoSlay] Playing CINDER
+21:48:21.049 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:48:21.161 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:21.183 [INFO] [AutoSlay] Action: Combat finished
+21:48:21.590 [INFO] [AutoSlay] Finished Monster room
+21:48:21.590 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:48:21.590 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:48:21.590 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:48:22.204 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:48:22.927 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:48:22.927 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:48:23.040 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:48:23.442 [INFO] [AutoSlay] Action: Selecting card reward
+21:48:23.444 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:48:23.595 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:48:23.595 [INFO] [AutoSlay] Action: Clicking proceed
+21:48:23.706 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:48:23.722 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:48:23.723 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act2:F8 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=245.2MB(+34.2MB) Objects=45170(+7985) Resources=8774(+3735) Nodes=12725(+1627) Orphans=284(-769) CachedAssets=1435(+156) MissedCache=12(+4) RootSizeSignals=59(-6) GC0=2894(+2553) GC1=1796(+1714) GC2=43(+34) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+45.5MB Objects=-27 Nodes=-87 Orphans=-150
+21:48:23.723 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:48:23.724 [INFO] [AutoSlay] Action: Selecting room at (8, 3)
+21:48:24.779 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:48:24.779 [INFO] [AutoSlay] Entering Treasure room (Act 2, Floor 9)
+21:48:24.780 [INFO] [AutoSlay] [MemProfile] context=pre-room:Treasure:Act2:F9 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=202.6MB(-8.4MB) Objects=44802(+7617) Resources=8721(+3682) Nodes=12198(+1100) Orphans=898(-155) CachedAssets=1415(+136) MissedCache=0(-8) RootSizeSignals=60(-5) GC0=2909(+2568) GC1=1807(+1725) GC2=44(+35) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-42.7MB Objects=-368 Nodes=-527 Orphans=+614
+21:48:24.780 [INFO] [AutoSlay] Action: Waiting for treasure room
+21:48:24.780 [INFO] [AutoSlay] Action: Opening chest
+21:48:25.921 [INFO] [AutoSlay] Action: Picking up relic
+21:48:26.536 [INFO] [AutoSlay] Action: Clicking proceed
+21:48:26.672 [INFO] [AutoSlay] Finished Treasure room
+21:48:27.189 [INFO] [AutoSlay] [MemProfile] context=post-room:Treasure:Act2:F9 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=244.9MB(+33.9MB) Objects=44183(+6998) Resources=8677(+3638) Nodes=12208(+1110) Orphans=350(-703) CachedAssets=1417(+138) MissedCache=2(-6) RootSizeSignals=56(-9) GC0=2951(+2610) GC1=1839(+1757) GC2=44(+35) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+42.3MB Objects=-619 Nodes=+10 Orphans=-548
+21:48:27.189 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:48:27.190 [INFO] [AutoSlay] Action: Selecting room at (9, 4)
+21:48:28.521 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:48:28.521 [INFO] [AutoSlay] Entering Elite room (Act 2, Floor 10)
+21:48:28.522 [INFO] [AutoSlay] [MemProfile] context=pre-room:Elite:Act2:F10 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=199.9MB(-11.1MB) Objects=44885(+7700) Resources=8769(+3730) Nodes=12641(+1543) Orphans=463(-590) CachedAssets=1423(+144) MissedCache=2(-6) RootSizeSignals=60(-5) GC0=2969(+2628) GC1=1853(+1771) GC2=45(+36) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-45MB Objects=+702 Nodes=+433 Orphans=+113
+21:48:28.522 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:48:28.522 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:48:29.094 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:48:29.095 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:48:29.513 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:29.912 [INFO] [AutoSlay] Playing CINDER
+21:48:30.343 [INFO] [AutoSlay] Playing BULK_UP
+21:48:30.749 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:31.327 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:48:31.328 [INFO] [AutoSlay] Playing SQUEEZE
+21:48:31.691 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:32.090 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:48:32.493 [INFO] [AutoSlay] Playing BODYGUARD
+21:48:32.905 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:48:33.309 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:33.878 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:48:33.879 [INFO] [AutoSlay] Playing INVOKE
+21:48:34.260 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:34.684 [INFO] [AutoSlay] Playing EXTERMINATE
+21:48:35.069 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:48:35.182 [INFO] [AutoSlay] Playing UNLEASH
+21:48:35.302 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:35.323 [INFO] [AutoSlay] Action: Combat finished
+21:48:35.647 [INFO] [AutoSlay] Finished Elite room
+21:48:35.647 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:48:35.648 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:48:35.648 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:48:36.280 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:48:36.915 [INFO] [AutoSlay] Action: Clicking reward button: RelicReward
+21:48:37.530 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:48:38.302 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:48:38.302 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:48:38.411 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:48:38.832 [INFO] [AutoSlay] Action: Selecting card reward
+21:48:38.834 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:48:38.961 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:48:38.961 [INFO] [AutoSlay] Action: Clicking proceed
+21:48:39.078 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:48:39.094 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:48:39.095 [INFO] [AutoSlay] [MemProfile] context=post-room:Elite:Act2:F10 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=251.4MB(+40.4MB) Objects=45416(+8231) Resources=8888(+3849) Nodes=12723(+1625) Orphans=327(-726) CachedAssets=1439(+160) MissedCache=18(+10) RootSizeSignals=59(-6) GC0=3151(+2810) GC1=1991(+1909) GC2=46(+37) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+51.6MB Objects=+531 Nodes=+82 Orphans=-136
+21:48:39.095 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:48:39.096 [INFO] [AutoSlay] Action: Selecting room at (10, 5)
+21:48:40.215 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:48:40.215 [INFO] [AutoSlay] Entering RestSite room (Act 2, Floor 11)
+21:48:40.215 [INFO] [AutoSlay] [MemProfile] context=pre-room:RestSite:Act2:F11 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=200.7MB(-10.3MB) Objects=45132(+7947) Resources=8826(+3787) Nodes=12298(+1200) Orphans=888(-165) CachedAssets=1418(+139) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=3168(+2827) GC1=2005(+1923) GC2=47(+38) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-50.8MB Objects=-284 Nodes=-425 Orphans=+561
+21:48:40.216 [INFO] [AutoSlay] Action: Waiting for rest site room
+21:48:40.216 [INFO] [AutoSlay] Action: Selecting rest site option: HealRestSiteOption
+21:48:40.658 [INFO] [AutoSlay] Action: Clicking proceed
+21:48:40.789 [INFO] [AutoSlay] Finished RestSite room
+21:48:41.310 [INFO] [AutoSlay] [MemProfile] context=post-room:RestSite:Act2:F11 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=222.4MB(+11.4MB) Objects=44387(+7202) Resources=8778(+3739) Nodes=12238(+1140) Orphans=359(-694) CachedAssets=1418(+139) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=3188(+2847) GC1=2019(+1937) GC2=47(+38) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+21.8MB Objects=-745 Nodes=-60 Orphans=-529
+21:48:41.310 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:48:41.311 [INFO] [AutoSlay] Action: Selecting room at (11, 4)
+21:48:42.558 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:48:42.558 [INFO] [AutoSlay] Entering Elite room (Act 2, Floor 12)
+21:48:42.558 [INFO] [AutoSlay] [MemProfile] context=pre-room:Elite:Act2:F12 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=199.5MB(-11.5MB) Objects=45083(+7898) Resources=8857(+3818) Nodes=12654(+1556) Orphans=487(-566) CachedAssets=1422(+143) MissedCache=2(-6) RootSizeSignals=59(-6) GC0=3206(+2865) GC1=2033(+1951) GC2=48(+39) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-22.9MB Objects=+696 Nodes=+416 Orphans=+128
+21:48:42.558 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:48:42.558 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:48:43.082 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:48:43.082 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:48:43.082 [INFO] [AutoSlay] Using potion: RADIANT_TINCTURE
+21:48:43.397 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:48:43.817 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:48:44.228 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:48:44.627 [INFO] [AutoSlay] Playing LEAP
+21:48:45.028 [INFO] [AutoSlay] Playing FEAR
+21:48:45.432 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:46.086 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:48:46.087 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:46.484 [INFO] [AutoSlay] Playing EXTERMINATE
+21:48:46.902 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:47.301 [INFO] [AutoSlay] Playing BODYGUARD
+21:48:47.705 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:48.100 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:48.791 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:48:48.791 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:48:49.167 [INFO] [AutoSlay] Playing CINDER
+21:48:49.567 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:48:49.673 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:49.693 [INFO] [AutoSlay] Action: Combat finished
+21:48:49.947 [INFO] [AutoSlay] Finished Elite room
+21:48:49.947 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:48:49.947 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:48:49.948 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:48:50.576 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:48:51.192 [INFO] [AutoSlay] Action: Clicking reward button: RelicReward
+21:48:51.808 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:48:52.570 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:48:52.570 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:48:52.704 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:48:53.115 [INFO] [AutoSlay] Action: Selecting card reward
+21:48:53.117 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:48:53.265 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:48:53.265 [INFO] [AutoSlay] Action: Clicking proceed
+21:48:53.386 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:48:53.399 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:48:53.399 [INFO] [AutoSlay] [MemProfile] context=post-room:Elite:Act2:F12 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=263.7MB(+52.7MB) Objects=45589(+8404) Resources=8752(+3713) Nodes=12764(+1666) Orphans=436(-617) CachedAssets=1435(+156) MissedCache=15(+7) RootSizeSignals=59(-6) GC0=3403(+3062) GC1=2179(+2097) GC2=49(+40) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+64.2MB Objects=+506 Nodes=+110 Orphans=-51
+21:48:53.399 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:48:53.401 [INFO] [AutoSlay] Action: Selecting room at (12, 3)
+21:48:54.533 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:48:54.533 [INFO] [AutoSlay] Entering Monster room (Act 2, Floor 13)
+21:48:54.533 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act2:F13 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=202.2MB(-8.8MB) Objects=46186(+9001) Resources=8733(+3694) Nodes=12762(+1664) Orphans=1037(-16) CachedAssets=1422(+143) MissedCache=2(-6) RootSizeSignals=63(-2) GC0=3420(+3079) GC1=2192(+2110) GC2=50(+41) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-61.5MB Objects=+597 Nodes=-2 Orphans=+601
+21:48:54.533 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:48:54.533 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:48:55.089 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:48:55.089 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:48:55.089 [INFO] [AutoSlay] Using potion: BOTTLED_POTENTIAL
+21:48:55.421 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:48:55.824 [INFO] [AutoSlay] Playing SUCKER_PUNCH
+21:48:56.237 [INFO] [AutoSlay] Playing ASHEN_STRIKE
+21:48:56.638 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:48:57.042 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:48:57.803 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:48:57.803 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:48:58.421 [INFO] [AutoSlay] Playing SHIV
+21:48:58.824 [INFO] [AutoSlay] Playing SHIV
+21:48:59.225 [INFO] [AutoSlay] Playing SHIV
+21:48:59.621 [INFO] [AutoSlay] Playing SHIV
+21:49:00.021 [INFO] [AutoSlay] Playing SHIV
+21:49:00.519 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:49:00.905 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:01.497 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:49:01.498 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:49:01.874 [INFO] [AutoSlay] Playing UNLEASH
+21:49:02.363 [INFO] [AutoSlay] Playing RAIN_SHOT
+21:49:02.670 [INFO] [AutoSlay] Playing LEAP
+21:49:02.787 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:02.901 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:02.928 [INFO] [AutoSlay] Action: Combat finished
+21:49:03.122 [INFO] [AutoSlay] Finished Monster room
+21:49:03.122 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:49:03.122 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:49:03.122 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:49:03.754 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:49:04.386 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:49:05.033 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:49:05.033 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:49:05.142 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:49:05.545 [INFO] [AutoSlay] Action: Selecting card reward
+21:49:05.547 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:49:05.676 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:49:05.676 [INFO] [AutoSlay] Action: Clicking proceed
+21:49:05.793 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:49:05.814 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:49:05.814 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act2:F13 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=275.2MB(+64.2MB) Objects=45902(+8717) Resources=8746(+3707) Nodes=12714(+1616) Orphans=547(-506) CachedAssets=1434(+155) MissedCache=14(+6) RootSizeSignals=59(-6) GC0=3636(+3295) GC1=2358(+2276) GC2=51(+42) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+73.1MB Objects=-284 Nodes=-48 Orphans=-490
+21:49:05.814 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:49:05.816 [INFO] [AutoSlay] Action: Selecting room at (13, 3)
+21:49:06.999 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:49:06.999 [INFO] [AutoSlay] Entering Monster room (Act 2, Floor 14)
+21:49:06.999 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act2:F14 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=202.9MB(-8.1MB) Objects=46245(+9060) Resources=8755(+3716) Nodes=12682(+1584) Orphans=1110(+57) CachedAssets=1423(+144) MissedCache=1(-7) RootSizeSignals=63(-2) GC0=3654(+3313) GC1=2372(+2290) GC2=52(+43) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-72.3MB Objects=+343 Nodes=-32 Orphans=+563
+21:49:06.999 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:49:06.999 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:49:07.561 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:49:07.562 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:49:07.936 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:49:08.317 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:08.735 [INFO] [AutoSlay] Playing INVOKE
+21:49:09.119 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:49:09.520 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:10.189 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:49:10.189 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:10.587 [INFO] [AutoSlay] Playing BUBBLE_BUBBLE
+21:49:10.968 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:49:11.371 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:49:11.768 [INFO] [AutoSlay] Playing LEAP
+21:49:12.173 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:12.819 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:49:12.820 [INFO] [AutoSlay] Playing EXTERMINATE
+21:49:13.203 [INFO] [AutoSlay] Playing RAIN_SHOT
+21:49:13.318 [INFO] [AutoSlay] Playing BODYGUARD
+21:49:13.438 [INFO] [AutoSlay] Playing BULK_UP
+21:49:13.555 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:49:13.671 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:13.690 [INFO] [AutoSlay] Action: Combat finished
+21:49:13.875 [INFO] [AutoSlay] Finished Monster room
+21:49:13.875 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:49:13.875 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:49:13.875 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:49:14.509 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:49:15.117 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:49:15.861 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:49:15.861 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:49:15.974 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:49:16.374 [INFO] [AutoSlay] Action: Selecting card reward
+21:49:16.377 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:49:16.510 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:49:16.510 [INFO] [AutoSlay] Action: Clicking proceed
+21:49:16.627 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:49:16.642 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:49:16.643 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act2:F14 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=248.3MB(+37.3MB) Objects=45869(+8684) Resources=8858(+3819) Nodes=12888(+1790) Orphans=390(-663) CachedAssets=1439(+160) MissedCache=17(+9) RootSizeSignals=59(-6) GC0=3835(+3494) GC1=2515(+2433) GC2=53(+44) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+45.4MB Objects=-376 Nodes=+206 Orphans=-720
+21:49:16.643 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:49:16.644 [INFO] [AutoSlay] Action: Selecting room at (14, 4)
+21:49:17.782 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:49:17.782 [INFO] [AutoSlay] Entering RestSite room (Act 2, Floor 15)
+21:49:17.782 [INFO] [AutoSlay] [MemProfile] context=pre-room:RestSite:Act2:F15 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=202.7MB(-8.3MB) Objects=45715(+8530) Resources=8857(+3818) Nodes=12302(+1204) Orphans=1114(+61) CachedAssets=1419(+140) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=3854(+3513) GC1=2529(+2447) GC2=54(+45) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-45.6MB Objects=-154 Nodes=-586 Orphans=+724
+21:49:17.782 [INFO] [AutoSlay] Action: Waiting for rest site room
+21:49:17.783 [INFO] [AutoSlay] Action: Selecting rest site option: HealRestSiteOption
+21:49:18.234 [INFO] [AutoSlay] Action: Clicking proceed
+21:49:18.367 [INFO] [AutoSlay] Finished RestSite room
+21:49:18.884 [INFO] [AutoSlay] [MemProfile] context=post-room:RestSite:Act2:F15 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=230.2MB(+19.2MB) Objects=44661(+7476) Resources=8797(+3758) Nodes=12245(+1147) Orphans=422(-631) CachedAssets=1419(+140) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=3876(+3535) GC1=2542(+2460) GC2=54(+45) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+27.5MB Objects=-1054 Nodes=-57 Orphans=-692
+21:49:18.884 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:49:18.885 [INFO] [AutoSlay] Action: Selecting room at (15, 3)
+21:49:20.204 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:49:20.204 [INFO] [AutoSlay] Entering Boss room (Act 2, Floor 16)
+21:49:20.204 [INFO] [AutoSlay] [MemProfile] context=pre-room:Boss:Act2:F16 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=201MB(-10MB) Objects=45730(+8545) Resources=9076(+4037) Nodes=12814(+1716) Orphans=550(-503) CachedAssets=1422(+143) MissedCache=1(-7) RootSizeSignals=59(-6) GC0=3897(+3556) GC1=2557(+2475) GC2=55(+46) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-29.2MB Objects=+1069 Nodes=+569 Orphans=+128
+21:49:20.204 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:49:20.204 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:49:20.768 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:49:20.768 [INFO] [AutoSlay] Playing FEAR
+21:49:21.167 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:21.575 [INFO] [AutoSlay] Playing SUCKER_PUNCH
+21:49:21.972 [INFO] [AutoSlay] Playing ASHEN_STRIKE
+21:49:22.368 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:23.313 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:49:23.314 [INFO] [AutoSlay] Playing CINDER
+21:49:23.757 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:49:24.185 [INFO] [AutoSlay] Playing BODYGUARD
+21:49:24.553 [INFO] [AutoSlay] Playing SQUEEZE
+21:49:24.952 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:25.838 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:49:25.839 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:49:26.210 [INFO] [AutoSlay] Playing UNLEASH
+21:49:26.612 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:27.010 [INFO] [AutoSlay] Playing BULK_UP
+21:49:27.394 [INFO] [AutoSlay] Playing AFTERLIFE
+21:49:27.911 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:28.775 [INFO] [AutoSlay] Action: Turn 4: playing cards
+21:49:28.775 [INFO] [AutoSlay] Playing INVOKE
+21:49:29.165 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:49:29.536 [INFO] [AutoSlay] Playing FRANTIC_ESCAPE
+21:49:29.647 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:29.764 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:49:29.878 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:29.899 [INFO] [AutoSlay] Action: Combat finished
+21:49:30.094 [INFO] [AutoSlay] Finished Boss room
+21:49:30.094 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:49:30.094 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:49:30.094 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:49:30.704 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:49:31.320 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:49:32.017 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:49:32.017 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:49:32.135 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:49:32.538 [INFO] [AutoSlay] Action: Selecting card reward
+21:49:32.540 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:49:32.667 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:49:32.667 [INFO] [AutoSlay] Action: Clicking proceed
+21:49:33.323 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:49:33.690 [INFO] [AutoSlay] [MemProfile] context=post-room:Boss:Act2:F16 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=209.6MB(-1.4MB) Objects=49470(+12285) Resources=8945(+3906) Nodes=13886(+2788) Orphans=1197(+144) CachedAssets=1430(+151) MissedCache=15(+7) RootSizeSignals=59(-6) GC0=4152(+3811) GC1=2754(+2672) GC2=57(+48) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+8.6MB Objects=+3740 Nodes=+1072 Orphans=+647
+21:49:33.690 [INFO] [AutoSlay] Post-boss transition: room type is now Map
+21:49:33.691 [INFO] [AutoSlay] [MemProfile] context=act-transition:Act3 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=209.6MB(-1.4MB) Objects=49470(+12285) Resources=8945(+3906) Nodes=13886(+2788) Orphans=1197(+144) CachedAssets=1430(+151) MissedCache=15(+7) RootSizeSignals=59(-6) GC0=4152(+3811) GC1=2754(+2672) GC2=57(+48) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+43.3KB Objects=+0 Nodes=+0 Orphans=+0
+21:49:33.691 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:49:33.816 [INFO] [AutoSlay] Action: Selecting room at (0, 3)
+21:49:34.893 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:49:34.894 [INFO] [AutoSlay] Act 3 entered: act=GLORY, boss=TEST_SUBJECT_BOSS+QUEEN_BOSS, map=StandardActMap, dominion=none
+21:49:34.894 [INFO] [AutoSlay] Entering Event room (Act 3, Floor 1)
+21:49:34.894 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act3:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=202.6MB(-8.4MB) Objects=44837(+7652) Resources=8684(+3645) Nodes=12502(+1404) Orphans=502(-551) CachedAssets=1419(+140) MissedCache=1(-7) RootSizeSignals=56(-9) GC0=4171(+3830) GC1=2768(+2686) GC2=58(+49) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-7MB Objects=-4633 Nodes=-1384 Orphans=-695
+21:49:34.894 [INFO] [AutoSlay] Action: Waiting for event room
+21:49:34.894 [INFO] [AutoSlay] Detected Ancient event, clicking through dialogue
+21:49:34.894 [INFO] [AutoSlay] Ancient dialogue finished, 3 options available
+21:49:34.894 [INFO] [AutoSlay] Action: Selecting event option: TANX (option: 钗)
+21:49:35.065 [INFO] [AutoSlay] Action: Selecting event option: TANX (option: 继续)
+21:49:35.176 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+21:49:35.176 [INFO] [AutoSlay] Action: Event room completed
+21:49:35.189 [INFO] [AutoSlay] Finished Event room
+21:49:35.695 [INFO] [AutoSlay] Run already left the event, no proceed needed
+21:49:35.696 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act3:F1 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=223.1MB(+12.1MB) Objects=44952(+7767) Resources=8684(+3645) Nodes=12466(+1368) Orphans=499(-554) CachedAssets=1420(+141) MissedCache=2(-6) RootSizeSignals=56(-9) GC0=4185(+3844) GC1=2779(+2697) GC2=58(+49) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+20.5MB Objects=+115 Nodes=-36 Orphans=-3
+21:49:35.696 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:49:35.698 [INFO] [AutoSlay] Action: Selecting room at (1, 1)
+21:49:37.057 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:49:37.057 [INFO] [AutoSlay] Entering Monster room (Act 3, Floor 2)
+21:49:37.057 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act3:F2 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=200.9MB(-10.1MB) Objects=46040(+8855) Resources=8777(+3738) Nodes=13108(+2010) Orphans=522(-531) CachedAssets=1424(+145) MissedCache=1(-7) RootSizeSignals=60(-5) GC0=4206(+3865) GC1=2793(+2711) GC2=59(+50) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-22.2MB Objects=+1088 Nodes=+642 Orphans=+23
+21:49:37.057 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:49:37.057 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:49:37.630 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:49:37.630 [INFO] [AutoSlay] Playing LEAP
+21:49:38.027 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:49:38.427 [INFO] [AutoSlay] Playing BULK_UP
+21:49:38.811 [INFO] [AutoSlay] Playing ASSASSINATE
+21:49:39.227 [INFO] [AutoSlay] Playing RAIN_SHOT
+21:49:39.648 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:40.309 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:49:40.310 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:49:40.710 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:41.112 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:41.511 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:49:41.910 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:42.689 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:49:42.689 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:49:43.058 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:49:43.437 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:43.537 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:49:43.659 [INFO] [AutoSlay] Playing AFTERLIFE
+21:49:43.771 [INFO] [AutoSlay] Playing BATTLE_TRANCE
+21:49:43.887 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:43.909 [INFO] [AutoSlay] Action: Combat finished
+21:49:44.210 [INFO] [AutoSlay] Finished Monster room
+21:49:44.210 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:49:44.210 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:49:44.210 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:49:44.823 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:49:45.452 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:49:46.095 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:49:46.095 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:49:46.207 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:49:46.624 [INFO] [AutoSlay] Action: Selecting card reward
+21:49:46.626 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:49:46.775 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:49:46.775 [INFO] [AutoSlay] Action: Clicking proceed
+21:49:46.896 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:49:46.908 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:49:46.908 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act3:F2 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=269MB(+58MB) Objects=46552(+9367) Resources=8877(+3838) Nodes=13229(+2131) Orphans=311(-742) CachedAssets=1440(+161) MissedCache=17(+9) RootSizeSignals=59(-6) GC0=4405(+4064) GC1=2952(+2870) GC2=60(+51) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+68.1MB Objects=+512 Nodes=+121 Orphans=-211
+21:49:46.908 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:49:46.910 [INFO] [AutoSlay] Action: Selecting room at (2, 0)
+21:49:48.113 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:49:48.113 [INFO] [AutoSlay] Entering Monster room (Act 3, Floor 3)
+21:49:48.113 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act3:F3 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=204.4MB(-6.6MB) Objects=47133(+9948) Resources=8791(+3752) Nodes=13196(+2098) Orphans=1026(-27) CachedAssets=1426(+147) MissedCache=2(-6) RootSizeSignals=63(-2) GC0=4425(+4084) GC1=2968(+2886) GC2=61(+52) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-64.6MB Objects=+581 Nodes=-33 Orphans=+715
+21:49:48.113 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:49:48.113 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:49:48.673 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:49:48.674 [INFO] [AutoSlay] Playing BATTLE_TRANCE
+21:49:49.408 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:49:49.791 [INFO] [AutoSlay] Playing BEAM_CELL
+21:49:50.187 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:50.603 [INFO] [AutoSlay] Playing ASSASSINATE
+21:49:51.000 [INFO] [AutoSlay] Playing SUCKER_PUNCH
+21:49:51.403 [INFO] [AutoSlay] Playing LEAP
+21:49:51.808 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:52.484 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:49:52.484 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:49:52.883 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:53.288 [INFO] [AutoSlay] Playing INVOKE
+21:49:53.685 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:49:54.082 [INFO] [AutoSlay] Playing RAIN_SHOT
+21:49:54.536 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:55.139 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:49:55.139 [INFO] [AutoSlay] Playing EXTERMINATE
+21:49:55.506 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:49:55.615 [INFO] [AutoSlay] Playing FEAR
+21:49:55.720 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:49:55.823 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:49:55.925 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:49:55.948 [INFO] [AutoSlay] Action: Combat finished
+21:49:56.129 [INFO] [AutoSlay] Finished Monster room
+21:49:56.129 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:49:56.129 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:49:56.129 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:49:56.756 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:49:57.387 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:49:58.162 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:49:58.162 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:49:58.296 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:49:58.696 [INFO] [AutoSlay] Action: Selecting card reward
+21:49:58.698 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:49:58.847 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:49:58.847 [INFO] [AutoSlay] Action: Clicking proceed
+21:49:58.968 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:49:58.980 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:49:58.980 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act3:F3 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=288.4MB(+77.4MB) Objects=46602(+9417) Resources=8786(+3747) Nodes=13207(+2109) Orphans=323(-730) CachedAssets=1441(+162) MissedCache=17(+9) RootSizeSignals=59(-6) GC0=4642(+4301) GC1=3150(+3068) GC2=62(+53) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+83.9MB Objects=-531 Nodes=+11 Orphans=-703
+21:49:58.980 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:49:58.982 [INFO] [AutoSlay] Action: Selecting room at (3, 0)
+21:50:00.120 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:50:00.120 [INFO] [AutoSlay] Entering Monster room (Act 3, Floor 4)
+21:50:00.120 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act3:F4 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=205.7MB(-5.3MB) Objects=46883(+9698) Resources=8785(+3746) Nodes=13062(+1964) Orphans=1005(-48) CachedAssets=1424(+145) MissedCache=1(-7) RootSizeSignals=63(-2) GC0=4660(+4319) GC1=3167(+3085) GC2=63(+54) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-82.7MB Objects=+281 Nodes=-145 Orphans=+682
+21:50:00.120 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:50:00.120 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:50:00.661 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:50:00.661 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:50:01.063 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:50:01.461 [INFO] [AutoSlay] Playing ASSASSINATE
+21:50:01.861 [INFO] [AutoSlay] Playing SUCKER_PUNCH
+21:50:02.263 [INFO] [AutoSlay] Playing BEAM_CELL
+21:50:02.660 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:03.314 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:50:03.314 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:50:03.710 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:50:04.110 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:50:04.499 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:50:04.876 [INFO] [AutoSlay] Playing CINDER
+21:50:05.261 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:05.908 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:50:05.908 [INFO] [AutoSlay] Playing BUBBLE_BUBBLE
+21:50:06.282 [INFO] [AutoSlay] Playing INVOKE
+21:50:06.682 [INFO] [AutoSlay] Playing FEAR
+21:50:07.070 [INFO] [AutoSlay] Playing GUNK_UP
+21:50:07.182 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:50:07.299 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:07.320 [INFO] [AutoSlay] Action: Combat finished
+21:50:07.520 [INFO] [AutoSlay] Finished Monster room
+21:50:07.520 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:50:07.520 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:50:07.520 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:50:08.131 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:50:08.762 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:50:09.500 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:50:09.500 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:50:09.630 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:50:10.036 [INFO] [AutoSlay] Action: Selecting card reward
+21:50:10.039 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:50:10.166 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:50:10.166 [INFO] [AutoSlay] Action: Clicking proceed
+21:50:10.287 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:50:10.301 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:50:10.301 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act3:F4 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=218.5MB(+7.5MB) Objects=46791(+9606) Resources=8779(+3740) Nodes=13057(+1959) Orphans=696(-357) CachedAssets=1435(+156) MissedCache=12(+4) RootSizeSignals=59(-6) GC0=4853(+4512) GC1=3317(+3235) GC2=65(+56) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+12.8MB Objects=-92 Nodes=-5 Orphans=-309
+21:50:10.301 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:50:10.302 [INFO] [AutoSlay] Action: Selecting room at (4, 0)
+21:50:11.414 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:50:11.414 [INFO] [AutoSlay] Entering Event room (Act 3, Floor 5)
+21:50:11.415 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act3:F5 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=203.8MB(-7.2MB) Objects=46457(+9272) Resources=8760(+3721) Nodes=12508(+1410) Orphans=1264(+211) CachedAssets=1419(+140) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=4869(+4528) GC1=3330(+3248) GC2=66(+57) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-14.7MB Objects=-334 Nodes=-549 Orphans=+568
+21:50:11.415 [INFO] [AutoSlay] Action: Waiting for event room
+21:50:11.415 [INFO] [AutoSlay] Action: Selecting event option: RELIC_TRADER (option: 拿下面那件)
+21:50:11.972 [INFO] [AutoSlay] Action: Selecting event option: RELIC_TRADER (option: 继续)
+21:50:12.101 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+21:50:12.102 [INFO] [AutoSlay] Action: Event room completed
+21:50:12.119 [INFO] [AutoSlay] Finished Event room
+21:50:12.622 [INFO] [AutoSlay] Run already left the event, no proceed needed
+21:50:12.622 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act3:F5 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=230.8MB(+19.8MB) Objects=45355(+8170) Resources=8702(+3663) Nodes=12446(+1348) Orphans=735(-318) CachedAssets=1420(+141) MissedCache=1(-7) RootSizeSignals=55(-10) GC0=4882(+4541) GC1=3339(+3257) GC2=66(+57) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+27.1MB Objects=-1102 Nodes=-62 Orphans=-529
+21:50:12.622 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:50:12.624 [INFO] [AutoSlay] Action: Selecting room at (5, 0)
+21:50:13.870 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:50:13.870 [INFO] [AutoSlay] Entering Event room (Act 3, Floor 6)
+21:50:13.870 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act3:F6 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=202.2MB(-8.8MB) Objects=45458(+8273) Resources=8766(+3727) Nodes=12467(+1369) Orphans=760(-293) CachedAssets=1419(+140) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=4899(+4558) GC1=3353(+3271) GC2=67(+58) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-28.6MB Objects=+103 Nodes=+21 Orphans=+25
+21:50:13.870 [INFO] [AutoSlay] Action: Waiting for event room
+21:50:13.871 [INFO] [AutoSlay] Action: Selecting event option: POTION_COURIER (option: 洗劫)
+21:50:14.474 [INFO] [AutoSlay] Action: Overlay screen opened during event, deferring to drain loop
+21:50:14.474 [INFO] [AutoSlay] Action: Event room completed
+21:50:14.474 [INFO] [AutoSlay] Finished Event room
+21:50:14.996 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:50:14.996 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:50:15.645 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:50:15.761 [INFO] [AutoSlay] Action: Clicking event proceed option
+21:50:15.876 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act3:F6 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=255.8MB(+44.8MB) Objects=45626(+8441) Resources=8749(+3710) Nodes=12473(+1375) Orphans=735(-318) CachedAssets=1420(+141) MissedCache=1(-7) RootSizeSignals=55(-10) GC0=4927(+4586) GC1=3374(+3292) GC2=67(+58) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+53.6MB Objects=+168 Nodes=+6 Orphans=-25
+21:50:15.876 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:50:15.878 [INFO] [AutoSlay] Action: Selecting room at (6, 1)
+21:50:17.199 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:50:17.199 [INFO] [AutoSlay] Entering Elite room (Act 3, Floor 7)
+21:50:17.200 [INFO] [AutoSlay] [MemProfile] context=pre-room:Elite:Act3:F7 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=204MB(-7MB) Objects=47007(+9822) Resources=8926(+3887) Nodes=13218(+2120) Orphans=772(-281) CachedAssets=1429(+150) MissedCache=2(-6) RootSizeSignals=59(-6) GC0=4947(+4606) GC1=3390(+3308) GC2=68(+59) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-51.8MB Objects=+1381 Nodes=+745 Orphans=+37
+21:50:17.200 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:50:17.200 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:50:17.759 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:50:17.759 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:50:17.759 [INFO] [AutoSlay] Using potion: BLESSING_OF_THE_FORGE
+21:50:18.079 [INFO] [AutoSlay] Playing BATTLE_TRANCE
+21:50:18.967 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:50:19.362 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:50:20.091 [INFO] [AutoSlay] Playing SHIV
+21:50:20.495 [INFO] [AutoSlay] Playing SHIV
+21:50:20.923 [INFO] [AutoSlay] Playing SHIV
+21:50:21.347 [INFO] [AutoSlay] Playing SHIV
+21:50:21.744 [INFO] [AutoSlay] Playing SHIV
+21:50:22.240 [INFO] [AutoSlay] Playing SHIV
+21:50:22.644 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:23.322 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:50:23.323 [INFO] [AutoSlay] Playing UNLEASH
+21:50:23.734 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:50:24.131 [INFO] [AutoSlay] Playing BUBBLE_BUBBLE
+21:50:24.536 [INFO] [AutoSlay] Playing BULK_UP
+21:50:24.914 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:25.589 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:50:25.590 [INFO] [AutoSlay] Playing RAIN_SHOT
+21:50:25.957 [INFO] [AutoSlay] Playing GUNK_UP
+21:50:26.081 [INFO] [AutoSlay] Playing BEAM_CELL
+21:50:26.191 [INFO] [AutoSlay] Playing HAZE
+21:50:26.293 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:50:26.407 [INFO] [AutoSlay] Playing FEAR
+21:50:26.527 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:26.548 [INFO] [AutoSlay] Action: Combat finished
+21:50:26.905 [INFO] [AutoSlay] Finished Elite room
+21:50:26.905 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:50:26.905 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:50:26.905 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:50:27.532 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:50:28.151 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:50:28.782 [INFO] [AutoSlay] Action: Clicking reward button: RelicReward
+21:50:29.400 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:50:30.032 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:50:30.033 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:50:30.165 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:50:30.566 [INFO] [AutoSlay] Action: Selecting card reward
+21:50:30.569 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:50:30.715 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:50:30.715 [INFO] [AutoSlay] Action: Clicking proceed
+21:50:30.837 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:50:30.849 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:50:30.850 [INFO] [AutoSlay] [MemProfile] context=post-room:Elite:Act3:F7 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=348.3MB(+137.3MB) Objects=47093(+9908) Resources=8883(+3844) Nodes=13191(+2093) Orphans=512(-541) CachedAssets=1445(+166) MissedCache=18(+10) RootSizeSignals=59(-6) GC0=5226(+4885) GC1=3606(+3524) GC2=70(+61) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+144.3MB Objects=+86 Nodes=-27 Orphans=-260
+21:50:30.850 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:50:30.851 [INFO] [AutoSlay] Action: Selecting room at (7, 1)
+21:50:31.917 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:50:31.917 [INFO] [AutoSlay] Entering Treasure room (Act 3, Floor 8)
+21:50:31.917 [INFO] [AutoSlay] [MemProfile] context=pre-room:Treasure:Act3:F8 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=206.4MB(-4.6MB) Objects=46554(+9369) Resources=8770(+3731) Nodes=12621(+1523) Orphans=1196(+143) CachedAssets=1418(+139) MissedCache=0(-8) RootSizeSignals=60(-5) GC0=5242(+4901) GC1=3622(+3540) GC2=72(+63) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-141.9MB Objects=-539 Nodes=-570 Orphans=+684
+21:50:31.917 [INFO] [AutoSlay] Action: Waiting for treasure room
+21:50:31.917 [INFO] [AutoSlay] Action: Opening chest
+21:50:33.036 [INFO] [AutoSlay] Action: Picking up relic
+21:50:33.648 [INFO] [AutoSlay] Action: Clicking proceed
+21:50:33.787 [INFO] [AutoSlay] Finished Treasure room
+21:50:34.299 [INFO] [AutoSlay] [MemProfile] context=post-room:Treasure:Act3:F8 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=290MB(+79MB) Objects=45736(+8551) Resources=8710(+3671) Nodes=12630(+1532) Orphans=512(-541) CachedAssets=1420(+141) MissedCache=2(-6) RootSizeSignals=56(-9) GC0=5290(+4949) GC1=3663(+3581) GC2=72(+63) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+83.6MB Objects=-818 Nodes=+9 Orphans=-684
+21:50:34.299 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:50:34.301 [INFO] [AutoSlay] Action: Selecting room at (8, 1)
+21:50:35.470 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:50:35.470 [INFO] [AutoSlay] Entering Monster room (Act 3, Floor 9)
+21:50:35.470 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act3:F9 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=204.5MB(-6.5MB) Objects=46412(+9227) Resources=8784(+3745) Nodes=13068(+1970) Orphans=670(-383) CachedAssets=1426(+147) MissedCache=2(-6) RootSizeSignals=60(-5) GC0=5310(+4969) GC1=3680(+3598) GC2=73(+64) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-85.5MB Objects=+676 Nodes=+438 Orphans=+158
+21:50:35.470 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:50:35.470 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:50:36.025 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:50:36.026 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:50:36.026 [INFO] [AutoSlay] Using potion: ENERGY_POTION
+21:50:36.343 [INFO] [AutoSlay] Playing CINDER
+21:50:36.759 [INFO] [AutoSlay] Playing BATTLE_TRANCE
+21:50:37.509 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:50:37.906 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:50:38.306 [INFO] [AutoSlay] Playing HAZE
+21:50:38.716 [INFO] [AutoSlay] Playing ASSASSINATE
+21:50:39.112 [INFO] [AutoSlay] Playing SQUEEZE
+21:50:39.517 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:40.092 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:50:40.092 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:50:40.482 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:50:41.022 [INFO] [AutoSlay] Playing SHIV
+21:50:41.409 [INFO] [AutoSlay] Playing SHIV
+21:50:41.809 [INFO] [AutoSlay] Playing SHIV
+21:50:42.316 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:50:42.713 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:43.487 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:50:43.488 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:50:43.891 [INFO] [AutoSlay] Playing LEAP
+21:50:44.308 [INFO] [AutoSlay] Playing BULK_UP
+21:50:44.690 [INFO] [AutoSlay] Playing BEAM_CELL
+21:50:45.100 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:50:45.500 [INFO] [AutoSlay] Playing UNLEASH
+21:50:45.904 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:46.535 [INFO] [AutoSlay] Action: Turn 4: playing cards
+21:50:46.535 [INFO] [AutoSlay] Playing RAIN_SHOT
+21:50:46.914 [INFO] [AutoSlay] Playing GUNK_UP
+21:50:47.025 [INFO] [AutoSlay] Playing EXTERMINATE
+21:50:47.138 [INFO] [AutoSlay] Playing BUBBLE_BUBBLE
+21:50:47.248 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:47.272 [INFO] [AutoSlay] Action: Combat finished
+21:50:47.604 [INFO] [AutoSlay] Finished Monster room
+21:50:47.604 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:50:47.604 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:50:47.605 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:50:48.224 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:50:48.850 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:50:49.556 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:50:50.314 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:50:50.314 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:50:50.444 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:50:50.866 [INFO] [AutoSlay] Action: Selecting card reward
+21:50:50.868 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:50:50.994 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:50:50.994 [INFO] [AutoSlay] Action: Clicking proceed
+21:50:51.118 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:50:51.127 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:50:51.128 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act3:F9 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=260.7MB(+49.7MB) Objects=46576(+9391) Resources=8838(+3799) Nodes=13187(+2089) Orphans=357(-696) CachedAssets=1447(+168) MissedCache=23(+15) RootSizeSignals=59(-6) GC0=5622(+5281) GC1=3941(+3859) GC2=76(+67) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+56.2MB Objects=+164 Nodes=+119 Orphans=-313
+21:50:51.128 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:50:51.129 [INFO] [AutoSlay] Action: Selecting room at (9, 2)
+21:50:52.189 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:50:52.189 [INFO] [AutoSlay] Entering Event room (Act 3, Floor 10)
+21:50:52.189 [INFO] [AutoSlay] [MemProfile] context=pre-room:Event:Act3:F10 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=205.6MB(-5.4MB) Objects=46125(+8940) Resources=8789(+3750) Nodes=12503(+1405) Orphans=1055(+2) CachedAssets=1419(+140) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=5640(+5299) GC1=3958(+3876) GC2=77(+68) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-55.1MB Objects=-451 Nodes=-684 Orphans=+698
+21:50:52.189 [INFO] [AutoSlay] Action: Waiting for event room
+21:50:52.189 [INFO] [AutoSlay] Action: Selecting event option: RANWID_THE_ELDER (option: 给他红面具)
+21:50:52.468 [INFO] [AutoSlay] Action: Selecting event option: RANWID_THE_ELDER (option: 继续)
+21:50:52.589 [INFO] [AutoSlay] Action: Clicked proceed, exiting event
+21:50:52.589 [INFO] [AutoSlay] Action: Event room completed
+21:50:52.602 [INFO] [AutoSlay] Finished Event room
+21:50:53.122 [INFO] [AutoSlay] Run already left the event, no proceed needed
+21:50:53.122 [INFO] [AutoSlay] [MemProfile] context=post-room:Event:Act3:F10 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=231.5MB(+20.6MB) Objects=44879(+7694) Resources=8731(+3692) Nodes=12491(+1393) Orphans=396(-657) CachedAssets=1420(+141) MissedCache=1(-7) RootSizeSignals=55(-10) GC0=5655(+5314) GC1=3970(+3888) GC2=77(+68) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+25.9MB Objects=-1246 Nodes=-12 Orphans=-659
+21:50:53.122 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:50:53.124 [INFO] [AutoSlay] Action: Selecting room at (10, 2)
+21:50:54.351 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:50:54.351 [INFO] [AutoSlay] Entering Elite room (Act 3, Floor 11)
+21:50:54.351 [INFO] [AutoSlay] [MemProfile] context=pre-room:Elite:Act3:F11 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=204.8MB(-6.2MB) Objects=46114(+8929) Resources=8818(+3779) Nodes=13163(+2065) Orphans=407(-646) CachedAssets=1424(+145) MissedCache=1(-7) RootSizeSignals=59(-6) GC0=5676(+5335) GC1=3985(+3903) GC2=78(+69) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-26.8MB Objects=+1235 Nodes=+672 Orphans=+11
+21:50:54.352 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:50:54.352 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:50:54.932 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:50:54.932 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:50:54.932 [INFO] [AutoSlay] Using potion: BLOCK_POTION
+21:50:55.249 [INFO] [AutoSlay] Playing ASSASSINATE
+21:50:55.658 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:50:56.058 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:50:56.499 [INFO] [AutoSlay] Playing FEAR
+21:50:56.888 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:50:57.291 [INFO] [AutoSlay] Playing DEFY
+21:50:57.701 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:50:58.079 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:50:58.728 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:50:58.728 [INFO] [AutoSlay] Playing UNLEASH
+21:50:59.183 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:50:59.567 [INFO] [AutoSlay] Playing BULK_UP
+21:50:59.956 [INFO] [AutoSlay] Playing COSMIC_INDIFFERENCE
+21:51:00.219 [INFO] [AutoSlay] Auto-selected 1 card(s) for selection prompt
+21:51:00.353 [INFO] [AutoSlay] Playing GUNK_UP
+21:51:00.756 [INFO] [AutoSlay] Playing SQUEEZE
+21:51:01.162 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:51:01.708 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:51:01.708 [INFO] [AutoSlay] Playing HAZE
+21:51:02.111 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:51:02.492 [INFO] [AutoSlay] Playing PAGESTORM
+21:51:02.603 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:51:02.724 [INFO] [AutoSlay] Playing FEAR
+21:51:02.828 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:51:02.855 [INFO] [AutoSlay] Action: Combat finished
+21:51:03.115 [INFO] [AutoSlay] Finished Elite room
+21:51:03.115 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:51:03.115 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:51:03.116 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:51:03.716 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:51:04.333 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:51:04.967 [INFO] [AutoSlay] Action: Clicking reward button: RelicReward
+21:51:05.605 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:51:06.473 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:51:06.473 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:51:06.605 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:51:07.023 [INFO] [AutoSlay] Action: Selecting card reward
+21:51:07.025 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:51:07.171 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:51:07.171 [INFO] [AutoSlay] Action: Clicking proceed
+21:51:07.276 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:51:07.289 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:51:07.289 [INFO] [AutoSlay] [MemProfile] context=post-room:Elite:Act3:F11 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=338.5MB(+127.5MB) Objects=46886(+9701) Resources=8892(+3853) Nodes=13225(+2127) Orphans=408(-645) CachedAssets=1440(+161) MissedCache=17(+9) RootSizeSignals=59(-6) GC0=5937(+5596) GC1=4207(+4125) GC2=80(+71) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+133.8MB Objects=+772 Nodes=+62 Orphans=+1
+21:51:07.289 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:51:07.291 [INFO] [AutoSlay] Action: Selecting room at (11, 3)
+21:51:08.625 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:51:08.625 [INFO] [AutoSlay] Entering Monster room (Act 3, Floor 12)
+21:51:08.625 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act3:F12 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=204.5MB(-6.4MB) Objects=47591(+10406) Resources=8850(+3811) Nodes=13205(+2107) Orphans=1110(+57) CachedAssets=1427(+148) MissedCache=3(-5) RootSizeSignals=63(-2) GC0=5959(+5618) GC1=4228(+4146) GC2=82(+73) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-134MB Objects=+705 Nodes=-20 Orphans=+702
+21:51:08.625 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:51:08.625 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:51:09.262 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:51:09.262 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:51:09.262 [INFO] [AutoSlay] Using potion: BLOCK_POTION
+21:51:09.578 [INFO] [AutoSlay] Playing DEMESNE
+21:51:09.962 [INFO] [AutoSlay] Playing FEAR
+21:51:10.384 [INFO] [AutoSlay] Playing ASSASSINATE
+21:51:10.780 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:51:11.154 [INFO] [AutoSlay] Playing INVOKE
+21:51:11.549 [INFO] [AutoSlay] Playing CINDER
+21:51:11.972 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:51:12.817 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:51:12.817 [INFO] [AutoSlay] Playing GUNK_UP
+21:51:13.299 [INFO] [AutoSlay] Playing BULK_UP
+21:51:13.688 [INFO] [AutoSlay] Playing RAIN_SHOT
+21:51:14.089 [INFO] [AutoSlay] Playing AFTERLIFE
+21:51:14.486 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:51:14.881 [INFO] [AutoSlay] Playing PROPHESIZE
+21:51:16.268 [INFO] [AutoSlay] Playing SQUEEZE
+21:51:16.675 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:51:17.643 [INFO] [AutoSlay] Playing SHIV
+21:51:18.219 [INFO] [AutoSlay] Playing SHIV
+21:51:18.629 [INFO] [AutoSlay] Playing SHIV
+21:51:19.049 [INFO] [AutoSlay] Playing SHIV
+21:51:19.460 [INFO] [AutoSlay] Playing SHIV
+21:51:19.855 [INFO] [AutoSlay] Playing SHIV
+21:51:20.356 [INFO] [AutoSlay] Playing SHIV
+21:51:20.759 [INFO] [AutoSlay] Playing SHIV
+21:51:21.152 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:51:21.256 [INFO] [AutoSlay] Playing ASHEN_STRIKE
+21:51:21.358 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:51:21.380 [INFO] [AutoSlay] Action: Combat finished
+21:51:21.592 [INFO] [AutoSlay] Finished Monster room
+21:51:21.593 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:51:21.593 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:51:21.593 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:51:22.323 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:51:22.955 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:51:23.680 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:51:23.680 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:51:23.805 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:51:24.207 [INFO] [AutoSlay] Action: Selecting card reward
+21:51:24.211 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:51:24.315 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:51:24.315 [INFO] [AutoSlay] Action: Clicking proceed
+21:51:24.435 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:51:24.449 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:51:24.449 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act3:F12 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=285.9MB(+74.9MB) Objects=47600(+10415) Resources=8846(+3807) Nodes=13176(+2078) Orphans=814(-239) CachedAssets=1442(+163) MissedCache=18(+10) RootSizeSignals=59(-6) GC0=6299(+5958) GC1=4511(+4429) GC2=85(+76) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+81.4MB Objects=+9 Nodes=-29 Orphans=-296
+21:51:24.449 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:51:24.451 [INFO] [AutoSlay] Action: Selecting room at (12, 4)
+21:51:25.700 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:51:25.700 [INFO] [AutoSlay] Entering Monster room (Act 3, Floor 13)
+21:51:25.701 [INFO] [AutoSlay] [MemProfile] context=pre-room:Monster:Act3:F13 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=207MB(-4MB) Objects=48412(+11227) Resources=8810(+3771) Nodes=13269(+2171) Orphans=1466(+413) CachedAssets=1425(+146) MissedCache=2(-6) RootSizeSignals=63(-2) GC0=6320(+5979) GC1=4524(+4442) GC2=86(+77) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-78.9MB Objects=+812 Nodes=+93 Orphans=+652
+21:51:25.701 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:51:25.701 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:51:26.406 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:51:26.407 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:51:26.813 [INFO] [AutoSlay] Playing ASSASSINATE
+21:51:27.219 [INFO] [AutoSlay] Playing LETHALITY
+21:51:27.590 [INFO] [AutoSlay] Playing BODYGUARD
+21:51:28.026 [INFO] [AutoSlay] Playing DEFY
+21:51:28.488 [INFO] [AutoSlay] Playing CINDER
+21:51:28.911 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:51:29.604 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:51:29.605 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:51:29.980 [INFO] [AutoSlay] Playing HAZE
+21:51:30.405 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:51:30.791 [INFO] [AutoSlay] Playing BULK_UP
+21:51:31.288 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:51:31.563 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:51:32.428 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:51:32.430 [INFO] [AutoSlay] Playing LEAP
+21:51:32.829 [INFO] [AutoSlay] Playing PAGESTORM
+21:51:33.192 [INFO] [AutoSlay] Playing SONG_PATH
+21:51:33.560 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:51:33.929 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:51:34.387 [INFO] [AutoSlay] Playing BEGONE
+21:51:34.827 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:51:35.479 [INFO] [AutoSlay] Action: Turn 4: playing cards
+21:51:35.479 [INFO] [AutoSlay] Playing SUCKER_PUNCH
+21:51:35.877 [INFO] [AutoSlay] Playing SQUEEZE
+21:51:36.284 [INFO] [AutoSlay] Playing BUBBLE_BUBBLE
+21:51:36.686 [INFO] [AutoSlay] Playing AFTERLIFE
+21:51:37.133 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:51:37.378 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:51:37.407 [INFO] [AutoSlay] Action: Combat finished
+21:51:37.662 [INFO] [AutoSlay] Finished Monster room
+21:51:37.662 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:51:37.663 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:51:37.663 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:51:38.319 [INFO] [AutoSlay] Action: Clicking reward button: GoldReward
+21:51:38.946 [INFO] [AutoSlay] Action: Clicking reward button: PotionReward
+21:51:39.565 [INFO] [AutoSlay] Action: Clicking reward button: CardReward
+21:51:40.229 [INFO] [AutoSlay] Action: Child screen opened, returning to drain loop
+21:51:40.229 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:51:40.366 [INFO] [AutoSlay] Handling screen: NCardRewardSelectionScreen
+21:51:40.778 [INFO] [AutoSlay] Action: Selecting card reward
+21:51:40.781 [INFO] [AutoSlay] Finished screen: NCardRewardSelectionScreen
+21:51:40.916 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:51:40.916 [INFO] [AutoSlay] Action: Clicking proceed
+21:51:41.028 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:51:41.049 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:51:41.049 [INFO] [AutoSlay] [MemProfile] context=post-room:Monster:Act3:F13 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=356.2MB(+145.2MB) Objects=47587(+10402) Resources=8906(+3867) Nodes=13035(+1937) Orphans=791(-262) CachedAssets=1443(+164) MissedCache=20(+12) RootSizeSignals=59(-6) GC0=6610(+6269) GC1=4753(+4671) GC2=88(+79) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+149.1MB Objects=-825 Nodes=-234 Orphans=-675
+21:51:41.049 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:51:41.050 [INFO] [AutoSlay] Action: Selecting room at (13, 4)
+21:51:42.253 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:51:42.254 [INFO] [AutoSlay] Entering RestSite room (Act 3, Floor 14)
+21:51:42.254 [INFO] [AutoSlay] [MemProfile] context=pre-room:RestSite:Act3:F14 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=205.2MB(-5.8MB) Objects=47040(+9855) Resources=8865(+3826) Nodes=12609(+1511) Orphans=1318(+265) CachedAssets=1421(+142) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=6632(+6291) GC1=4765(+4683) GC2=90(+81) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-150.9MB Objects=-547 Nodes=-426 Orphans=+527
+21:51:42.254 [INFO] [AutoSlay] Action: Waiting for rest site room
+21:51:42.254 [INFO] [AutoSlay] Action: Selecting rest site option: HealRestSiteOption
+21:51:42.705 [INFO] [AutoSlay] Action: Clicking proceed
+21:51:42.833 [INFO] [AutoSlay] Finished RestSite room
+21:51:43.334 [INFO] [AutoSlay] [MemProfile] context=post-room:RestSite:Act3:F14 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=250.9MB(+39.9MB) Objects=46288(+9103) Resources=8783(+3744) Nodes=12594(+1496) Orphans=823(-230) CachedAssets=1421(+142) MissedCache=0(-8) RootSizeSignals=55(-10) GC0=6658(+6317) GC1=4780(+4698) GC2=90(+81) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+45.6MB Objects=-752 Nodes=-15 Orphans=-495
+21:51:43.334 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:51:43.336 [INFO] [AutoSlay] Action: Selecting room at (14, 3)
+21:51:44.617 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:51:44.617 [INFO] [AutoSlay] Entering Boss room (Act 3, Floor 15)
+21:51:44.618 [INFO] [AutoSlay] [MemProfile] context=pre-room:Boss:Act3:F15 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=205.8MB(-5.2MB) Objects=47529(+10344) Resources=9102(+4063) Nodes=13133(+2035) Orphans=927(-126) CachedAssets=1428(+149) MissedCache=3(-5) RootSizeSignals=59(-6) GC0=6680(+6339) GC1=4792(+4710) GC2=91(+82) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-45.1MB Objects=+1241 Nodes=+539 Orphans=+104
+21:51:44.618 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:51:44.618 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:51:45.189 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:51:45.189 [INFO] [AutoSlay] Action: Using 1 potion(s)
+21:51:45.189 [INFO] [AutoSlay] Using potion: FIRE_POTION
+21:51:45.497 [INFO] [AutoSlay] Playing INVOKE
+21:51:45.908 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:51:46.310 [INFO] [AutoSlay] Playing PARSE
+21:51:47.031 [INFO] [AutoSlay] Playing ASSASSINATE
+21:51:47.540 [INFO] [AutoSlay] Playing AFTERLIFE
+21:51:47.935 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:51:48.338 [INFO] [AutoSlay] Playing FEAR
+21:51:48.740 [INFO] [AutoSlay] Playing SUCKER_PUNCH
+21:51:49.231 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:51:49.631 [INFO] [AutoSlay] Playing COSMIC_INDIFFERENCE
+21:51:49.902 [INFO] [AutoSlay] Auto-selected 1 card(s) for selection prompt
+21:51:50.034 [INFO] [AutoSlay] Playing BUBBLE_BUBBLE
+21:51:50.433 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:51:51.109 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:51:51.114 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:51:51.484 [INFO] [AutoSlay] Playing RAIN_SHOT
+21:51:51.899 [INFO] [AutoSlay] Playing BATTLE_TRANCE
+21:51:52.644 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:51:53.044 [INFO] [AutoSlay] Playing ASHEN_STRIKE
+21:51:53.471 [INFO] [AutoSlay] Playing LEAP
+21:51:53.889 [INFO] [AutoSlay] Playing FEAR
+21:51:54.275 [INFO] [AutoSlay] Playing HAZE
+21:51:54.658 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:51:55.066 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:51:55.647 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:51:55.647 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:51:56.026 [INFO] [AutoSlay] Playing PROPHESIZE
+21:51:57.179 [INFO] [AutoSlay] Playing GUNK_UP
+21:51:57.617 [INFO] [AutoSlay] Playing PAGESTORM
+21:51:57.872 [INFO] [AutoSlay] Playing BULK_UP
+21:51:58.256 [INFO] [AutoSlay] Playing UNLEASH
+21:51:58.801 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:51:59.162 [INFO] [AutoSlay] Playing EXTERMINATE
+21:51:59.570 [INFO] [AutoSlay] Playing BODYGUARD
+21:51:59.972 [INFO] [AutoSlay] Playing LIGHTNING_ROD
+21:52:00.369 [INFO] [AutoSlay] Playing CINDER
+21:52:00.776 [INFO] [AutoSlay] Playing STORM_OF_STEEL
+21:52:01.167 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:52:01.755 [INFO] [AutoSlay] Action: Turn 4: playing cards
+21:52:01.755 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:52:02.251 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:52:02.646 [INFO] [AutoSlay] Playing REAPER_FORM
+21:52:03.053 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:52:03.456 [INFO] [AutoSlay] Playing BEAM_CELL
+21:52:03.855 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:52:04.727 [INFO] [AutoSlay] Action: Turn 5: playing cards
+21:52:04.727 [INFO] [AutoSlay] Playing SONG_PATH
+21:52:05.101 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:52:05.465 [INFO] [AutoSlay] Playing SQUEEZE
+21:52:05.578 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:52:05.680 [INFO] [AutoSlay] Playing BEGONE
+21:52:05.797 [INFO] [AutoSlay] Playing SWORD_BOOMERANG
+21:52:05.913 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:52:05.935 [INFO] [AutoSlay] Action: Combat finished
+21:52:06.174 [INFO] [AutoSlay] Finished Boss room
+21:52:06.175 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:52:06.175 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:52:06.175 [INFO] [AutoSlay] Action: Clicking proceed
+21:52:06.415 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:52:06.415 [INFO] [AutoSlay] Rewards screen handled and map is open, exiting drain loop
+21:52:06.416 [INFO] [AutoSlay] [MemProfile] context=post-room:Boss:Act3:F15 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=208.9MB(-2.1MB) Objects=47848(+10663) Resources=9215(+4176) Nodes=13484(+2386) Orphans=634(-419) CachedAssets=1455(+176) MissedCache=30(+22) RootSizeSignals=59(-6) GC0=7178(+6837) GC1=5169(+5087) GC2=96(+87) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+3.1MB Objects=+319 Nodes=+351 Orphans=-293
+21:52:06.416 [INFO] [AutoSlay] Handling screen: NMapScreen
+21:52:06.420 [INFO] [AutoSlay] Action: Selecting room at (15, 3)
+21:52:07.786 [INFO] [AutoSlay] Finished screen: NMapScreen
+21:52:07.786 [INFO] [AutoSlay] Entering Boss room (Act 3, Floor 16)
+21:52:07.787 [INFO] [AutoSlay] [MemProfile] context=pre-room:Boss:Act3:F16 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=206.8MB(-4.2MB) Objects=49659(+12474) Resources=9283(+4244) Nodes=13382(+2284) Orphans=1509(+456) CachedAssets=1431(+152) MissedCache=2(-6) RootSizeSignals=63(-2) GC0=7199(+6858) GC1=5183(+5101) GC2=97(+88) | room-delta: StaticMem=+0B VRAM=+0B GcMem=-2.1MB Objects=+1811 Nodes=-102 Orphans=+875
+21:52:07.787 [INFO] [AutoSlay] Action: Waiting for combat to start
+21:52:07.787 [INFO] [AutoSlay] Action: Combat started, applying defensive buffs
+21:52:08.336 [INFO] [AutoSlay] Action: Turn 1: playing cards
+21:52:08.336 [INFO] [AutoSlay] Playing DANSE_MACABRE
+21:52:08.703 [INFO] [AutoSlay] Playing PAGESTORM
+21:52:09.086 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:52:09.485 [INFO] [AutoSlay] Playing LETHALITY
+21:52:09.866 [INFO] [AutoSlay] Playing BEAM_CELL
+21:52:10.271 [INFO] [AutoSlay] Playing SEANCE
+21:52:10.518 [INFO] [AutoSlay] Auto-selected 1 card(s) for selection prompt
+21:52:10.677 [INFO] [AutoSlay] Playing ASSASSINATE
+21:52:11.067 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:52:11.716 [INFO] [AutoSlay] Action: Turn 2: playing cards
+21:52:11.716 [INFO] [AutoSlay] Playing TWIN_STRIKE
+21:52:12.111 [INFO] [AutoSlay] Playing BUBBLE_BUBBLE
+21:52:12.571 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:52:12.863 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:52:13.626 [INFO] [AutoSlay] Action: Turn 3: playing cards
+21:52:13.627 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:52:14.024 [INFO] [AutoSlay] Playing DEFEND_NECROBINDER
+21:52:14.414 [INFO] [AutoSlay] Playing BULK_UP
+21:52:14.784 [INFO] [AutoSlay] Playing REAPER_FORM
+21:52:15.155 [INFO] [AutoSlay] Playing STRIKE_NECROBINDER
+21:52:15.550 [INFO] [AutoSlay] Action: No more playable cards, ending turn
+21:52:15.677 [INFO] [AutoSlay] Action: Combat finished
+21:52:15.828 [INFO] [AutoSlay] Finished Boss room
+21:52:15.828 [INFO] [AutoSlay] Action: Waiting for rewards screen
+21:52:15.829 [INFO] [AutoSlay] Handling screen: NRewardsScreen
+21:52:15.829 [INFO] [AutoSlay] Action: Clicking proceed
+21:52:16.367 [INFO] [AutoSlay] Finished screen: NRewardsScreen
+21:52:16.470 [INFO] [AutoSlay] [MemProfile] context=post-room:Boss:Act3:F16 | StaticMem=0B(+0B) VRAM=0B(+0B) GcMem=349.2MB(+138.2MB) Objects=49173(+11988) Resources=9008(+3969) Nodes=13627(+2529) Orphans=611(-442) CachedAssets=1419(+140) MissedCache=0(-8) RootSizeSignals=59(-6) GC0=7385(+7044) GC1=5326(+5244) GC2=98(+89) | room-delta: StaticMem=+0B VRAM=+0B GcMem=+142.4MB Objects=-486 Nodes=+245 Orphans=-898
+21:52:16.470 [INFO] [AutoSlay] Post-boss transition: room type is now Event
+21:52:16.471 [INFO] [AutoSlay] Entering Event room (Act 3, Floor 17)
+21:52:16.471 [INFO] [AutoSlay] Action: Waiting for event room
+21:52:16.792 [INFO] [AutoSlay] Action: Selecting event option: THE_ARCHITECT (option: 继续)
+21:52:16.907 [INFO] [AutoSlay] Action: Selecting event option: THE_ARCHITECT (option: 继续)
+21:52:17.016 [INFO] [AutoSlay] Action: Selecting event option: THE_ARCHITECT (option: 继续)
+21:52:18.243 [INFO] [AutoSlay] Action: Overlay screen opened during event, deferring to drain loop
+21:52:18.243 [INFO] [AutoSlay] Action: Event room completed
+21:52:18.249 [INFO] [AutoSlay] Finished Event room
+21:52:18.251 [INFO] [AutoSlay] Action: Waiting for game over screen
+21:52:18.253 [INFO] [AutoSlay] Handling screen: NGameOverScreen
+21:52:20.018 [INFO] [AutoSlay] Action: Clicking continue button
+21:52:22.455 [INFO] [AutoSlay] Waiting for main menu button: found=True, visible=False, enabled=False
+21:52:23.488 [INFO] [AutoSlay] Action: Clicking main menu button
+21:52:24.938 [INFO] [AutoSlay] Finished screen: NGameOverScreen
+21:52:25.040 [INFO] [AutoSlay] Action: Waiting for main menu
+21:52:25.041 [INFO] [AutoSlay] Action: Main menu appeared
+21:52:25.041 [INFO] [AutoSlay] Action: Victory! Run completed and returned to main menu
+21:52:25.041 [INFO] [AutoSlay] Run summary: outcome=victory, mode=Standard, character=CHARACTER.NECROBINDER, act=3/3, floor=49
+21:52:25.069 [INFO] [AutoSlay] Run completed successfully with seed=A8GEM114
