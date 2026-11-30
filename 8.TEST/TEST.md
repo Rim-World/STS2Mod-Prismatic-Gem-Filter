@@ -116,6 +116,14 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | `autoslay-114-gem.log` | 2026-11-30 18:58 | 否 | 27 | 上述运行的 AutoSlay 日志 | 是 |
 | `autoslay-114-console.log` | 2026-11-30 18:55 | 否 | 574 | 未注入宝石的对照运行，用于确认测试门流程 | 是 |
 | `autoslay-114.log` | 2026-11-30 18:55 | 否 | 16 | 上述对照运行的 AutoSlay 日志 | 是 |
+| `autoslay-114-nogem-withmod-a9-console.log` | 2026-11-30 22:35 | 否 | 1634.3 | 0.114.0 无宝石逐卡对照甲轮：安装并启用模组，794 条候选探针，`[filter]` 0 条，victory | 是 |
+| `autoslay-114-nogem-withmod-a9.log` | 2026-11-30 22:35 | 否 | 141.8 | 上述甲轮的 AutoSlay 日志 | 是 |
+| `autoslay-114-nogem-nomod-a9-console.log` | 2026-11-30 22:44 | 否 | 1681.7 | 0.114.0 无宝石逐卡对照乙轮：未安装模组，794 条候选探针，`[filter]` 0 条，victory | 是 |
+| `autoslay-114-nogem-nomod-a9.log` | 2026-11-30 22:44 | 否 | 141.8 | 上述乙轮的 AutoSlay 日志 | 是 |
+| `autoslay-114-nogem-withmod-a9-failed-path.log` | 2026-11-30 22:26 | 否 | 354.2 | 首次甲轮失败日志：`--log-file` 使用 `/c/...`，游戏解释成 `C:\c\...` 后启动失败；不计入对照 | 否 |
+| `autoslay-114-nogem-probe-compare.txt` | 2026-11-30 22:44 | 否 | 0.4 | 0.114.0 两轮候选探针逐条逐卡比较结果：794/794，完全相同 | 是 |
+| `autoslay-114-nogem-probe-result.txt` | 2026-11-30 22:44 | 否 | 2.0 | 0.114.0 无宝石逐卡对照摘要、覆盖次数、哈希与失败说明 | 是 |
+| `compare-candidate-probes.py` | 2026-11-30 22:20 | 否 | 3.9 | 比较两轮 `[probe]` 序列的工具 | 是 |
 
 ### 0.0.16 无宝石对照组
 
@@ -130,7 +138,30 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | 万花筒 | `CONQUEROR`、`WISP`、`SLICE`、`DEATHBRINGER`、`COLD_SNAP`、`SNAKEBITE`；来自涅奥事件，不是棱彩宝石 |
 | 结束 | `Victory!`，退出码 0 |
 
-万花筒的 6 张跨职业单卡不构成过滤证据。本组只证明无宝石时不触发过滤，不证明与未安装模组逐卡相同。
+万花筒的 6 张跨职业单卡不构成过滤证据。0.111.1 本组只证明无宝石时不触发过滤，不证明与未安装模组逐卡相同。0.114.0 的未安装模组对照见下节。
+
+### 0.0.16 0.114.0 无宝石逐卡对照
+
+2026-11-30 22:26 至 22:44，同一颗种子 `A8GEM114`、同一角色亡灵契约师、同一组其他模组，做两轮完整自动局：
+
+- 甲轮：安装并启用 0.0.16，`GATE_NO_GEM=1`、`GATE_A9=1`。
+- 乙轮：把 `PrismaticGemFilter` 目录移出游戏 `mods/`，其余不变。
+
+| 判据 | 甲轮（安装） | 乙轮（未安装） |
+|---|---:|---:|
+| 游戏版本 | v0.114.0 | v0.114.0 |
+| `[filter]` 行 | 0 | 0 |
+| 候选探针 | 794 | 794 |
+| 793 条普通候选 | 86 张 | 86 张 |
+| 1 条事件候选 | 9 张 | 9 张 |
+| 结局 | victory，49 层 | victory，49 层 |
+| 退出码 | 0 | 0 |
+
+- 按出现顺序逐条、逐卡比较：794 条全部相同。
+- 覆盖卡牌出现次数：68,207 次。
+- 乙轮日志没有加载 `PrismaticGemFilter` 程序集；794 条 `[bench] ...未加载` 是测试门预期警告。
+- 证据 `autoslay-114-nogem-probe-result.txt` 与 `autoslay-114-nogem-probe-compare.txt`。
+- 0.111.1 的同类对照未开始；需要把游戏切回 0.111.1。
 
 ## 版本登记表
 

@@ -1,0 +1,42 @@
+0.114.0 无宝石逐卡对照（未安装模组）
+时间：2026-11-30 22:26 至 22:44
+游戏：v0.114.0
+种子：A8GEM114
+角色：亡灵契约师（CHARACTER.NECROBINDER）
+测试门：GemGate 0.0.3，GATE_NO_GEM=1，GATE_A9=1
+甲轮：安装 0.0.16，模组已启用
+乙轮：把 PrismaticGemFilter 目录移出游戏 mods/，未安装
+其余模组：两轮相同
+
+启动：
+GATE_A9=1 GATE_NO_GEM=1 SteamAppId=2868840 ./SlayTheSpire2.exe --headless --autoslay --seed=A8GEM114 --mode=standard --fast-mode=Instant --log-file=...
+
+结果：
+- 两轮均为 Release Version: v0.114.0。
+- 两轮均为 CHARACTER.NECROBINDER，3/3 章，49 层，victory，退出码 0。
+- 两轮均未注入棱彩宝石，[filter] 行均为 0 条。
+- 甲轮日志有 PrismaticGemFilter ready 与补丁 1/1；乙轮没有加载 PrismaticGemFilter 程序集。
+- 乙轮 794 条 [bench] PrismaticGemFilter 程序集未加载，是测试门的预期警告。
+
+候选探针：
+- 甲轮 794 条；乙轮 794 条。
+- 两轮均为 793 条 count=86 与 1 条 count=9。
+- 按出现顺序逐条、逐卡比较：完全相同。
+- 覆盖卡牌出现次数：793 × 86 + 9 = 68,207 次。
+- 候选对照文件：8.TEST/0.0.16/autoslay-114-nogem-probe-compare.txt
+
+证据：
+8.TEST/0.0.16/autoslay-114-nogem-withmod-a9.log
+SHA-256 5abcfa4296ef0a2beb9c71a407251d582c6946a32a989faa3d8a6fc763938b90
+8.TEST/0.0.16/autoslay-114-nogem-withmod-a9-console.log
+SHA-256 7f827beb0ccbbec6dbb8527c8bf0cb0915cc2f9a5eb1c38a21424d6e502143a5
+8.TEST/0.0.16/autoslay-114-nogem-nomod-a9.log
+SHA-256 8180c2998cc696285d098870c77ad52d2779a20d0dd8567e56f8f2719fee76e4
+8.TEST/0.0.16/autoslay-114-nogem-nomod-a9-console.log
+SHA-256 8adb7b4c9f2df3f5b3549eb379bef90fcf031be83f933c806db22be7ad25b04e
+
+说明：
+首次甲轮启动使用了 Git Bash 路径 /c/... 作为 --log-file，游戏把它解释成 C:\c\...，
+启动报 DirectoryNotFoundException，没有进入对局。失败日志保留为
+autoslay-114-nogem-withmod-a9-failed-path.log，不计入对照。
+0.111.1 的未安装模组逐卡对照尚未执行；需要用户把游戏切回 0.111.1。
