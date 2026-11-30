@@ -75,7 +75,7 @@
 
 `CardGroups.Build(bool hasFool)` 在建表时按卡池过滤成员：`hasFool` 为假时剔除所有 `CardGroupTable` 里 `Pool == "FoolCardPool"` 的行。`All` 保留 17 个组用于默认值与绑定标识，`Visible` 只保留 `Members.Length > 0` 的组用于设置页与过滤池。0.111 的 `Visible` 为 13 组，「多人专属牌」由 12 张降为 11 张；0.114 为 17 组。规则见 SP-030，取舍见 [ADR-013](../4.ADR/013-设置项按游戏版本显隐.md)。
 
-`GameFeatures.HasFool` 先查 `typeof(CardModel).Assembly.GetType("MegaCrit.Sts2.Core.Models.CardPools.FoolCardPool")`。类型探测抛异常时退回 `ReleaseInfoManager.Instance.SemVer`，`Major > 0` 或 `Minor >= 113` 视为真；两条都失败时返回 `true`。这样 0.111 不加载 Godot 文件接口也能判定。限制：`GetType` 返回 `null` 时不走版本号兜底，直接返回假；未来类型改名会被误判为无愚者。见「偏差与限制」。
+`GameFeatures.HasFool` 先查 `typeof(CardModel).Assembly.GetType("MegaCrit.Sts2.Core.Models.CardPools.FoolCardPool")`。类型探测抛异常时退回 `ReleaseInfoManager.Instance.SemVer`，`Major > 0` 或 `Minor >= 113` 视为真；两条都失败时返回 `true`。这样 0.111 不加载 Godot 文件接口也能判定。`Minor >= 113` 是 0.113 时代的后备阈值；0.113.1 已停支持，该阈值仍覆盖 0.114 及以后版本。限制：`GetType` 返回 `null` 时不走版本号兜底，直接返回假；未来类型改名会被误判为无愚者。见「偏差与限制」。
 
 `SchemaVersion` 与 `ModSettings.CurrentSchema` 不一致时，`ResetIfOutdated` 把模型整体改写为默认值并落盘，见 SP-024。旧档没有该字段，因此读到 0，首次启动即触发一次重置。新建数据不走这条路径：注册时的 `defaultFactory` 直接把当前版本号写进去。
 
@@ -251,3 +251,4 @@ pool = ⋃ 当前版本可见且已开启的分组（成员） − 全局豁免
 | 2026-11-19 02:04 | 文档审计：追溯表补 RQ-005、RQ-007，RQ-004 改为实际组件，RQ-024 补本地化；依赖图补过滤池与设置页的边；修正分节描述、第二个模式流程、自检时机、本地化 fallback、参考库缺失时的门禁限制、`Exemptions` 说明；登记 `HasFool` 类型改名限制。不改设计与代码 |
 | 2026-11-24 00:49 | 项目版本 0.0.15。新增 `soul` 分组，非多人灵魂牌 9 张；多人灵魂牌 2 张加入多人组；`DIRGE` 成为第三个跨组卡。默认豁免增至 13 张，分组数 16，默认池 126，0.111 可见池 104；架构版本升到 7。名单迁入 `3.DOCS/024-卡牌名单/`，新增文档生成脚本。追溯表补 RQ-025 |
 | 2026-11-30 18:40 | 项目版本 0.0.16。支持版本改为 0.111 与 0.114，编译基线改为 RitsuLib 0.114 / 0.6.16。新增 `ironclad` 分组与分节，12 张显式名单，默认勾选、无豁免；名单按 0.114 更新：`TWIN_SHOT` 替换 `RAPID_SHOT`，加入 `OPTIMISM`。分组数 17，默认启用 13，名单 204 行 / 201 张，默认池 139，0.111 可见池 116。追溯表补 RQ-026 |
+| 2026-11-30 19:14 | 文档口径同步。当前支持范围只保留 0.111.x 与 0.114.x；0.113.1 的无头、场景与性能记录只作历史取证。代码与设计未变 |
