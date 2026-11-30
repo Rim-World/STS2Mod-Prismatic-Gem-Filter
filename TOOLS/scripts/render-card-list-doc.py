@@ -26,11 +26,12 @@ LIST_DIR = ROOT / "3.DOCS" / "024-卡牌名单"
 OUTPUT = ROOT / "3.DOCS" / "024-T-卡牌过滤名单.md"
 EXCLUSION = ROOT / "9.SRC" / "src" / "ExclusionTable.cs"
 
-DOC_DATE = "2026-11-24"
-VERSION = "0.0.15"
+DOC_DATE = "2026-11-30"
+VERSION = "0.0.16"
 
 # 分组标识、中文界面名、判据、默认值。成员与张数从 CSV 读。
 GROUPS = OrderedDict([
+    ("ironclad", ("铁甲战士牌", "类名枚举", "铁甲战士")),
     ("osty", ("奥斯提攻击牌", "`CardTag.OstyAttack`", "亡灵契约师")),
     ("summon", ("召唤牌", "`SummonVar`", "亡灵契约师")),
     ("doom", ("灾厄牌", "`DoomPower`", "亡灵契约师")),
@@ -50,6 +51,7 @@ GROUPS = OrderedDict([
 ])
 
 CSV_GROUP_TO_ID = {
+    "铁甲战士牌": "ironclad",
     "奥斯提牌": "osty",
     "召唤牌": "summon",
     "灾厄牌": "doom",
@@ -69,6 +71,7 @@ CSV_GROUP_TO_ID = {
 }
 
 DESCRIPTIONS = {
+    "ironclad": "铁甲战士专属",
     "osty": "没有奥斯提则无效",
     "summon": "召唤或强化奥斯提",
     "doom": "施加或消耗灾厄",
@@ -209,7 +212,7 @@ def build():
             sys.exit(f"分组 {group_id} 的默认值不一致：{defaults}")
         GLOBAL_DEFAULT[group_id] = (next(iter(defaults)) == "勾选")
 
-    c113 = counts(rows, exemptions, True)
+    c114 = counts(rows, exemptions, True)
     c111 = counts(rows, exemptions, False)
     duplicates = OrderedDict()
     for row in rows:
@@ -220,14 +223,14 @@ def build():
         "# 棱彩宝石过滤：卡牌过滤名单",
         "",
         f"- 当前版本：{VERSION}（{DOC_DATE}）",
-        "- 游戏版本：0.113.1（提交 `d09d48e5`，2026-11-14）",
-        "- 数据来源：`C:\\Users\\13167\\Desktop\\Mod\\STS2-Reference\\4.STS2-113.1Reference`",
+        "- 游戏版本：0.114.0（提交 `a7b9a9c0`，2026-11-25）",
+        "- 数据来源：`C:\\Users\\13167\\Desktop\\Mod\\STS2-Reference\\5.STS2-114Reference`",
         "- 名单来源：`3.DOCS/024-卡牌名单/` 下的三份 CSV；本文件由 `TOOLS/scripts/render-card-list-doc.py` 生成，不要手改表格。",
         "- 默认豁免来源：`9.SRC/src/ExclusionTable.cs` 的 `ExplicitExemptionKeysValue`。",
         f"- 条目：{len(rows)} 行，去重 {len({row['entry'] for row in rows})} 张，跨组重复 {len(duplicate_rows)} 条；token 卡牌 {len(load_csv(LIST_DIR / 'Token卡牌附表.csv'))} 条单列于文末。",
         f"- 默认豁免：{len(exemptions)} 张（按卡牌去重）。",
         "",
-        "> 0.111 没有愚者角色。设置页会隐藏只含愚者卡池成员的组；本表仍按 0.113.1 全量数据列出。",
+        "> 0.111 没有愚者角色。设置页会隐藏只含愚者卡池成员的组；本表仍按 0.114.0 全量数据列出。",
         "",
         "## 汇总",
         "",
@@ -242,12 +245,12 @@ def build():
 
     lines += [
         "",
-        f"> 0.113.1：可见分组 {c113['groups']} 个，默认勾选 {c113['enabled']} 个，可见成员 {c113['rows']} 行，默认过滤池 {c113['pool']} 张。",
+        f"> 0.114.0：可见分组 {c114['groups']} 个，默认勾选 {c114['enabled']} 个，可见成员 {c114['rows']} 行，默认过滤池 {c114['pool']} 张。",
         f"> 0.111.1：可见分组 {c111['groups']} 个，默认勾选 {c111['enabled']} 个，可见成员 {c111['rows']} 行，默认过滤池 {c111['pool']} 张；可见默认豁免 {c111['visible_exemptions']} 张。",
         "",
         "## 灵魂牌判定",
         "",
-        "- 扫描 0.113.1 的 `MegaCrit.Sts2.Core.Models.Cards/*.cs`，取源码引用 `Soul` 的非 token 卡牌，共 11 张。",
+        "- 扫描 0.114.0 的 `MegaCrit.Sts2.Core.Models.Cards/*.cs`，取源码引用 `Soul` 的非 token 卡牌，共 11 张。",
         "- 其中 `GLIMPSE_BEYOND`（彼岸一瞥）与 `SOULBOUND`（灵魂绑定）是多人限定卡，按 SP-014 只放入「多人专属牌」，不放入「灵魂牌」。",
         "- 其余 9 张放入「灵魂牌」；`DIRGE`（挽歌）同时属于「召唤牌」与「灵魂牌」，是第三个允许跨组的卡牌。",
         "- `GRAVE_WARDEN`（守墓人）、`CAPTURE_SPIRIT`（捕捉灵魂）、`SEANCE`（降灵）默认豁免；其余 6 张默认过滤。",

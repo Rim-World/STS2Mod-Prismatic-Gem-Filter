@@ -1,0 +1,49 @@
+0.114.0 铁甲战士组实机验证
+时间：2026-11-30 18:57 至 19:00
+游戏：v0.114.0
+模组：0.0.16
+测试门：GemGate（RelicCmd.Obtain 注入 PRISMATIC_GEM；GATE_A9=1 启用候选探针）
+角色：CHARACTER.NECROBINDER
+种子：A8GEM114
+
+启动：
+SteamAppId=2868840 ./SlayTheSpire2.exe --headless --autoslay --seed=A8GEM114 --mode=standard --log-file=.../autoslay-114-gem-a9.log
+
+注册：
+[settings] registered. mode=PrismaticGemOnly master=True groups=13/17 entries=204 filtered=139 exemptions=13 schema=7 pages=18
+[Patcher - candidate filter] Patch application complete: 1 applied, 0 ignored, 0 failed, 1 total
+
+过滤：
+[filter] mode=PrismaticGemOnly groups=13 candidates=514 removed=105 kept=409 poolGate=34 otherPool=428
+共 3 条，对应第一场战斗的 3 张候选。
+
+过滤后候选探针：
+[probe] count=409
+
+铁甲战士组 12 张检查：
+IRON_WAVE=不在
+MOLTEN_FIST=不在
+PERFECTED_STRIKE=不在
+BULLY=不在
+SPITE=不在
+HOWL_FROM_BEYOND=不在
+FORGOTTEN_RITUAL=不在
+INFERNAL_BLADE=不在
+DRUM_OF_BATTLE=不在
+RUPTURE=不在
+VICIOUS=不在
+HELLRAISER=不在
+
+0.114 新卡检查：
+OPTIMISM=不在（悲伤组默认过滤）
+TWIN_SHOT=在（箭矢组默认关闭）
+RAPID_SHOT=不在（0.114 已删除）
+
+相关检查：
+[rng] rewards_counter before=4 after=4 delta=0
+[bench] candidates=86 exclusions=139 iterations=10000 apply_avg_us=11.19 get_avg_ns=477.8 cached_reference=True
+
+设置恢复：
+测试后按 TMP/0.0.16/test-backup/settings-before-0.0.16.save 恢复。
+测试门已从游戏 mods/AutoSlayGate 移出。
+游戏进程已结束。

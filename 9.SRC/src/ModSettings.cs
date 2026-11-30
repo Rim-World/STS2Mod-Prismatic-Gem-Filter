@@ -143,7 +143,7 @@ internal static class ModSettings
                 }),
             static () => true);
 
-    /// <summary>分组开关的父绑定。缺省时取 16 个分组的默认值。</summary>
+    /// <summary>分组开关的父绑定。缺省时取 17 个分组的默认值。</summary>
     private static IModSettingsValueBinding<Dictionary<string, bool>> GroupsBinding { get; } =
         ModSettingsBindings.WithDefault(
             ModSettingsBindings.Global<SettingsModel, Dictionary<string, bool>>(

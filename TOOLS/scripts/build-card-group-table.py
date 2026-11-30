@@ -6,7 +6,7 @@
     python TOOLS/scripts/build-card-group-table.py --check     # 只比对，不写盘
 
 输入：
-    3.DOCS/024-卡牌名单/卡牌分组名单.csv   按标记判定的组 + 显式名单组（含灵魂牌）
+    3.DOCS/024-卡牌名单/卡牌分组名单.csv   按标记判定的组 + 显式名单组（含灵魂牌、铁甲战士牌）
     3.DOCS/024-卡牌名单/多人卡牌组.csv     多人专属牌，显式名单
 
 输出：
@@ -19,7 +19,7 @@
     3. 生成结果按分组、再按 CSV 原顺序排列，便于人工比对。
     4. 生成前跑四道核对，任一条不过就非零退出、不写盘：
        卡名存在性、稀有度不在禁止集合、多人限定卡只在多人卡牌组、跨组重复只有双组卡。
-       前三条的证据是 0.113.1 的参考库，缺库时只提示不阻断。
+       前三条的证据是 0.114.0 的参考库，缺库时只提示不阻断。
 """
 
 import csv
@@ -36,13 +36,13 @@ OUTPUT = ROOT / "9.SRC" / "src" / "CardGroupTable.cs"
 # 卡名核对用的参考文件。只用来验证「类名转标识」这一步没转错，不参与生成。
 # 找不到时脚本给出提示并跳过，不阻断生成。
 REF_CARDS = Path(
-    r"C:\Users\13167\Desktop\Mod\STS2-Reference\4.STS2-113.1Reference\localization\eng\cards.json"
+    r"C:\Users\13167\Desktop\Mod\STS2-Reference\5.STS2-114Reference\localization\eng\cards.json"
 )
 
-# 稀有度与多人限制的核对来源：0.113.1 的反编译卡牌源码。
+# 稀有度与多人限制的核对来源：0.114.0 的反编译卡牌源码。
 # 同样在找不到时跳过，不阻断生成。
 REF_CARD_CLASSES = Path(
-    r"C:\Users\13167\Desktop\Mod\STS2-Reference\4.STS2-113.1Reference\decompiled"
+    r"C:\Users\13167\Desktop\Mod\STS2-Reference\5.STS2-114Reference\decompiled"
     r"\MegaCrit.Sts2.Core.Models.Cards"
 )
 
@@ -62,6 +62,7 @@ RE_CONSTRAINT = re.compile(r"MultiplayerConstraint\s*=>\s*CardMultiplayerConstra
 
 # CSV 里的中文分组名 -> 落盘用的分组标识。标识一旦发布不得更改。
 GROUP_IDS = {
+    "铁甲战士牌": "ironclad",
     "奥斯提牌": "osty",
     "召唤牌": "summon",
     "灾厄牌": "doom",
@@ -82,6 +83,7 @@ GROUP_IDS = {
 
 # 输出顺序。按职业排，便于设置页按职业分节。
 GROUP_ORDER = [
+    "ironclad",
     "osty", "summon", "doom", "soul",
     "orb", "focus",
     "sly", "shiv", "poison",
@@ -208,7 +210,7 @@ def verify_rarity(rows, facts):
     for row in rows:
         fact = facts.get(row["class"])
         if fact is None:
-            problems.append(f"{row['class']}（{row['entry']}）：0.113.1 里找不到这个卡牌类")
+            problems.append(f"{row['class']}（{row['entry']}）：0.114.0 里找不到这个卡牌类")
             continue
         if fact["rarity"] in BANNED_RARITIES:
             problems.append(

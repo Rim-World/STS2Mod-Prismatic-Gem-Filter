@@ -32,8 +32,8 @@ internal sealed record CardGroup(
     string[] Members);
 
 /// <summary>
-///     16 个分组开关的静态定义。成员来自 <see cref="CardGroupTable" />，该表由名单 CSV 生成。
-///     <para>默认值依据 SP-012：12 项勾选、4 项不勾。0.111 上愚者相关的组会被隐藏，见 SP-030。</para>
+///     17 个分组开关的静态定义。成员来自 <see cref="CardGroupTable" />，该表由名单 CSV 生成。
+///     <para>默认值依据 SP-012：13 项勾选、4 项不勾。0.111 上愚者相关的组会被隐藏，见 SP-030。</para>
 /// </summary>
 internal static class CardGroups
 {
@@ -42,7 +42,7 @@ internal static class CardGroups
     /// <summary>界面分节的排列顺序。前六节对应职业，末节收纳不按职业归类的组。</summary>
     public static readonly string[] Sections =
     [
-        "necrobinder", "defect", "silent", "regent", "fool", "cross", "other",
+        "ironclad", "necrobinder", "defect", "silent", "regent", "fool", "cross", "other",
     ];
 
     /// <summary>全部分组，顺序即设置模型里的存储顺序。含当前版本不可见的组。</summary>
@@ -68,6 +68,7 @@ internal static class CardGroups
         // 定义表：标识、分节、判定方式、默认勾选、是否多人专属。成员从生成表里按标识取。
         (string Id, string Section, GroupKind Kind, bool Default, bool MultiplayerOnly)[] definitions =
         [
+            ("ironclad", "ironclad", GroupKind.Explicit, true, false),
             ("osty", "necrobinder", GroupKind.Marker, true, false),
             ("summon", "necrobinder", GroupKind.Marker, true, false),
             ("doom", "necrobinder", GroupKind.Marker, true, false),

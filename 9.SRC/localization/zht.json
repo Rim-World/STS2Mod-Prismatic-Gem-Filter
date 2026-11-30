@@ -2,15 +2,15 @@
   "pgf.mod.name": "稜彩寶石過濾",
   "pgf.page.title": "稜彩寶石過濾",
   "pgf.page.desc": "持有稜彩寶石時，卡牌獎勵會給出其他職業的牌。分組開關只決定該組是否過濾；單卡豁免狀態跨組共享。關閉分組後，組內單卡狀態仍然保留。",
-
   "pgf.section.scope": "總開關",
+  "pgf.char.ironclad": "鐵甲戰士",
+  "pgf.section.ironclad": "這些牌屬於鐵甲戰士。",
   "pgf.master.name": "啟用過濾",
   "pgf.master.desc": "關掉後和沒裝本模組一樣。",
   "pgf.mode.name": "過濾時機",
   "pgf.mode.desc": "不確定就保持預設。",
   "pgf.mode.gem": "與稜彩寶石生效時機相同",
   "pgf.mode.any": "當獎勵中含有其他職業牌",
-
   "pgf.char.necrobinder": "縛亡者",
   "pgf.char.defect": "故障機器人",
   "pgf.char.silent": "寂靜獵手",
@@ -18,7 +18,6 @@
   "pgf.char.fool": "愚者",
   "pgf.char.cross": "跨職業",
   "pgf.char.other": "其他",
-
   "pgf.section.necrobinder": "奧斯提、召喚、惡兆、靈魂屬於縛亡者。",
   "pgf.section.defect": "充能球、集中屬於故障機器人。",
   "pgf.section.silent": "奇巧、小刀、中毒屬於寂靜獵手。",
@@ -26,13 +25,13 @@
   "pgf.section.fool": "箭矢、貫穿、悲傷屬於愚者。",
   "pgf.section.cross": "這些牌只在多人遊戲中出現。",
   "pgf.section.other": "不屬於上面這些分類的牌。",
-
   "pgf.exclude.prefix": "排除",
   "pgf.count": "{0} 張",
   "pgf.count.one": "{0} 張",
   "pgf.group.filtered": "本組過濾 {0}/{1}",
   "pgf.group.otherFiltered": "本組仍有 {0}/{1} 在其他組被過濾",
-
+  "pgf.group.ironclad.name": "鐵甲戰士牌",
+  "pgf.group.ironclad.desc": "鐵甲戰士專屬",
   "pgf.group.osty.name": "奧斯提攻擊牌",
   "pgf.group.osty.desc": "沒有奧斯提則無效",
   "pgf.group.summon.name": "召喚牌",
@@ -65,14 +64,12 @@
   "pgf.group.multiplayer.desc": "只在多人遊戲中出現",
   "pgf.group.bugged.name": "現版本有 bug 的牌",
   "pgf.group.bugged.desc": "別的職業獲得時效果異常",
-
   "pgf.exempt.row": "豁免清單",
   "pgf.exempt.button": "開啟",
   "pgf.exempt.row.desc": "勾選＝保留這張牌，取消＝可過濾。狀態跨組共享。",
   "pgf.exempt.page.title": "豁免清單",
   "pgf.exempt.page.desc": "勾選＝保留；取消＝可過濾。同一張牌的狀態在所有組共享。分組開關只決定該組是否過濾。",
   "pgf.exempt.section": "本組的牌",
-
   "pgf.hint.multiplayer": "只在多人遊戲中出現。",
   "pgf.hint.alsoIn": "同時屬於：{0}",
   "pgf.list.sep": "、"

@@ -2,15 +2,15 @@
   "pgf.mod.name": "棱彩宝石过滤",
   "pgf.page.title": "棱彩宝石过滤",
   "pgf.page.desc": "持有棱彩宝石时，卡牌奖励会给出其他职业的牌。分组开关只决定该组是否过滤；单卡豁免状态跨组共享。关闭分组后，组内单卡状态仍然保留。",
-
   "pgf.section.scope": "总开关",
+  "pgf.char.ironclad": "铁甲战士",
+  "pgf.section.ironclad": "这些牌属于铁甲战士。",
   "pgf.master.name": "启用过滤",
   "pgf.master.desc": "关掉后和没装本模组一样。",
   "pgf.mode.name": "过滤时机",
   "pgf.mode.desc": "不确定就保持默认。",
   "pgf.mode.gem": "与棱彩宝石生效时机相同",
   "pgf.mode.any": "当奖励中含有其他职业牌",
-
   "pgf.char.necrobinder": "亡灵契约师",
   "pgf.char.defect": "故障机器人",
   "pgf.char.silent": "静默猎手",
@@ -18,7 +18,6 @@
   "pgf.char.fool": "愚者",
   "pgf.char.cross": "跨职业",
   "pgf.char.other": "其他",
-
   "pgf.section.necrobinder": "奥斯提、召唤、灾厄、灵魂属于亡灵契约师。",
   "pgf.section.defect": "充能球、集中属于故障机器人。",
   "pgf.section.silent": "奇巧、小刀、中毒属于静默猎手。",
@@ -26,13 +25,13 @@
   "pgf.section.fool": "箭矢、扎穿、悲伤属于愚者。",
   "pgf.section.cross": "这些牌只在多人模式中出现。",
   "pgf.section.other": "不属于上面这些分类的牌。",
-
   "pgf.exclude.prefix": "排除",
   "pgf.count": "{0} 张",
   "pgf.count.one": "{0} 张",
   "pgf.group.filtered": "本组过滤 {0}/{1}",
   "pgf.group.otherFiltered": "本组仍有 {0}/{1} 在其他组被过滤",
-
+  "pgf.group.ironclad.name": "铁甲战士牌",
+  "pgf.group.ironclad.desc": "铁甲战士专属",
   "pgf.group.osty.name": "奥斯提攻击牌",
   "pgf.group.osty.desc": "没有奥斯提则无效",
   "pgf.group.summon.name": "召唤牌",
@@ -65,14 +64,12 @@
   "pgf.group.multiplayer.desc": "只在多人模式中出现",
   "pgf.group.bugged.name": "现版本有 bug 的牌",
   "pgf.group.bugged.desc": "别的职业获取时效果异常",
-
   "pgf.exempt.row": "豁免清单",
   "pgf.exempt.button": "打开",
   "pgf.exempt.row.desc": "勾选＝保留这张牌，取消＝可过滤。状态跨组共享。",
   "pgf.exempt.page.title": "豁免清单",
   "pgf.exempt.page.desc": "勾选＝保留；取消＝可过滤。同一张牌的状态在所有组共享。分组开关只决定该组是否过滤。",
   "pgf.exempt.section": "本组的牌",
-
   "pgf.hint.multiplayer": "只在多人模式中出现。",
   "pgf.hint.alsoIn": "同时属于：{0}",
   "pgf.list.sep": "、"

@@ -83,7 +83,7 @@ internal static class ExclusionTable
     private static HashSet<string> Build()
     {
         // 用全表行与分组默认值求默认池，不用 CardGroups.All 的 Members：
-        // 0.111 上 All 会剔除愚者成员，若按它计算，玩家切到 0.113 后愚者卡会缺少默认状态。
+        // 0.111 上 All 会剔除愚者成员，若按它计算，玩家切到 0.114 后愚者卡会缺少默认状态。
         var defaultEnabledGroups = new HashSet<string>(
             CardGroups.All.Where(static group => group.DefaultEnabled).Select(static group => group.Id),
             StringComparer.Ordinal);

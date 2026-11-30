@@ -14,6 +14,20 @@ internal static class CardGroupTable
     /// <summary>全部行。顺序与 <see cref="CardGroups.All" /> 的分组顺序一致。</summary>
     public static readonly (string Group, string Entry, string Pool)[] Rows =
     [
+        // ironclad：12 张
+        ("ironclad", "IRON_WAVE", "IroncladCardPool"),
+        ("ironclad", "MOLTEN_FIST", "IroncladCardPool"),
+        ("ironclad", "PERFECTED_STRIKE", "IroncladCardPool"),
+        ("ironclad", "BULLY", "IroncladCardPool"),
+        ("ironclad", "SPITE", "IroncladCardPool"),
+        ("ironclad", "HOWL_FROM_BEYOND", "IroncladCardPool"),
+        ("ironclad", "FORGOTTEN_RITUAL", "IroncladCardPool"),
+        ("ironclad", "INFERNAL_BLADE", "IroncladCardPool"),
+        ("ironclad", "DRUM_OF_BATTLE", "IroncladCardPool"),
+        ("ironclad", "RUPTURE", "IroncladCardPool"),
+        ("ironclad", "VICIOUS", "IroncladCardPool"),
+        ("ironclad", "HELLRAISER", "IroncladCardPool"),
+
         // osty：11 张
         ("osty", "BONE_SHARDS", "NecrobinderCardPool"),
         ("osty", "FETCH", "NecrobinderCardPool"),
@@ -189,7 +203,7 @@ internal static class CardGroupTable
         ("arrow", "MELODIC_SHOT", "FoolCardPool"),
         ("arrow", "QUICK_SHOT", "FoolCardPool"),
         ("arrow", "RAIN_SHOT", "FoolCardPool"),
-        ("arrow", "RAPID_SHOT", "FoolCardPool"),
+        ("arrow", "TWIN_SHOT", "FoolCardPool"),
         ("arrow", "REPEAT_SHOT", "FoolCardPool"),
         ("arrow", "SKY_SHOT", "FoolCardPool"),
         ("arrow", "TRICK_SHOT", "FoolCardPool"),
@@ -223,7 +237,7 @@ internal static class CardGroupTable
         // bugged：1 张
         ("bugged", "BLOT_OUT_THE_SKY", "FoolCardPool"),
 
-        // sadness：12 张
+        // sadness：13 张
         ("sadness", "ALL_IS_WELL", "FoolCardPool"),
         ("sadness", "ANGUISH", "FoolCardPool"),
         ("sadness", "BRIGHTEN_UP", "FoolCardPool"),
@@ -232,6 +246,7 @@ internal static class CardGroupTable
         ("sadness", "GROWTH", "FoolCardPool"),
         ("sadness", "JEST", "FoolCardPool"),
         ("sadness", "MOURNING_BLOW", "FoolCardPool"),
+        ("sadness", "OPTIMISM", "FoolCardPool"),
         ("sadness", "PUNCH_OF_JOY", "FoolCardPool"),
         ("sadness", "RUMMAGE", "FoolCardPool"),
         ("sadness", "SORROWFUL_STRIKE", "FoolCardPool"),

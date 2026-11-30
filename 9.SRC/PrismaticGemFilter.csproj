@@ -2,17 +2,17 @@
 
   <!--
     棱彩宝石过滤模组。
-    单一程序集、单一目录、单一清单，同时面向游戏 0.111.0 / 0.113.1。0.107.1 自 2026-11-17 起不再支持。
-    依据：4.ADR/006-只依赖RitsuLib作为基础库.md、4.ADR/011-支持版本收窄为111与113.md
+    单一程序集、单一目录、单一清单，同时面向游戏 0.111.0 / 0.114.0。0.113.1 自 2026-11-30 起不再支持。
+    依据：4.ADR/006-只依赖RitsuLib作为基础库.md、4.ADR/017-支持版本改为111与114.md
   -->
 
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
     <AssemblyName>PrismaticGemFilter</AssemblyName>
     <RootNamespace>PrismaticGemFilter</RootNamespace>
-    <Version>0.0.15</Version>
-    <AssemblyVersion>0.0.15.0</AssemblyVersion>
-    <FileVersion>0.0.15.0</FileVersion>
+    <Version>0.0.16</Version>
+    <AssemblyVersion>0.0.16.0</AssemblyVersion>
+    <FileVersion>0.0.16.0</FileVersion>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -32,8 +32,8 @@
 
     <!-- 游戏当前实际加载的 RitsuLib 安装目录（创意工坊变体包）。 -->
     <RitsuLibDeployRoot Condition="'$(RitsuLibDeployRoot)' == ''">C:\Game\Steam\steamapps\workshop\content\2868840\3747602295</RitsuLibDeployRoot>
-    <!-- 变体目录名。宿主 0.113.1 由 loader 选中 0.113.0 这一支。 -->
-    <RitsuLibCompatTarget Condition="'$(RitsuLibCompatTarget)' == ''">0.113.0</RitsuLibCompatTarget>
+    <!-- 变体目录名。宿主 0.114.0 由 loader 选中 0.114.0 这一支。 -->
+    <RitsuLibCompatTarget Condition="'$(RitsuLibCompatTarget)' == ''">0.114.0</RitsuLibCompatTarget>
 
     <ModOutputDir Condition="'$(ModOutputDir)' == ''">$(Sts2Dir)\mods\PrismaticGemFilter\</ModOutputDir>
     <CopyModOnBuild Condition="'$(CopyModOnBuild)' == ''">true</CopyModOnBuild>

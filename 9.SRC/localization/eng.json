@@ -2,15 +2,15 @@
   "pgf.mod.name": "Prismatic Gem Filter",
   "pgf.page.title": "Prismatic Gem Filter",
   "pgf.page.desc": "Prismatic Gem lets card rewards offer cards from other classes. A group switch only enables filtering for that group. Card exemptions are shared across groups. Turning a group off keeps every card's state.",
-
   "pgf.section.scope": "Master switch",
+  "pgf.char.ironclad": "Ironclad",
+  "pgf.section.ironclad": "These cards belong to the Ironclad.",
   "pgf.master.name": "Enable filtering",
   "pgf.master.desc": "Off makes this mod do nothing.",
   "pgf.mode.name": "When to filter",
   "pgf.mode.desc": "Keep the default value if you are not sure.",
   "pgf.mode.gem": "Same timing as Prismatic Gem",
   "pgf.mode.any": "When rewards contain another class's cards",
-
   "pgf.char.necrobinder": "Necrobinder",
   "pgf.char.defect": "Defect",
   "pgf.char.silent": "Silent",
@@ -18,7 +18,6 @@
   "pgf.char.fool": "Fool",
   "pgf.char.cross": "Cross-class",
   "pgf.char.other": "Other",
-
   "pgf.section.necrobinder": "Osty, Summon, Doom, and Soul are Necrobinder mechanics.",
   "pgf.section.defect": "Orbs and Focus are Defect mechanics.",
   "pgf.section.silent": "Sly, Shiv, and Poison are Silent mechanics.",
@@ -26,13 +25,13 @@
   "pgf.section.fool": "Arrows, Impale, and Sadness are Fool mechanics.",
   "pgf.section.cross": "These cards appear only in multiplayer.",
   "pgf.section.other": "Cards that fit none of the sections above.",
-
   "pgf.exclude.prefix": "Exclude ",
   "pgf.count": "{0} cards",
   "pgf.count.one": "{0} card",
   "pgf.group.filtered": "Filtered by this group: {0}/{1}",
   "pgf.group.otherFiltered": "Still filtered by other groups: {0}/{1}",
-
+  "pgf.group.ironclad.name": "Ironclad cards",
+  "pgf.group.ironclad.desc": "Ironclad-only cards",
   "pgf.group.osty.name": "Osty attack cards",
   "pgf.group.osty.desc": "No effect without Osty",
   "pgf.group.summon.name": "Summon cards",
@@ -65,14 +64,12 @@
   "pgf.group.multiplayer.desc": "Cards that appear only in multiplayer",
   "pgf.group.bugged.name": "Cards with bugs in this version",
   "pgf.group.bugged.desc": "Misbehaves when another class obtains it",
-
   "pgf.exempt.row": "Exempt cards",
   "pgf.exempt.button": "Open",
   "pgf.exempt.row.desc": "Checked keeps the card; unchecked makes it filterable. Shared across groups.",
   "pgf.exempt.page.title": "Exempt cards",
   "pgf.exempt.page.desc": "Checked keeps; unchecked makes filterable. The state is shared across all groups. A group switch only enables filtering for its group.",
   "pgf.exempt.section": "Cards in this group",
-
   "pgf.hint.multiplayer": "Appears only in multiplayer.",
   "pgf.hint.alsoIn": "Also in: {0}",
   "pgf.list.sep": ", "
