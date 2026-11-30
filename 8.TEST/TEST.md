@@ -124,6 +124,16 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | `autoslay-114-nogem-probe-compare.txt` | 2026-11-30 22:44 | 否 | 0.4 | 0.114.0 两轮候选探针逐条逐卡比较结果：794/794，完全相同 | 是 |
 | `autoslay-114-nogem-probe-result.txt` | 2026-11-30 22:44 | 否 | 2.0 | 0.114.0 无宝石逐卡对照摘要、覆盖次数、哈希与失败说明 | 是 |
 | `compare-candidate-probes.py` | 2026-11-30 22:20 | 否 | 3.9 | 比较两轮 `[probe]` 序列的工具 | 是 |
+| `A10Gate/` | 2026-11-30 23:10 | 否 | 100 | A10 边界回归测试门源码与构建输出：翻转发行版判定、注入棱彩宝石、候选/随机数/索引/耗时/空候选探针 | 是 |
+| `A10Gate-build.log` | 2026-11-30 23:11 | 否 | 1 | A10 测试门构建：0 警告 0 错误 | 是 |
+| `A10-114.txt` | 2026-11-30 23:10 | 否 | 1 | A10 场景脚本：铁甲战士、持棱彩宝石、击杀邪教徒 | 是 |
+| `A10-114-normal-godot.log` | 2026-11-30 23:13 | 否 | 2 | A10 正常过滤的 Godot 日志 | 是 |
+| `A10-114-normal-console.log` | 2026-11-30 23:13 | 否 | 343 | A10 正常过滤控制台输出：3 次过滤、6 次随机数探针、索引 1 次、性能数据 | 是 |
+| `A10-114-normal-exit.txt` | 2026-11-30 23:13 | 否 | 1 | A10 正常过滤退出码 0 | 是 |
+| `A10-114-empty-godot.log` | 2026-11-30 23:14 | 否 | 2 | A10 空候选回退的 Godot 日志 | 是 |
+| `A10-114-empty-console.log` | 2026-11-30 23:14 | 否 | 347 | A10 空候选回退控制台输出：3 次 filter abandoned、回退候选 514 张、退出码 0 | 是 |
+| `A10-114-empty-exit.txt` | 2026-11-30 23:14 | 否 | 1 | A10 空候选回退退出码 0 | 是 |
+| `A10-result.txt` | 2026-11-30 23:20 | 否 | 1.4 | A10 四项边界结果摘要与限制 | 是 |
 
 ### 0.0.16 无宝石对照组
 
@@ -161,7 +171,15 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 - 覆盖卡牌出现次数：68,207 次。
 - 乙轮日志没有加载 `PrismaticGemFilter` 程序集；794 条 `[bench] ...未加载` 是测试门预期警告。
 - 证据 `autoslay-114-nogem-probe-result.txt` 与 `autoslay-114-nogem-probe-compare.txt`。
-- 0.111.1 的同类对照未开始；需要把游戏切回 0.111.1。
+- 0.111.1 的同类对照按用户 2026-11-30 23:05 的决定跳过，不再切回 0.111.1。
+
+### 0.0.16 A10 边界回归
+
+2026-11-30 23:13 至 23:14，在 0.114.0 上运行 A10Gate 与 `A10-114.txt`：
+
+- 正常过滤：3 条 `[filter]`，均为 `candidates=514 removed=127 kept=387`；`[filter] failed` 0 条；索引 1 次；6 条 `[rng]` 全部 `delta=0`；10,000 次 `CardFilter.Apply` 平均 10.89 µs，`FilterIndex.Get` 平均 504.0 ns。
+- 空候选回退：3 条 `filter abandoned`，回退候选 514 张；6 条 `[rng]` 全部 `delta=0`；索引 1 次；退出码 0。
+- 证据：`A10-result.txt`、`A10-114-normal-console.log`、`A10-114-empty-console.log`；分析见 `3.DOCS/028-T-A10边界回归.md`。
 
 ## 版本登记表
 
