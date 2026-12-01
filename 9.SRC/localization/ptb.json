@@ -1,6 +1,6 @@
 {
-  "pgf.mod.name": "Filtro Gema Prismática",
-  "pgf.page.title": "Filtro Gema Prismática",
+  "pgf.mod.name": "Prismatic Gem Filter",
+  "pgf.page.title": "Prismatic Gem Filter",
   "pgf.page.desc": "A Gema Prismática faz as recompensas de cartas oferecerem cartas de outras classes. A chave de um grupo ativa apenas a filtragem desse grupo. As isenções de cartas são compartilhadas entre os grupos. Desativar um grupo mantém o estado de cada carta.",
   "pgf.section.scope": "Chave principal",
   "pgf.char.ironclad": "Rígido",

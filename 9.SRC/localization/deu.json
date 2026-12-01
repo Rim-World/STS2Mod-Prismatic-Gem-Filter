@@ -1,6 +1,6 @@
 {
-  "pgf.mod.name": "Prisma-Juwel-Filter",
-  "pgf.page.title": "Prisma-Juwel-Filter",
+  "pgf.mod.name": "Prismatic Gem Filter",
+  "pgf.page.title": "Prismatic Gem Filter",
   "pgf.page.desc": "Das Prisma-Juwel lässt Kartenbelohnungen Karten anderer Klassen anbieten. Ein Gruppenschalter aktiviert nur das Filtern für seine Gruppe. Kartenausnahmen gelten für alle Gruppen. Wenn du eine Gruppe deaktivierst, bleibt der Status jeder Karte erhalten.",
   "pgf.section.scope": "Hauptschalter",
   "pgf.char.ironclad": "Eiserner",

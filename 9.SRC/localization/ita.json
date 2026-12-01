@@ -1,6 +1,6 @@
 {
-  "pgf.mod.name": "Filtro Gemma Prismatica",
-  "pgf.page.title": "Filtro Gemma Prismatica",
+  "pgf.mod.name": "Prismatic Gem Filter",
+  "pgf.page.title": "Prismatic Gem Filter",
   "pgf.page.desc": "La Gemma Prismatica permette alle ricompense di carte di offrire carte di altre classi. L'interruttore di un gruppo attiva solo il filtraggio di quel gruppo. Le esenzioni delle carte sono condivise tra i gruppi. Disattivare un gruppo conserva lo stato di ogni carta.",
   "pgf.section.scope": "Interruttore principale",
   "pgf.char.ironclad": "Ironclad",

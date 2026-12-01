@@ -1,6 +1,6 @@
 {
-  "pgf.mod.name": "プリズムジェム・フィルター",
-  "pgf.page.title": "プリズムジェム・フィルター",
+  "pgf.mod.name": "Prismatic Gem Filter",
+  "pgf.page.title": "Prismatic Gem Filter",
   "pgf.page.desc": "プリズムジェムがあると、カード報酬に他のクラスのカードが出現します。グループスイッチは、そのグループのフィルタリングだけを有効にします。カードの除外状態はグループ間で共有されます。グループをオフにしても、各カードの状態は保持されます。",
   "pgf.section.scope": "全体スイッチ",
   "pgf.char.ironclad": "Ironclad",

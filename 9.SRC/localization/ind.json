@@ -1,6 +1,6 @@
 {
-  "pgf.mod.name": "Filter Permata Prisma",
-  "pgf.page.title": "Filter Permata Prisma",
+  "pgf.mod.name": "Prismatic Gem Filter",
+  "pgf.page.title": "Prismatic Gem Filter",
   "pgf.page.desc": "Permata Prisma membuat pilihan kartu menawarkan kartu dari kelas lain. Sakelar grup hanya mengaktifkan penyaringan untuk grup itu. Pengecualian kartu dibagikan ke semua grup. Menonaktifkan grup tetap menyimpan status setiap kartu.",
   "pgf.section.scope": "Sakelar utama",
   "pgf.char.ironclad": "Ironclad",

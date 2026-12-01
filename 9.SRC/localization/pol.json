@@ -1,6 +1,6 @@
 {
-  "pgf.mod.name": "Filtr Pryzmatycznego klejnotu",
-  "pgf.page.title": "Filtr Pryzmatycznego klejnotu",
+  "pgf.mod.name": "Prismatic Gem Filter",
+  "pgf.page.title": "Prismatic Gem Filter",
   "pgf.page.desc": "Pryzmatyczny klejnot sprawia, że nagrody z kartami mogą zawierać karty innych klas. Przełącznik grupy włącza filtrowanie tylko dla tej grupy. Wyjątki kart są wspólne dla wszystkich grup. Wyłączenie grupy zachowuje stan każdej karty.",
   "pgf.section.scope": "Główny przełącznik",
   "pgf.char.ironclad": "Pancernik",

@@ -1,6 +1,6 @@
 {
-  "pgf.mod.name": "프리즘 보석 필터",
-  "pgf.page.title": "프리즘 보석 필터",
+  "pgf.mod.name": "Prismatic Gem Filter",
+  "pgf.page.title": "Prismatic Gem Filter",
   "pgf.page.desc": "프리즘 보석이 있으면 카드 보상에 다른 클래스의 카드가 등장합니다. 그룹 스위치는 해당 그룹의 필터링만 활성화합니다. 카드 면제 상태는 모든 그룹에서 공유됩니다. 그룹을 꺼도 각 카드의 상태는 유지됩니다.",
   "pgf.section.scope": "전체 스위치",
   "pgf.char.ironclad": "아이언클래드",

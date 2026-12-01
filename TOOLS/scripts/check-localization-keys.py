@@ -11,6 +11,8 @@
     4. 脚本从源码里提取写死的 pgf.* 键，逐一确认存在。
     5. 从 CardGroupTable.cs 提取分组标识、从 CardGroups.cs 提取界面分节标识，
        展开动态拼出的键，逐一确认存在。
+    6. 设置页标题必须是固定值：zhs 与 zht 为「棱彩宝石过滤」，其余语言为
+       「Prismatic Gem Filter」。标题不随该语言的普通文案一起翻译。
 
 退出码非零表示有问题。本脚本只读，不改任何文件。
 """
@@ -25,6 +27,9 @@ SRC = ROOT / "9.SRC" / "src"
 LOC = ROOT / "9.SRC" / "localization"
 LANGS = ["eng", "zhs", "zht", "jpn", "kor", "deu", "fra", "ita", "ptb", "rus", "pol", "esp", "spa", "ind"]
 PLACEHOLDER = re.compile(r"\{[^{}]+\}")
+TITLE_KEYS = ("pgf.mod.name", "pgf.page.title")
+TITLE_ZH = "棱彩宝石过滤"
+TITLE_EN = "Prismatic Gem Filter"
 
 
 def load(path):
@@ -84,6 +89,14 @@ def main():
             if actual != expected:
                 problems.append(
                     f"{lang}.json 的 {key} 占位符不一致：英文 {expected}，实际 {actual}")
+
+    for lang in LANGS:
+        expected_title = TITLE_ZH if lang in ("zhs", "zht") else TITLE_EN
+        for key in TITLE_KEYS:
+            actual_title = tables[lang].get(key)
+            if actual_title != expected_title:
+                problems.append(
+                    f"{lang}.json 的 {key} 应为固定标题「{expected_title}」，实际是「{actual_title}」")
 
     referenced = set(source_keys())
 

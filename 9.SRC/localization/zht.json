@@ -1,6 +1,6 @@
 {
-  "pgf.mod.name": "稜彩寶石過濾",
-  "pgf.page.title": "稜彩寶石過濾",
+  "pgf.mod.name": "棱彩宝石过滤",
+  "pgf.page.title": "棱彩宝石过滤",
   "pgf.page.desc": "持有稜彩寶石時，卡牌獎勵會給出其他職業的牌。分組開關只決定該組是否過濾；單卡豁免狀態跨組共享。關閉分組後，組內單卡狀態仍然保留。",
   "pgf.section.scope": "總開關",
   "pgf.char.ironclad": "鐵甲戰士",

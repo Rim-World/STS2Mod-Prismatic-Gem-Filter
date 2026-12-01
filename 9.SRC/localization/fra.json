@@ -1,6 +1,6 @@
 {
-  "pgf.mod.name": "Filtre Joyau prismatique",
-  "pgf.page.title": "Filtre Joyau prismatique",
+  "pgf.mod.name": "Prismatic Gem Filter",
+  "pgf.page.title": "Prismatic Gem Filter",
   "pgf.page.desc": "Le Joyau prismatique permet aux récompenses de cartes de proposer des cartes d'autres classes. Un interrupteur de groupe active uniquement le filtrage de ce groupe. Les exemptions de cartes sont partagées entre les groupes. Désactiver un groupe conserve l'état de chaque carte.",
   "pgf.section.scope": "Interrupteur principal",
   "pgf.char.ironclad": "Soldat de Fer",

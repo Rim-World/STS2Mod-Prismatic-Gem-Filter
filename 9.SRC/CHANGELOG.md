@@ -2,6 +2,21 @@
 
 本文件遵循 Keep a Changelog 规范。版本号遵循 Semantic Versioning。
 
+## [0.0.22] - 2026-12-02
+
+### Changed
+
+- RitsuLib 设置页的两个标题键 `pgf.mod.name` 与 `pgf.page.title` 改为固定值：`zhs`、`zht` 为「棱彩宝石过滤」，其余语言为 `Prismatic Gem Filter`。标题不再随普通文案逐语言翻译。
+- `check-localization-keys.py` 增加标题固定值断言，防止后续翻译覆盖标题。
+- 项目版本、程序集版本与清单版本升到 0.0.22；设置架构版本仍为 8，过滤行为不变。
+
+### Notes
+
+- 标题以外的 74 个文案键继续按 14 种语言加载。
+- `zht` 也使用简体标题，按用户 2026-12-02 的原话执行。
+- 0.114.0 无头探针确认 `zhs` 与 `zht` 的两个标题都是「棱彩宝石过滤」，`jpn` 的两个标题都是 `Prismatic Gem Filter`。
+- 最终无探针的 0.114.0 无头加载通过；0.111.1 未复测。
+
 ## [0.0.21] - 2026-12-02
 
 ### Added
