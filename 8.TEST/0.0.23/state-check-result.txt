@@ -1,0 +1,13 @@
+PASS schema=9
+PASS mode=0
+PASS master=true
+PASS poison=true
+PASS shiv=false
+PASS multiplayer=false
+PASS exemptions=16
+PASS code exemptions=16
+PASS settings exemptions == code defaults
+PASS poison exemptions only two
+PASS unexempted poison 10
+poison_exemptions=BOUNCING_FLASK,CORROSIVE_WAVE
+default_pool=168; visible_111_pool=133; enabled_groups=16/18

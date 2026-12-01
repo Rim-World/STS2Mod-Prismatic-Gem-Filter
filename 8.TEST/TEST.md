@@ -4,6 +4,8 @@
 
 > 2026-12-01 04:46：非发布项验收已完成。A1/A2 用户验收；A3 跳过；A4、A5 六项与 A7 通过；A8 发布、A9 1000 次统计与 0.111.1 无宝石逐卡对照按用户决定跳过。0.0.18 的 0.111.1 启动日志未单独留存，A2 界面验收覆盖实际加载。
 
+`9.SRC` 已建立 0.0.23。2026-12-02 03:38 完成 0.0.23 的 Release 构建：0 警告 0 错误，DLL 124,928 字节，`FileVersion=0.0.23.0`。中毒牌组改为默认勾选，腐蚀波与弹跳药瓶加入默认豁免；设置架构版本升到 9。0.114.0 首次启动输出 `reset. schema 8 -> 9, groups=16/18 exemptions=16 filtered=168`，设置档 `schema=9`、`poison=true`、毒牌豁免仅两张；第二次启动无重置行。14 种语言键检查与名单文档 `--check` 通过。0.111.1 未复测 0.0.23；设置页观感待用户目视。
+
 `9.SRC` 已建立 0.0.22。2026-12-02 03:03 完成 0.0.22 的最终 Release 构建：0 警告 0 错误，DLL 124,928 字节，`FileVersion=0.0.22.0`。14 种语言各 76 个键；键、占位符与标题固定值检查通过。0.114.0 无头探针确认 `zhs` 与 `zht` 的两个标题都是「棱彩宝石过滤」，`jpn` 的两个标题都是 `Prismatic Gem Filter`，三种语言各加载 76 条。最终 DLL 不含 `i18n-test`；无探针的 0.114.0 无头加载通过，`groups=15/18`、`entries=211`、`filtered=158`、`exemptions=14`、`schema=8`、补丁 1/1。0.111.1 未复测 0.0.22。
 
 `9.SRC` 已建立 0.0.21。2026-12-02 02:25 完成 0.0.21 的最终 Release 构建：0 警告 0 错误，DLL 124,928 字节，`FileVersion=0.0.21.0`。14 种语言各 76 个键，键与占位符检查通过。0.114.0 无头探针在 `LocManager` 就绪后确认 `jpn`、`spa`、`ind`、`zht` 各加载 76 条；其余 10 种未跑运行探针。临时语言探针已从源码移除，最终 DLL 不含 `i18n-test`。0.111.1 未复测 0.0.21。
@@ -190,6 +192,17 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 - 正常过滤：3 条 `[filter]`，均为 `candidates=514 removed=127 kept=387`；`[filter] failed` 0 条；索引 1 次；6 条 `[rng]` 全部 `delta=0`；10,000 次 `CardFilter.Apply` 平均 10.89 µs，`FilterIndex.Get` 平均 504.0 ns。
 - 空候选回退：3 条 `filter abandoned`，回退候选 514 张；6 条 `[rng]` 全部 `delta=0`；索引 1 次；退出码 0。
 - 证据：`A10-result.txt`、`A10-114-normal-console.log`、`A10-114-empty-console.log`；分析见 `3.DOCS/028-T-A10边界回归.md`。
+
+## 0.0.23
+
+| 文件名 | 创建时间 | 是否清理 | 文件大小（KB） | 用途 | 引用和复用 |
+|---|---|---|---|---|---|
+| `build-0.0.23.log` | 2026-12-02 03:38 | 否 | 0.4 | 最终 Release 构建：0 警告 0 错误；DLL 124,928 字节，`FileVersion=0.0.23.0` | 是 |
+| `check-localization-keys-20261202.txt` | 2026-12-02 03:38 | 否 | 0.1 | 14 种语言各 76 键、源码引用 76、分组 18；标题断言通过 | 是 |
+| `reset-first-114.log` | 2026-12-02 03:39 | 否 | 343 | 0.114.0 首次启动：`reset. schema 8 -> 9, groups=16/18 exemptions=16 filtered=168`，补丁 1/1 | 是 |
+| `reset-second-114.log` | 2026-12-02 03:40 | 否 | 341 | 0.114.0 第二次启动：无重置行，`schema=9`、`poison=true` 保持 | 是 |
+| `settings-after-reset.json` | 2026-12-02 03:41 | 否 | 0.8 | 首次重置后的设置档；`SchemaVersion=9`、`poison=true`、豁免 16 张 | 是 |
+| `state-check-result.txt` | 2026-12-02 03:44 | 否 | 0.4 | 数据级检查：`schema=9`、`mode=0`、`master=true`、`poison=true`；毒牌豁免仅两张，其余 10 张未豁免 | 是 |
 
 ## 0.0.22
 

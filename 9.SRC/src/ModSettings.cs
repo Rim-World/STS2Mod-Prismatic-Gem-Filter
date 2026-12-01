@@ -98,8 +98,11 @@ internal static class ModSettings
     ///     <para>
     ///         0.0.17 升到 8：箭矢牌组改为默认勾选，刻薄加入默认豁免；旧档整份重置。
     ///     </para>
+    ///     <para>
+    ///         0.0.23 升到 9：中毒牌组改为默认勾选，腐蚀波与弹跳药瓶加入默认豁免；旧档整份重置。
+    ///     </para>
     /// </summary>
-    public const int CurrentSchema = 8;
+    public const int CurrentSchema = 9;
 
     private const string FileName = "settings.json";
 
@@ -160,7 +163,7 @@ internal static class ModSettings
                 }),
             FilterState.DefaultGroups);
 
-    /// <summary>全局豁免名单的父绑定。缺省时取 SP-021 的 14 张默认豁免。</summary>
+    /// <summary>全局豁免名单的父绑定。缺省时取 SP-021 的 16 张默认豁免。</summary>
     private static IModSettingsValueBinding<List<string>> ExemptionsBinding { get; } =
         ModSettingsBindings.WithDefault(
             ModSettingsBindings.Global<SettingsModel, List<string>>(

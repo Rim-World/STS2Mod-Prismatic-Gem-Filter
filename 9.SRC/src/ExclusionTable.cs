@@ -62,6 +62,10 @@ internal static class ExclusionTable
         "GRAVE_WARDEN",
         "CAPTURE_SPIRIT",
         "SEANCE",
+
+        // 中毒牌组：腐蚀波、弹跳药瓶。用户 2026-12-02 点名只保留这两张默认豁免。
+        "CORROSIVE_WAVE",
+        "BOUNCING_FLASK",
     ];
 
     private static readonly HashSet<string> ExplicitExemptionSet =

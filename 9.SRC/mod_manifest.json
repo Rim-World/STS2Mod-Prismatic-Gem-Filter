@@ -3,7 +3,7 @@
   "name": "棱彩宝石过滤 Prismatic Gem Filter",
   "author": "steam@再玩小卡组找人弄你\ngithub@Rim-World",
   "description": "默认模式下，在玩家拥有棱彩宝石时，按照玩家设置，将发牌奖励中部分其他职业专属、跨职业难以使用的off-color卡牌排除出候选。",
-  "version": "0.0.22",
+  "version": "0.0.23",
   "has_pck": true,
   "has_dll": true,
   "affects_gameplay": true,

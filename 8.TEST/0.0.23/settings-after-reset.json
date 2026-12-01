@@ -1,0 +1,43 @@
+{
+  "SchemaVersion": 9,
+  "Mode": 0,
+  "MasterEnabled": true,
+  "Groups": {
+    "ironclad": true,
+    "osty": true,
+    "summon": true,
+    "doom": true,
+    "soul": true,
+    "ethereal": true,
+    "orb": true,
+    "focus": true,
+    "sly": true,
+    "shiv": false,
+    "poison": true,
+    "forge": true,
+    "star": true,
+    "arrow": true,
+    "impale": true,
+    "sadness": true,
+    "multiplayer": false,
+    "bugged": true
+  },
+  "Exemptions": [
+    "BIG_BANG",
+    "BOUNCING_FLASK",
+    "BRIGHTEN_UP",
+    "BULK_UP",
+    "CAPTURE_SPIRIT",
+    "CLEANSE",
+    "CONVERGENCE",
+    "CORROSIVE_WAVE",
+    "FUSION",
+    "GRAVE_WARDEN",
+    "HYPERBEAM",
+    "INVOKE",
+    "NEUROSURGE",
+    "SEANCE",
+    "SLEIGHT_OF_FLESH",
+    "VITRIOL"
+  ]
+}

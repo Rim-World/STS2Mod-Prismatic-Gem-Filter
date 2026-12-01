@@ -78,7 +78,7 @@ internal static class CardGroups
             ("focus", "defect", GroupKind.Marker, true, false),
             ("sly", "silent", GroupKind.Marker, true, false),
             ("shiv", "silent", GroupKind.Marker, false, false),
-            ("poison", "silent", GroupKind.Marker, false, false),
+            ("poison", "silent", GroupKind.Marker, true, false),
             ("forge", "regent", GroupKind.Marker, true, false),
             ("star", "regent", GroupKind.Marker, true, false),
             ("arrow", "fool", GroupKind.Marker, true, false),

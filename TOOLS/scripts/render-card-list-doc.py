@@ -26,8 +26,8 @@ LIST_DIR = ROOT / "3.DOCS" / "024-卡牌名单"
 OUTPUT = ROOT / "3.DOCS" / "024-T-卡牌过滤名单.md"
 EXCLUSION = ROOT / "9.SRC" / "src" / "ExclusionTable.cs"
 
-DOC_DATE = "2026-12-01"
-VERSION = "0.0.20"
+DOC_DATE = "2026-12-02"
+VERSION = "0.0.23"
 
 # 分组标识、中文界面名、判据、默认值。成员与张数从 CSV 读。
 GROUPS = OrderedDict([
@@ -199,7 +199,7 @@ def table(rows, group_id, exemptions):
 
 GLOBAL_DEFAULT = {group_id: False for group_id in GROUPS}
 for group_id, (_, _, _) in GROUPS.items():
-    GLOBAL_DEFAULT[group_id] = group_id not in {"arrow", "shiv", "poison", "multiplayer"}
+    GLOBAL_DEFAULT[group_id] = group_id not in {"arrow", "shiv", "multiplayer"}
 
 
 def build():
@@ -318,6 +318,13 @@ def build():
         "- 0.114.0 默认过滤池由 139 张增至 151 张；0.111.1 可见池仍为 116 张。",
         "- 设置架构版本由 7 升到 8，旧档首次启动重置。",
         "",
+        "## 0.0.23 名单变化",
+        "",
+        "- 2026-12-02 按用户要求把「中毒牌」改为默认勾选；成员 12 张不变。",
+        "- 2026-12-02 按用户要求把「腐蚀波」（`CORROSIVE_WAVE`）与「弹跳药瓶」（`BOUNCING_FLASK`）加入默认豁免；本组只保留这 2 张默认豁免，其余 10 张默认过滤。",
+        "- 0.114.0 默认过滤池由 158 张增至 168 张；0.111.1 可见池由 123 张增至 133 张。",
+        "- 设置架构版本由 8 升到 9，旧档首次启动重置。",
+        "",
         "## 名单变化历史",
         "",
         "- 0.0.5：剔除初始牌与先古牌；多人限定卡移入「多人卡牌」组；铸剑与辉星改为默认勾选。",
@@ -329,6 +336,7 @@ def build():
         "- 0.0.17：箭矢牌改为默认勾选；刻薄加入默认豁免。",
         "- 0.0.19：新增虚无牌组 6 张，默认勾选、无默认豁免；默认池 157。",
         "- 0.0.20：辉星牌补入群星之子，成员由 27 张增至 28 张；默认池 158。",
+        "- 0.0.23：中毒牌改为默认勾选；腐蚀波与弹跳药瓶默认豁免；默认池 168。",
     ]
     return "\n".join(lines) + "\n"
 
