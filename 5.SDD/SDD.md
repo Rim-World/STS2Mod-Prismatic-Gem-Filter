@@ -167,7 +167,7 @@ pool = ⋃ 当前版本可见且已开启的分组（成员） − 全局豁免
 - 补丁应用失败时由 `ApplyRequiredPatcher` 调用 `DisableMod`，本模组不生效，游戏行为与未安装时一致。
 - 设置注册失败时只记日志，发牌仍按默认快照工作。
 - 读取架构版本失败或重置写盘失败时只记日志。旧档没有 `Groups` 与 `Exemptions` 时本次运行按默认分层状态工作；若写盘失败，存档仍可能是旧架构，下次启动会再次尝试重置。规则见 SP-024 的注记。
-- 本地化资源加载失败时退回调用方提供的 fallback；界面主文案的 fallback 多为英语字面文本。分节标题以 `sectionId`、分组说明以 `group.Id` 作 fallback，资源全缺时这些位置会显示内部标识。规则见 SP-022。当前未为每个分组补英文 fallback，属已知限制。
+- 本地化资源加载失败时退回调用方提供的 fallback；界面主文案的 fallback 多为英语字面文本。分节标题以 `sectionId`、分组说明以 `group.Id` 作 fallback，资源全缺时这些位置会显示内部标识。规则见 SP-022。当前 14 种语言各 76 个键，缺键时按 `I18N` 规则回退 `eng`。游戏启动早期 `LocManager` 尚未就绪时，`I18N` 可能先按 `TranslationServer` 的 `zh_CN` 取到 `zhs`；设置页首次渲染发生在 `LocManager` 就绪后，会按实际游戏语言重新加载。
 - 界面上某张牌在某语言下没有卡名时，显示卡牌标识本身。卡名来自游戏表，不属于本组件。
 - 当前版本不缺成员时照常；0.111 缺愚者卡池时，`GameFeatures.HasFool` 返回假，愚者分节与四个空组整体隐藏，「多人专属牌」只显示 11 张，其余分组照常工作。规则见 SP-008 与 SP-030。
 - `GameFeatures` 的类型探测失败时退回版本号；两条都失败时按含愚者处理，只多显示、不误藏。
@@ -179,7 +179,7 @@ pool = ⋃ 当前版本可见且已开启的分组（成员） − 全局豁免
 | 目标框架 | `net9.0` |
 | 程序集名 | `PrismaticGemFilter.dll`，必须与清单 `id` 相同 |
 | 清单 | `9.SRC/mod_manifest.json`，`has_pck` 为 true |
-| 嵌入资源 | `9.SRC/localization/{eng,zhs,zht}.json`，逻辑名 `PrismaticGemFilter.localization.<语言>.json` |
+| 嵌入资源 | `9.SRC/localization/{eng,zhs,zht,jpn,kor,deu,fra,ita,ptb,rus,pol,esp,spa,ind}.json`，逻辑名 `PrismaticGemFilter.localization.<语言>.json` |
 | 编译期引用 | 游戏目录 `sts2.dll`、`0Harmony.dll`；创意工坊 RitsuLib 的 `compat/0.114.0/` 与 `shared/` |
 | 全部引用 | `Private=false`，不进产物 |
 | 展示资源 | `9.SRC/PrismaticGemFilter.pck`，内含 `PrismaticGemFilter/mod_image.png`、`.import` 与 `.ctex` |
@@ -261,3 +261,4 @@ pool = ⋃ 当前版本可见且已开启的分组（成员） − 全局豁免
 
 | 2026-12-01 06:51 | 项目版本 0.0.19。新增 `ethereal` 虚无牌组 6 张，默认勾选、无默认豁免；默认启用 15 组，默认池 157，0.111 可见池 122，分组 18、0.111 可见 14。新增独立 `PrismaticGemFilter.pck` 承载 Mod 信息页封面，`has_pck=true`；设置页封面方案移除。追溯表补 RQ-027、RQ-028 |
 | 2026-12-01 21:53 | 项目版本 0.0.20。辉星牌补入 `CHILD_OF_THE_STARS`，成员 28 张；名单 211 行、去重 208 张，默认池 158，0.111 可见池 123。分组数、默认启用数与架构版本不变。追溯表补 RQ-003 的星牌行，规范新增 SP-045 |
+| 2026-12-02 02:25 | 项目版本 0.0.21。本地化资源扩到 14 种语言，各 76 个键；`esp` 与 `spa` 分开，`ind` 单独。更新失败与降级说明：缺键回退 `eng`，启动早些时候可能先取 `zhs`，设置页渲染时按 `LocManager` 重载。追溯表 RQ-014 不变 |

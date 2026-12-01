@@ -12,6 +12,8 @@ Slay the Spire 2 模组。玩家持有遗物「棱彩宝石」时，按玩家勾
 
 ## 状态
 
+0.0.21 把设置页文案从 3 种扩到 14 种：英语、简体中文、繁体中文、日语、韩语、德语、法语、意大利语、巴西葡萄牙语、俄语、波兰语、拉美西班牙语、卡斯蒂利亚西班牙语、印尼语。`tur`、`tha`、`ara` 按用户决定不做，继续回退英语。14 份 JSON 各 76 个键，键与占位符检查通过；0.114.0 无头探针确认 `jpn`、`spa`、`ind`、`zht` 各加载 76 条。版本升到 0.0.21，过滤行为与设置架构版本不变。
+
 0.0.20 修复「辉星牌」名单漏收「群星之子」的问题。该牌是储君罕见能力牌，效果为每花费一点辉星获得格挡，只响应星费消耗，不声明 `StarsVar` 或 `CanonicalStarCost`。辉星牌由 27 张增至 28 张，默认过滤池由 157 张增至 158 张；设置架构版本仍为 8。
 
 0.0.19 新增默认勾选的「虚无牌」组，固定 6 张；玩家不是亡灵契约师时按普通组过滤，本职业卡池门控保证亡灵契约师本人不被排除。新增独立 `PrismaticGemFilter.pck`，在游戏自带的 Mod 信息页显示 1∶1 封面；封面不再放进 RitsuLib 设置页。设置架构版本仍为 8，旧档缺 `ethereal` 键时按默认勾选处理。
@@ -92,7 +94,7 @@ dotnet build PrismaticGemFilter.csproj -c Release "/p:Sts2Dir=D:\Steam\steamapps
 | `src/GameFeatures.cs` | 游戏内容能力探测，当前用来判断有没有愚者 |
 | `src/Localization.cs` | 界面文案取词 |
 | `src/ModSettings.cs` | 设置模型、绑定、设置页与持久化 |
-| `localization/*.json` | 三份界面文案，作为嵌入资源打进 DLL |
+| `localization/*.json` | 14 份界面文案，作为嵌入资源打进 DLL |
 | `mod_manifest.json` | 模组清单 |
 | `PrismaticGemFilter.pck` | 游戏 Mod 信息页封面 PCK；内含 `PrismaticGemFilter/mod_image.png`、`.import` 与 `.ctex` |
 
@@ -127,7 +129,7 @@ dotnet build PrismaticGemFilter.csproj -c Release "/p:Sts2Dir=D:\Steam\steamapps
 
 存档里带一个架构版本号。版本号与模组当前版本不一致时，启动会把全部设置重置为默认值并写回存档。0.0.4 及更早的存档没有这个字段，因此升级后首次启动会重置一次，之后不再重置。0.0.20 的架构版本号是 8，落盘字段为 `Groups` 与 `Exemptions`；新增分组或补入单张牌不触发重置。
 
-界面文案随游戏语言变化：简体中文与繁体中文见汉语，其余语言见英语。卡名随游戏自身的语言显示。
+界面文案随游戏语言变化：`eng`、`zhs`、`zht`、`jpn`、`kor`、`deu`、`fra`、`ita`、`ptb`、`rus`、`pol`、`esp`、`spa`、`ind` 各取对应文件；`tur`、`tha`、`ara` 与缺键位置回退英语。卡名随游戏自身的语言显示。
 
 ## 许可
 

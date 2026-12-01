@@ -1,14 +1,15 @@
 # -*- coding: utf-8 -*-
-"""检查界面文案的三份 JSON 是否完整、键是否与源码引用一致。
+"""检查界面文案的全部 JSON 是否完整、键是否与源码引用一致。
 
 用法：
     python TOOLS/scripts/check-localization-keys.py
 
 检查项：
-    1. 三份文件都是合法 JSON，且值是字符串。
-    2. 三份文件的键集合完全相同。缺键时玩家会看到英文回退，本项把这种偏差挡在构建前。
-    3. 脚本从源码里提取写死的 pgf.* 键，逐一确认存在。
-    4. 从 CardGroupTable.cs 提取分组标识、从 CardGroups.cs 提取界面分节标识，
+    1. 全部文件都是合法 JSON，且值是非空字符串。
+    2. 全部文件的键集合完全相同。缺键时玩家会看到英文回退，本项把这种偏差挡在构建前。
+    3. 各语言的 SmartFormat 占位符必须与英文一致，避免格式化异常。
+    4. 脚本从源码里提取写死的 pgf.* 键，逐一确认存在。
+    5. 从 CardGroupTable.cs 提取分组标识、从 CardGroups.cs 提取界面分节标识，
        展开动态拼出的键，逐一确认存在。
 
 退出码非零表示有问题。本脚本只读，不改任何文件。
@@ -22,7 +23,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "9.SRC" / "src"
 LOC = ROOT / "9.SRC" / "localization"
-LANGS = ["eng", "zhs", "zht"]
+LANGS = ["eng", "zhs", "zht", "jpn", "kor", "deu", "fra", "ita", "ptb", "rus", "pol", "esp", "spa", "ind"]
+PLACEHOLDER = re.compile(r"\{[^{}]+\}")
 
 
 def load(path):
@@ -30,9 +32,9 @@ def load(path):
         data = json.loads(path.read_text(encoding="utf-8"))
     except json.JSONDecodeError as error:
         sys.exit(f"{path.name} 不是合法 JSON：{error}")
-    bad = [key for key, value in data.items() if not isinstance(value, str)]
+    bad = [key for key, value in data.items() if not isinstance(value, str) or not value]
     if bad:
-        sys.exit(f"{path.name} 有非字符串的值：{bad}")
+        sys.exit(f"{path.name} 有空值或非字符串的值：{bad}")
     return data
 
 
@@ -73,6 +75,16 @@ def main():
         if extra:
             problems.append(f"{lang}.json 多 {len(extra)} 个键：{extra}")
 
+    for key in sorted(base):
+        expected = sorted(PLACEHOLDER.findall(tables["eng"][key]))
+        if not expected:
+            continue
+        for lang in LANGS[1:]:
+            actual = sorted(PLACEHOLDER.findall(tables[lang][key]))
+            if actual != expected:
+                problems.append(
+                    f"{lang}.json 的 {key} 占位符不一致：英文 {expected}，实际 {actual}")
+
     referenced = set(source_keys())
 
     groups = group_ids()
@@ -101,7 +113,7 @@ def main():
             print("  - " + item)
         sys.exit(1)
 
-    print(f"检查通过：3 种语言各 {len(base)} 个键，源码引用 {len(referenced)} 个，分组 {len(groups)} 个。")
+    print(f"检查通过：{len(LANGS)} 种语言各 {len(base)} 个键，源码引用 {len(referenced)} 个，分组 {len(groups)} 个。")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,27 @@
+official-term audit, game 0.114.0 localization
+
+eng: keys=76 missing_official_terms=0
+zhs: keys=76 missing_official_terms=0
+zht: keys=76 missing_official_terms=0
+jpn: keys=76 missing_official_terms=0
+kor: keys=76 missing_official_terms=0
+deu: keys=76 missing_official_terms=0
+fra: keys=76 missing_official_terms=0
+ita: keys=76 missing_official_terms=0
+ptb: keys=76 missing_official_terms=0
+rus: keys=76 missing_official_terms=2
+  seaglass=Морское стеклышко
+  arrow=Стрела
+pol: keys=76 missing_official_terms=2
+  seaglass=Szkło morskie
+  arrow=Strzała
+esp: keys=76 missing_official_terms=0
+spa: keys=76 missing_official_terms=0
+ind: keys=76 missing_official_terms=0
+
+说明:
+- rus seaglass=Морское стеклышко: 文案使用属格 «Морского стеклышка»，不是漏译。
+- rus arrow=Стрела: 箭头组使用复数 «стрелы»，不是漏译。
+- pol seaglass=Szkło morskie: 文案使用属格 «Szkła morskiego»，不是漏译。
+- pol arrow=Strzała: 箭头组使用复数 «strzał»，不是漏译。
+- 其余术语均为精确匹配。

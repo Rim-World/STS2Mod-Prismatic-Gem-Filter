@@ -7,9 +7,11 @@ namespace PrismaticGemFilter;
 /// <summary>
 ///     界面文案的取词入口。
 ///     <para>
-///         三份 JSON 作为嵌入资源打进本程序集，用 RitsuLib 的 <see cref="I18N" /> 加载。
-///         语言由 <c>LocManager.Instance.Language</c> 决定：简体中文取 <c>zhs</c>，繁体中文取 <c>zht</c>，
-///         其余语言取 <c>eng</c>。缺当前语言的条目时回退 <c>eng</c> 的条目。规则见 SP-022。
+///         多份 JSON 作为嵌入资源打进本程序集，用 RitsuLib 的 <see cref="I18N" /> 加载。
+///         语言由 <c>LocManager.Instance.Language</c> 决定，文件名使用游戏语言代码：
+///         <c>eng</c>、<c>zhs</c>、<c>zht</c>、<c>jpn</c>、<c>kor</c>、<c>deu</c>、<c>fra</c>、
+///         <c>ita</c>、<c>ptb</c>、<c>rus</c>、<c>pol</c>、<c>esp</c>、<c>spa</c>、<c>ind</c>。
+///         缺当前语言的条目时回退 <c>eng</c> 的条目。规则见 SP-022。
 ///     </para>
 ///     <para>
 ///         不放进模组目录的 <c>localization/</c> 下，因为游戏只把模组本地化并入已有的游戏表；
