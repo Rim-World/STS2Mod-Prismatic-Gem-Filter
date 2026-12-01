@@ -1,0 +1,5 @@
+卡名核对通过：208 个标识全部有对应卡名。
+稀有度核对通过：211 行都不是 ['Ancient', 'Basic', 'Curse', 'Event', 'None', 'Quest', 'Status', 'Token'] 之一。
+多人卡核对通过：「多人卡牌」组 12 行，其它分组没有多人限定卡。
+跨组核对通过：只有 BIG_BANG, DIRGE, THE_SMITH 同时属于两个分组。
+一致：C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\9.SRC\src\CardGroupTable.cs（211 行）

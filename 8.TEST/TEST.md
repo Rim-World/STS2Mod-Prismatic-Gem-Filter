@@ -204,6 +204,21 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | `reset-second-114.log` | 2026-12-02 03:40 | 否 | 341 | 0.114.0 第二次启动：无重置行，`schema=9`、`poison=true` 保持 | 是 |
 | `settings-after-reset.json` | 2026-12-02 03:41 | 否 | 0.8 | 首次重置后的设置档；`SchemaVersion=9`、`poison=true`、豁免 16 张 | 是 |
 | `state-check-result.txt` | 2026-12-02 03:44 | 否 | 0.4 | 数据级检查：`schema=9`、`mode=0`、`master=true`、`poison=true`；毒牌豁免仅两张，其余 10 张未豁免 | 是 |
+| `audit-build-20261202.log` | 2026-12-02 06:09 | 否 | 0.4 | 审计 Release 构建：0 警告 0 错误 | 是 |
+| `audit-l10n-20261202.txt` | 2026-12-02 06:09 | 否 | 0.1 | 14 种语言各 76 键、源码引用 76、分组 18 | 是 |
+| `audit-cardtable-20261202.txt` | 2026-12-02 06:09 | 否 | 0.5 | 名单门禁：211 行、208 个唯一标识、12 行多人卡、3 个允许跨组标识 | 是 |
+| `audit-carddoc-20261202.txt` | 2026-12-02 06:09 | 否 | 0.1 | 名单文档 `--check` 一致 | 是 |
+| `audit-headless-godot-20261202.log` | 2026-12-02 06:14 | 否 | 338 | 0.114.0 无头加载：0.0.23、16/18、211、168、补丁 1/1 | 是 |
+| `audit-headless-console-20261202.log` | 2026-12-02 06:14 | 否 | 349 | 上述无头运行的控制台输出；本模组无错误 | 是 |
+| `audit-state-check-result-20261202.txt` | 2026-12-02 06:20 | 否 | 1.4 | 38 项数据级与纯函数断言，`failures=0` | 是 |
+| `audit-state-check/` | 2026-12-02 06:15 | 否 | 8 | 审计用反射测试源码与工程；覆盖分组、池、默认值、跨组与 `CardFilter.Apply` | 是 |
+| `audit-filter-scenario.txt` | 2026-12-02 06:16 | 否 | 0.2 | 0.114.0 实机过滤场景脚本 | 是 |
+| `audit-filter-godot-20261202.log` | 2026-12-02 06:17 | 否 | 353 | 持宝石实机：`removed=156`、`kept=358`、`self-check missing=0`、奖励 3 张、退出 0 | 是 |
+| `audit-filter-console-20261202.log` | 2026-12-02 06:17 | 否 | 356 | 上述实机过滤的控制台输出 | 是 |
+| `audit-filter-nogem-godot-20261202.log` | 2026-12-02 06:19 | 否 | 344 | 无宝石对照：`[filter]` 0 条、普通候选 85 张、退出 0 | 是 |
+| `audit-filter-nogem-console-20261202.log` | 2026-12-02 06:19 | 否 | 347 | 上述无宝石对照的控制台输出 | 是 |
+
+2026-12-02 06:45 完成 0.0.23 全面审计，报告见 `3.DOCS/039-R-0.0.23全面审计.md`。0.114.0 实机过滤与无宝石对照通过；0.111.1 未实机复测；P2/P3 发现见报告。
 
 ## 0.0.22
 

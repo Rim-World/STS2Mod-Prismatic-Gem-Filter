@@ -1,0 +1,7 @@
+# 0.0.23 审计场景：确认持棱彩宝石时战斗奖励经过过滤，并触发成员自检。
+# 测试门 AutoSlayGate 会翻转发行版判定并注入 PRISMATIC_GEM。
+wait 4
+fight CULTISTS_NORMAL
+wait combat-started
+kill all
+wait 10
