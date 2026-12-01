@@ -8,7 +8,7 @@
 
 ### Added
 
-- 「辉星牌」组补入「群星之子」（`CHILD_OF_THE_STARS`），成员由 27 张增至 28 张，默认勾选、无默认豁免。该牌是储君非常见能力牌，效果为每花费一点辉星获得格挡，只响应 `AfterStarsSpent`，不声明 `StarsVar` 或 `CanonicalStarCost`。
+- 「辉星牌」组补入「群星之子」（`CHILD_OF_THE_STARS`），成员由 27 张增至 28 张，默认勾选、无默认豁免。该牌是储君罕见能力牌，效果为每花费一点辉星获得格挡，只响应 `AfterStarsSpent`，不声明 `StarsVar` 或 `CanonicalStarCost`。
 - 新增 SP-045，明确辉星牌名单必须覆盖星费响应类卡牌；新增 023-S 计划与 034-T 取证记录。
 
 ### Changed
