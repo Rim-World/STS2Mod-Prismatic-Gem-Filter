@@ -6,8 +6,8 @@
 
 | 放入时间 | 文件名 | 版本号 | 大小（KB） | 说明 |
 |---|---|---|---|---|
-| 2026-12-01 22:01 | `0.0.20/PrismaticGemFilter.dll` | 0.0.20 | 65.5 | Release 程序集，`FileVersion=0.0.20.0` |
-| 2026-12-01 22:01 | `0.0.20/mod_manifest.json` | 0.0.20 | 0.5 | 模组清单，`has_pck=true` |
+| 2026-12-02 01:21 | `0.0.20/PrismaticGemFilter.dll` | 0.0.20 | 66.0 | Release 程序集，`FileVersion=0.0.20.0`；含新版界面文案 |
+| 2026-12-02 01:21 | `0.0.20/mod_manifest.json` | 0.0.20 | 0.6 | 模组清单，`has_pck=true`；含新版 Mod 信息页说明 |
 | 2026-12-02 00:44 | `0.0.20/PrismaticGemFilter.pck` | 0.0.20 | 982.2 | Mod 信息页 1∶1 封面 PCK，方案3，1200×1200 |
 | 2026-12-01 06:59 | `0.0.19/PrismaticGemFilter.dll` | 0.0.19 | 65.5 | Release 程序集，`FileVersion=0.0.19.0` |
 | 2026-12-01 06:59 | `0.0.19/mod_manifest.json` | 0.0.19 | 0.5 | 模组清单，`has_pck=true` |

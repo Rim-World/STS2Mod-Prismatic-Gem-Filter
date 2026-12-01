@@ -450,7 +450,7 @@ internal static class ModSettings
                         Localization.Resolve("pgf.group." + id + ".name", id)),
                     ExemptionPageId(id),
                     Localization.Text("pgf.exempt.button", "Open"),
-                    Localization.Text("pgf.exempt.row.desc", "Choose the cards to keep."));
+                    Localization.Text("pgf.exempt.row.desc", "Disabled = this card is filtered out and will not appear in card rewards; enabled = this card is kept and may appear in card rewards."));
         }
     }
 

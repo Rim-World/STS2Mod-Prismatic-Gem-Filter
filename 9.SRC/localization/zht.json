@@ -68,7 +68,7 @@
   "pgf.group.bugged.desc": "別的職業獲得時效果異常",
   "pgf.exempt.row": "豁免清單",
   "pgf.exempt.button": "開啟",
-  "pgf.exempt.row.desc": "勾選＝保留這張牌，取消＝可過濾。狀態跨組共享。",
+  "pgf.exempt.row.desc": "禁用=該牌會被過濾、不會出現在發牌獎勵，啟用=此牌會被保留、可能出現在發牌獎勵。",
   "pgf.exempt.page.title": "豁免清單",
   "pgf.exempt.page.desc": "勾選＝保留；取消＝可過濾。同一張牌的狀態在所有組共享。分組開關只決定該組是否過濾。",
   "pgf.exempt.section": "本組的牌",

@@ -68,7 +68,7 @@
   "pgf.group.bugged.desc": "别的职业获取时效果异常",
   "pgf.exempt.row": "豁免清单",
   "pgf.exempt.button": "打开",
-  "pgf.exempt.row.desc": "勾选＝保留这张牌，取消＝可过滤。状态跨组共享。",
+  "pgf.exempt.row.desc": "禁用=该牌会被过滤、不会出现在发牌奖励，启用=此牌会被保留、可能出现在发牌奖励。",
   "pgf.exempt.page.title": "豁免清单",
   "pgf.exempt.page.desc": "勾选＝保留；取消＝可过滤。同一张牌的状态在所有组共享。分组开关只决定该组是否过滤。",
   "pgf.exempt.section": "本组的牌",

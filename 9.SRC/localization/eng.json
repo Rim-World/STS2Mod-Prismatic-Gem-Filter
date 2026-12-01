@@ -68,7 +68,7 @@
   "pgf.group.bugged.desc": "Misbehaves when another class obtains it",
   "pgf.exempt.row": "Exempt cards",
   "pgf.exempt.button": "Open",
-  "pgf.exempt.row.desc": "Checked keeps the card; unchecked makes it filterable. Shared across groups.",
+  "pgf.exempt.row.desc": "Disabled = this card is filtered out and will not appear in card rewards; enabled = this card is kept and may appear in card rewards.",
   "pgf.exempt.page.title": "Exempt cards",
   "pgf.exempt.page.desc": "Checked keeps; unchecked makes filterable. The state is shared across all groups. A group switch only enables filtering for its group.",
   "pgf.exempt.section": "Cards in this group",
