@@ -4,7 +4,7 @@
 
 > 2026-12-01 04:46：非发布项验收已完成。A1/A2 用户验收；A3 跳过；A4、A5 六项与 A7 通过；A8 发布、A9 1000 次统计与 0.111.1 无宝石逐卡对照按用户决定跳过。0.0.18 的 0.111.1 启动日志未单独留存，A2 界面验收覆盖实际加载。
 
-`9.SRC` 已建立 0.0.24。2026-12-02 07:22 在源码提交 `5b276149` 后完成最终 Release 构建：0 警告 0 错误，DLL 126,464 字节，`FileVersion=0.0.24.0`，`ProductVersion=0.0.24+5b276149`，SHA-256 `2c9d96ad221d9ba6b797b158b89cbed76ce9f8380f293156471384356b2058ac`。0.114.0 无头加载为 `patches=2/2`、`groups=16/18`、`entries=211`、`filtered=168`、`exemptions=16`、`schema=9`。数据级与纯函数检查 41 项 PASS。额外牌直接探针中 `DEFRAGMENT` 被删除、`BARRICADE` 保留；真实遗物路径 20 次中 `ALL_IS_WELL` 被删除；无宝石对照两者都保留且无 `source=lasting_candy`。版本门禁反向构建因清单版本或程序集版本不一致失败，退出码 1。0.111.1 未实机复测。
+`9.SRC` 已建立 0.0.24。2026-12-02 07:22 在源码提交 `5b276149` 后完成最终 Release 构建：0 警告 0 错误，DLL 126,464 字节，`FileVersion=0.0.24.0`，`ProductVersion=0.0.24+5b276149`，SHA-256 `2c9d96ad221d9ba6b797b158b89cbed76ce9f8380f293156471384356b2058ac`。0.114.0 无头加载为 `patches=2/2`、`groups=16/18`、`entries=211`、`filtered=168`、`exemptions=16`、`schema=9`。数据级与纯函数检查 41 项 PASS。额外牌直接探针中 `DEFRAGMENT` 被删除、`BARRICADE` 保留；真实遗物路径 20 次中 `ALL_IS_WELL` 被删除；无宝石对照两者都保留且无 `source=lasting_candy`。版本门禁反向构建因清单版本或程序集版本不一致失败，退出码 1。最终产物在提交后再次无头加载，`patches=2/2`；ready 后由测试清理主动结束，`HEADLESS_EXIT=1` 不是模组失败。0.111.1 未实机复测。
 
 `9.SRC` 已建立 0.0.23。2026-12-02 03:38 完成 0.0.23 的 Release 构建：0 警告 0 错误，DLL 124,928 字节，`FileVersion=0.0.23.0`。中毒牌组改为默认勾选，腐蚀波与弹跳药瓶加入默认豁免；设置架构版本升到 9。0.114.0 首次启动输出 `reset. schema 8 -> 9, groups=16/18 exemptions=16 filtered=168`，设置档 `schema=9`、`poison=true`、毒牌豁免仅两张；第二次启动无重置行。14 种语言键检查与名单文档 `--check` 通过。0.111.1 未复测 0.0.23；用户 2026-12-02 验收设置页，无问题。
 
@@ -211,6 +211,7 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | `state-check/Program.cs` | 2026-12-02 07:06 | 否 | 10.6 | 0.0.24 反射测试源码；分组、池、默认值、`CardFilter.Apply` 与补丁目标 | 是 |
 | `state-check/state-check.csproj` | 2026-12-02 07:06 | 否 | 1.7 | 上述测试工程 | 是 |
 | `load-headless-console-20261202.log` | 2026-12-02 07:08 | 否 | 343.3 | 0.114.0 无头加载控制台；`Version=0.0.24.0`、补丁 2/2、设置 16/18、168 | 是 |
+| `load-headless-final-console-20261202.log` | 2026-12-02 07:24 | 否 | 352.0 | 最终产物无头加载：`Version=0.0.24.0`、2/2、16/18、211、168、schema=9；ready 后由测试清理主动结束，`HEADLESS_EXIT=1` | 是 |
 | `lasting-candy-scenario.txt` | 2026-12-02 07:10 | 否 | 0.4 | 额外牌直接探针与 20 次真实路径场景 | 是 |
 | `lasting-candy-direct-console-20261202.log` | 2026-12-02 07:10 | 否 | 269.0 | 旧版直接探针首次运行；用于确认命令注册与场景格式 | 否 |
 | `lasting-candy-new-console-20261202.log` | 2026-12-02 07:12 | 否 | 289.0 | 首次实机战斗场景；一次奖励未触发额外牌，保留为过程记录 | 否 |
