@@ -12,6 +12,8 @@ Slay the Spire 2 模组。玩家持有遗物「棱彩宝石」时，按玩家勾
 
 ## 状态
 
+0.0.24 修复 0.0.23 审计发现的运行期与构建问题：「吃不完的糖」额外生成的能力牌现在也走同一过滤池；设置快照只在版本未变化时发布，避免旧内容被标成新版本；不需要过滤时不再提前物化候选；0.111 的重置日志按当前可见池计数；部署改为一次复制三份文件并检查整体结果；构建同时校验 `AssemblyVersion`、`FileVersion`、清单版本与程序集名。补丁数由 1 增至 2；设置架构版本仍为 9，过滤默认值不变。
+
 0.0.23 把「中毒牌」组改为默认勾选，并在组内只默认豁免「腐蚀波」（`CORROSIVE_WAVE`）与「弹跳药瓶」（`BOUNCING_FLASK`）；其余 10 张默认过滤。设置架构版本由 8 升到 9，旧设置档首次启动整份重置为默认值。默认勾选分组为 16/18，默认豁免 16 张，0.114.0 默认过滤池 168 张。
 
 0.0.22 固定 RitsuLib 设置页标题：`zhs`、`zht` 显示「棱彩宝石过滤」，其余语言显示 `Prismatic Gem Filter`。两个标题键 `pgf.mod.name` 与 `pgf.page.title` 不再随普通文案逐语言翻译；其余 74 个文案键继续按 14 种语言显示。`zht` 使用简体标题，按用户原话执行。版本升到 0.0.22，过滤行为与设置架构版本不变。
@@ -64,7 +66,9 @@ Slay the Spire 2 模组。玩家持有遗物「棱彩宝石」时，按玩家勾
 dotnet build PrismaticGemFilter.csproj -c Release
 ```
 
-构建完成后自动把 `PrismaticGemFilter.dll`、`mod_manifest.json` 与 `PrismaticGemFilter.pck` 复制到游戏目录的 `mods/PrismaticGemFilter/`。PCK 只承载 Mod 信息页的 `PrismaticGemFilter/mod_image.png` 及其导入资源；它不是可选的散装图片。
+构建完成后自动把 `PrismaticGemFilter.dll`、`mod_manifest.json` 与 `PrismaticGemFilter.pck` 一次复制到游戏目录的 `mods/PrismaticGemFilter/`。三份文件作为一次复制判定：任一文件被游戏锁住时，构建会保留「部署未完成」警告，不会因为最后一份复制成功而误报。PCK 只承载 Mod 信息页的 `PrismaticGemFilter/mod_image.png` 及其导入资源；它不是可选的散装图片。
+
+构建前会校验 `mod_manifest.json` 的 `version`、项目 `Version`、`AssemblyVersion`、`FileVersion` 与程序集名；任一处不一致都会失败。`AssemblyVersion` 与 `FileVersion` 必须等于 `Version` 加 `.0`。
 
 本机路径写在 csproj 里，换机器时覆盖即可：
 
@@ -89,6 +93,7 @@ dotnet build PrismaticGemFilter.csproj -c Release "/p:Sts2Dir=D:\Steam\steamapps
 | `src/Plugin.cs` | 模组入口 |
 | `src/CardFilter.cs` | 判定规则，纯函数 |
 | `src/CardCreationPatch.cs` | 候选牌枚举处的后置补丁，含成员自检 |
+| `src/LastingCandyPatch.cs` | 「吃不完的糖」额外能力牌的后置补丁，复用同一判定 |
 | `src/CardGroups.cs` | 18 个分组的定义与界面分节顺序 |
 | `src/CardGroupTable.cs` | 分组与卡牌标识的对照表，由脚本生成，不要手改 |
 | `src/ExclusionTable.cs` | 默认豁免与默认过滤池：默认开启分组成员并集减显式默认豁免 |
@@ -131,7 +136,7 @@ dotnet build PrismaticGemFilter.csproj -c Release "/p:Sts2Dir=D:\Steam\steamapps
 
 改动即时生效，不需要重启。设置落盘在 `mod_data/PrismaticGemFilter/settings.json`，按 Steam 账号隔离。
 
-存档里带一个架构版本号。架构版本号与模组当前的架构版本号不一致时，启动会把全部设置重置为默认值并写回存档。0.0.4 及更早的存档没有这个字段，因此升级后首次启动会重置一次，之后不再重置。0.0.23 的架构版本号是 9，落盘字段为 `Groups` 与 `Exemptions`；改分组默认勾选或默认豁免清单时递增，新增分组或补入单张牌不触发重置。
+存档里带一个架构版本号。架构版本号与模组当前的架构版本号不一致时，启动会把全部设置重置为默认值并写回存档。0.0.4 及更早的存档没有这个字段，因此升级后首次启动会重置一次，之后不再重置。0.0.24 的架构版本号仍是 9，落盘字段为 `Groups` 与 `Exemptions`；本次只修代码，不改默认值，所以不重置设置。改分组默认勾选或默认豁免清单时递增，新增分组或补入单张牌不触发重置。
 
 界面文案随游戏语言变化：`eng`、`zhs`、`zht`、`jpn`、`kor`、`deu`、`fra`、`ita`、`ptb`、`rus`、`pol`、`esp`、`spa`、`ind` 各取对应文件；`tur`、`tha`、`ara` 与缺键位置回退英语。卡名随游戏自身的语言显示。
 

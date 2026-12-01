@@ -182,14 +182,24 @@ internal static class ModSettings
     {
         get
         {
-            var cached = Volatile.Read(ref _cached);
-            if (cached is not null && Volatile.Read(ref _cachedVersion) == Version)
-                return cached;
+            while (true)
+            {
+                // 版本号必须在读取任何设置之前捕获。构建期间若发生写入，旧内容不得被标成新版本。
+                var version = Version;
+                var cached = Volatile.Read(ref _cached);
+                if (cached is not null && Volatile.Read(ref _cachedVersion) == version)
+                    return cached;
 
-            var snapshot = Build();
-            Volatile.Write(ref _cached, snapshot);
-            Volatile.Write(ref _cachedVersion, _version);
-            return snapshot;
+                var snapshot = Build();
+
+                // 构建期间设置变了：丢弃这块半新半旧的快照，重新按最新版本构建。
+                if (Version != version)
+                    continue;
+
+                Volatile.Write(ref _cached, snapshot);
+                Volatile.Write(ref _cachedVersion, version);
+                return snapshot;
+            }
         }
     }
 
@@ -287,11 +297,25 @@ internal static class ModSettings
 
             Invalidate();
 
+            // 日志必须描述当前游戏版本实际可见的默认池，不能直接使用含隐藏愚者卡的全表默认池。
+            var defaultGroups = FilterState.DefaultGroups();
+            var defaultEnabled = defaultGroups
+                .Where(static pair => pair.Value)
+                .Select(static pair => pair.Key)
+                .ToHashSet(StringComparer.Ordinal);
+            var defaultExemptions = new HashSet<string>(
+                ExclusionTable.ExplicitExemptionKeys,
+                StringComparer.Ordinal);
+            var defaultPool = FilterState.BuildPool(
+                CardGroups.Visible,
+                defaultEnabled,
+                defaultExemptions);
+
             Plugin.Logger.Info(
                 $"[settings] reset. schema {stored} -> {CurrentSchema}, " +
-                $"groups={FilterState.DefaultGroups().Count(static pair => pair.Value)}/{CardGroups.All.Length} " +
-                $"exemptions={ExclusionTable.ExplicitExemptionKeys.Count} " +
-                $"filtered={ExclusionTable.DefaultExcludedKeys.Count}");
+                $"groups={defaultEnabled.Count}/{CardGroups.Visible.Length} " +
+                $"exemptions={defaultExemptions.Count} " +
+                $"filtered={defaultPool.Count}");
         }
         catch (Exception ex)
         {

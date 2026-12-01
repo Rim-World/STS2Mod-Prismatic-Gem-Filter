@@ -10,9 +10,9 @@
     <TargetFramework>net9.0</TargetFramework>
     <AssemblyName>PrismaticGemFilter</AssemblyName>
     <RootNamespace>PrismaticGemFilter</RootNamespace>
-    <Version>0.0.23</Version>
-    <AssemblyVersion>0.0.23.0</AssemblyVersion>
-    <FileVersion>0.0.23.0</FileVersion>
+    <Version>0.0.24</Version>
+    <AssemblyVersion>0.0.24.0</AssemblyVersion>
+    <FileVersion>0.0.24.0</FileVersion>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -75,31 +75,47 @@
 
   <Target Name="CopyModToGame" AfterTargets="Build" Condition="'$(CopyModOnBuild)' != 'false'">
     <MakeDir Directories="$(ModOutputDir)" />
-    <!-- 游戏正在运行时会锁住 DLL。此时只警告，不中断构建：编译产物仍然有效，关掉游戏再构建一次即可部署。 -->
-    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModOutputDir)" SkipUnchangedFiles="true"
-          ContinueOnError="WarnAndContinue" />
-    <Copy SourceFiles="$(MSBuildProjectDirectory)\mod_manifest.json" DestinationFolder="$(ModOutputDir)" SkipUnchangedFiles="true"
-          ContinueOnError="WarnAndContinue" />
-    <!-- Mod 信息页封面 PCK；资源路径固定为 res://PrismaticGemFilter/mod_image.png。 -->
-    <Copy SourceFiles="$(MSBuildProjectDirectory)\PrismaticGemFilter.pck" DestinationFolder="$(ModOutputDir)" SkipUnchangedFiles="true"
-          ContinueOnError="WarnAndContinue" />
+    <!--
+      三份文件必须作为一次复制来判定。逐个 Copy 后只看 MSBuildLastTaskResult，
+      会把「DLL 被游戏锁住、清单和 PCK 复制成功」误报成部署成功。
+      游戏正在运行时会锁住 DLL；此时只警告，不中断构建，但必须保留整体失败提示。
+    -->
+    <ItemGroup>
+      <_ModDeployFiles Include="$(TargetPath)" />
+      <_ModDeployFiles Include="$(MSBuildProjectDirectory)\mod_manifest.json" />
+      <!-- Mod 信息页封面 PCK；资源路径固定为 res://PrismaticGemFilter/mod_image.png。 -->
+      <_ModDeployFiles Include="$(MSBuildProjectDirectory)\PrismaticGemFilter.pck" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_ModDeployFiles)" DestinationFolder="$(ModOutputDir)"
+          SkipUnchangedFiles="true" ContinueOnError="WarnAndContinue" />
     <Warning Condition="'$(MSBuildLastTaskResult)' == 'false'"
-             Text="部署未完成：目标文件被占用。关掉游戏后重新构建即可。" />
+             Text="部署未完成：至少一个目标文件被占用或复制失败。关掉游戏后重新构建即可。" />
     <Message Importance="high" Text="已尝试部署到 $(ModOutputDir)" />
   </Target>
 
-  <!-- 版本号一致性校验：程序集版本、清单 version、文件名三者必须相同。 -->
+  <!--
+    版本号一致性校验。版本只有一处输入 $(Version)：
+    AssemblyVersion 与 FileVersion 必须等于 $(Version) 加 .0，清单 version 必须相同，
+    程序集名必须与清单 id 使用同一个名字。
+  -->
   <Target Name="ValidateVersionConsistency" BeforeTargets="Build">
     <PropertyGroup>
       <_ManifestPath>$(MSBuildProjectDirectory)\mod_manifest.json</_ManifestPath>
       <_ManifestText>$([System.IO.File]::ReadAllText('$(_ManifestPath)'))</_ManifestText>
       <_ManifestVersionPattern>&quot;version&quot;\s*:\s*&quot;([^&quot;]+)&quot;</_ManifestVersionPattern>
       <_ManifestVersion>$([System.Text.RegularExpressions.Regex]::Match('$(_ManifestText)', '$(_ManifestVersionPattern)').Groups[1].Value)</_ManifestVersion>
+      <_ExpectedAssemblyVersion>$(Version).0</_ExpectedAssemblyVersion>
     </PropertyGroup>
     <Error Condition="'$(_ManifestVersion)' == ''"
            Text="mod_manifest.json 里找不到 version 字段。" />
     <Error Condition="'$(_ManifestVersion)' != '$(Version)'"
            Text="版本号不一致：mod_manifest.json 是 $(_ManifestVersion)，项目是 $(Version)。两处必须相同。" />
+    <Error Condition="'$(AssemblyName)' != 'PrismaticGemFilter'"
+           Text="程序集名必须是 PrismaticGemFilter，当前是 $(AssemblyName)。清单 id 与程序集文件名必须一致。" />
+    <Error Condition="'$(AssemblyVersion)' != '$(_ExpectedAssemblyVersion)'"
+           Text="AssemblyVersion 不一致：当前是 $(AssemblyVersion)，应为 $(_ExpectedAssemblyVersion)。" />
+    <Error Condition="'$(FileVersion)' != '$(_ExpectedAssemblyVersion)'"
+           Text="FileVersion 不一致：当前是 $(FileVersion)，应为 $(_ExpectedAssemblyVersion)。" />
   </Target>
 
 </Project>

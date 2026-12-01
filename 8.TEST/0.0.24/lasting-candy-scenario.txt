@@ -1,0 +1,9 @@
+# 0.0.24 额外牌场景：注入棱彩宝石与吃不完的糖，直接调用额外牌补丁。
+# DEFRAGMENT（故障机器人集中牌）应被删除；BARRICADE（铁甲战士牌）应被池门控保留。
+# 测试门 AutoSlayGate 会翻转发行版判定；[gate-last] 与 [lasting] 探针记录结果。
+wait 5
+relic PRISMATIC_GEM
+relic LASTING_CANDY
+gatelasting
+gatelastingroll
+wait 2

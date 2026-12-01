@@ -38,6 +38,7 @@ public static class Plugin
 
         var patcher = RitsuLibFramework.CreatePatcher(ModId, "main", "candidate filter");
         patcher.RegisterPatch<CardCreationPatch>();
+        patcher.RegisterPatch<LastingCandyPatch>();
 
         if (!RitsuLibFramework.ApplyRequiredPatcher(patcher, DisableMod))
             return;

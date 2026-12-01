@@ -1,0 +1,7 @@
+# 0.0.24 无棱彩宝石对照：没有加宽来源时，不得过滤额外牌。
+# gatelasting 直接检查 DEFRAGMENT 与 BARRICADE 都应保留；gatelastingroll 走真实遗物路径。
+wait 5
+relic LASTING_CANDY
+gatelasting
+gatelastingroll
+wait 2

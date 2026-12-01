@@ -4,6 +4,8 @@
 
 > 2026-12-01 04:46：非发布项验收已完成。A1/A2 用户验收；A3 跳过；A4、A5 六项与 A7 通过；A8 发布、A9 1000 次统计与 0.111.1 无宝石逐卡对照按用户决定跳过。0.0.18 的 0.111.1 启动日志未单独留存，A2 界面验收覆盖实际加载。
 
+`9.SRC` 已建立 0.0.24。2026-12-02 07:19 完成 Release 构建：0 警告 0 错误，DLL 126,464 字节，`FileVersion=0.0.24.0`。0.114.0 无头加载为 `patches=2/2`、`groups=16/18`、`entries=211`、`filtered=168`、`exemptions=16`、`schema=9`。数据级与纯函数检查 41 项 PASS。额外牌直接探针中 `DEFRAGMENT` 被删除、`BARRICADE` 保留；真实遗物路径 20 次中 `ALL_IS_WELL` 被删除；无宝石对照两者都保留且无 `source=lasting_candy`。版本门禁反向构建因清单版本不一致失败，退出码 1。0.111.1 未实机复测。
+
 `9.SRC` 已建立 0.0.23。2026-12-02 03:38 完成 0.0.23 的 Release 构建：0 警告 0 错误，DLL 124,928 字节，`FileVersion=0.0.23.0`。中毒牌组改为默认勾选，腐蚀波与弹跳药瓶加入默认豁免；设置架构版本升到 9。0.114.0 首次启动输出 `reset. schema 8 -> 9, groups=16/18 exemptions=16 filtered=168`，设置档 `schema=9`、`poison=true`、毒牌豁免仅两张；第二次启动无重置行。14 种语言键检查与名单文档 `--check` 通过。0.111.1 未复测 0.0.23；用户 2026-12-02 验收设置页，无问题。
 
 `9.SRC` 已建立 0.0.22。2026-12-02 03:03 完成 0.0.22 的最终 Release 构建：0 警告 0 错误，DLL 124,928 字节，`FileVersion=0.0.22.0`。14 种语言各 76 个键；键、占位符与标题固定值检查通过。0.114.0 无头探针确认 `zhs` 与 `zht` 的两个标题都是「棱彩宝石过滤」，`jpn` 的两个标题都是 `Prismatic Gem Filter`，三种语言各加载 76 条。最终 DLL 不含 `i18n-test`；无探针的 0.114.0 无头加载通过，`groups=15/18`、`entries=211`、`filtered=158`、`exemptions=14`、`schema=8`、补丁 1/1。0.111.1 未复测 0.0.22。
@@ -193,6 +195,31 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 - 正常过滤：3 条 `[filter]`，均为 `candidates=514 removed=127 kept=387`；`[filter] failed` 0 条；索引 1 次；6 条 `[rng]` 全部 `delta=0`；10,000 次 `CardFilter.Apply` 平均 10.89 µs，`FilterIndex.Get` 平均 504.0 ns。
 - 空候选回退：3 条 `filter abandoned`，回退候选 514 张；6 条 `[rng]` 全部 `delta=0`；索引 1 次；退出码 0。
 - 证据：`A10-result.txt`、`A10-114-normal-console.log`、`A10-114-empty-console.log`；分析见 `3.DOCS/028-T-A10边界回归.md`。
+
+## 0.0.24
+
+| 文件名 | 创建时间 | 是否清理 | 文件大小（KB） | 用途 | 引用和复用 |
+|---|---|---|---|---|---|
+| `build-0.0.24-20261202.log` | 2026-12-02 07:05 | 否 | 0.5 | 首次 0.0.24 Release 构建：0 警告 0 错误 | 是 |
+| `build-final-0.0.24-20261202.log` | 2026-12-02 07:19 | 否 | 0.4 | 最终 Release 构建：0 警告 0 错误；部署三份文件成功 | 是 |
+| `state-check-result-20261202.txt` | 2026-12-02 07:06 | 否 | 1.5 | 数据级与纯函数 41 项 PASS，`failures=0`；含额外牌补丁目标签名 | 是 |
+| `state-check/Program.cs` | 2026-12-02 07:06 | 否 | 10.6 | 0.0.24 反射测试源码；分组、池、默认值、`CardFilter.Apply` 与补丁目标 | 是 |
+| `state-check/state-check.csproj` | 2026-12-02 07:06 | 否 | 1.7 | 上述测试工程 | 是 |
+| `load-headless-console-20261202.log` | 2026-12-02 07:08 | 否 | 343.3 | 0.114.0 无头加载控制台；`Version=0.0.24.0`、补丁 2/2、设置 16/18、168 | 是 |
+| `lasting-candy-scenario.txt` | 2026-12-02 07:10 | 否 | 0.4 | 额外牌直接探针与 20 次真实路径场景 | 是 |
+| `lasting-candy-direct-console-20261202.log` | 2026-12-02 07:10 | 否 | 269.0 | 旧版直接探针首次运行；用于确认命令注册与场景格式 | 否 |
+| `lasting-candy-new-console-20261202.log` | 2026-12-02 07:12 | 否 | 289.0 | 首次实机战斗场景；一次奖励未触发额外牌，保留为过程记录 | 否 |
+| `lasting-candy-roll-console-20261202.log` | 2026-12-02 07:14 | 否 | 411.0 | 0.114.0 额外牌直接探针与真实遗物路径 20 次；`DEFRAGMENT` 删除、`BARRICADE` 保留、`ALL_IS_WELL` 删除 | 是 |
+| `lasting-candy-nogem-scenario.txt` | 2026-12-02 07:15 | 否 | 0.3 | 无棱彩宝石对照场景 | 是 |
+| `lasting-candy-nogem-console-20261202.log` | 2026-12-02 07:16 | 否 | 440.3 | 无宝石对照：直接探针两者保留；20 次真实路径无 `source=lasting_candy`；退出 0 | 是 |
+| `version-gate-negative-20261202.log` | 2026-12-02 07:17 | 否 | 0.7 | 版本门禁反向测试：`Version=0.0.25` 与清单 0.0.24 不一致，构建退出 1 | 是 |
+| `version-gate-assembly-negative-20261202.log` | 2026-12-02 07:18 | 否 | 0.7 | 程序集版本门禁反向测试：`AssemblyVersion=0.0.23.0` 与 0.0.24.0 不一致，构建退出 1 | 是 |
+| `AutoSlayGate/AutoSlayGate.csproj` | 2026-12-02 07:09 | 否 | 1.4 | 测试门工程；仅测试使用 | 是 |
+| `AutoSlayGate/Gate.cs` | 2026-12-02 07:09 | 否 | 9.4 | 测试门源码；翻转发行版判定、奖励探针、额外牌探针与命令 | 是 |
+| `AutoSlayGate/mod_manifest.json` | 2026-12-02 07:09 | 否 | 0.3 | 测试门清单 | 是 |
+| `build-gate-20261202.log` | 2026-12-02 07:09 | 否 | 0.4 | 测试门首轮构建：0 警告 0 错误 | 否 |
+| `build-gate-2-20261202.log` | 2026-12-02 07:10 | 否 | 0.3 | 测试门加入直接探针后的构建 | 否 |
+| `build-gate-3-20261202.log` | 2026-12-02 07:13 | 否 | 0.3 | 测试门加入真实路径探针后的构建 | 否 |
 
 ## 0.0.23
 

@@ -53,16 +53,13 @@ internal sealed class CardCreationPatch : IPatchMethod
             if (player?.Character is null)
                 return;
 
-            var candidates = __result as List<CardModel> ?? __result.ToList();
-            if (candidates.Count == 0)
-                return;
-
             var settings = ModSettings.Current;
 
             // SP-020：总开关关闭时什么都不做。
             if (!settings.MasterEnabled)
                 return;
 
+            // 先做不依赖候选内容的早退，避免在每次发牌时无谓地枚举整份候选序列。
             if (!ShouldFilter(__instance, player, settings.Mode))
                 return;
 
@@ -70,9 +67,11 @@ internal sealed class CardCreationPatch : IPatchMethod
             if (exclusions.Count == 0)
                 return;
 
-            var ownPoolEntries = OwnPoolEntries.GetValue(
-                player.Character.CardPool,
-                static pool => pool.AllCardIds.Select(id => id.Entry).ToHashSet(StringComparer.Ordinal));
+            var candidates = __result as List<CardModel> ?? __result.ToList();
+            if (candidates.Count == 0)
+                return;
+
+            var ownPoolEntries = GetOwnPoolEntries(player);
 
             VerifyGroupMembership(player.Character.CardPool, ownPoolEntries);
 
@@ -118,7 +117,7 @@ internal sealed class CardCreationPatch : IPatchMethod
     /// <summary>
     ///     按当前判定模式决定要不要继续过滤。规则见 SP-005、SP-019 与 <c>4.ADR/008</c>。
     /// </summary>
-    private static bool ShouldFilter(CardCreationOptions options, Player player, FilterMode mode)
+    internal static bool ShouldFilter(CardCreationOptions options, Player player, FilterMode mode)
     {
         if (options is null)
             return false;
@@ -145,6 +144,14 @@ internal sealed class CardCreationPatch : IPatchMethod
 
         return true;
     }
+
+    /// <summary>
+    ///     取玩家职业卡池的全部卡牌标识。与主过滤共用同一份缓存，避免额外牌入口重复分配集合。
+    /// </summary>
+    internal static HashSet<string> GetOwnPoolEntries(Player player) =>
+        OwnPoolEntries.GetValue(
+            player.Character.CardPool,
+            static pool => pool.AllCardIds.Select(id => id.Entry).ToHashSet(StringComparer.Ordinal));
 
     /// <summary>玩家是否持有棱彩宝石。按类型判定，不拼字符串标识。</summary>
     private static bool HoldsPrismaticGem(Player player)
