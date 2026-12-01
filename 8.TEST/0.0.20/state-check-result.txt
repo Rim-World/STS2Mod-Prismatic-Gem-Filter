@@ -1,0 +1,22 @@
+SentryGodotInitializer: Sentry GDExtension not loaded in this process; skipping. If you see this in a running game (not during project export or IDE script analysis), check Godot's log for extension load failures.
+PASS group count 18
+PASS default groups 18
+PASS default enabled 15
+PASS default 114 visible 18
+PASS default 111 visible 14
+PASS ethereal section necrobinder
+PASS ethereal explicit
+PASS ethereal default enabled
+PASS ethereal member order
+PASS ethereal visible 0.111
+PASS ethereal all default excluded
+PASS star member count 28
+PASS star has Child of the Stars
+PASS Child of the Stars not default exempt
+PASS default pool 158
+PASS pool 114 has six
+PASS pool 111 has six
+PASS pool 114 has Child of the Stars
+PASS pool 111 has Child of the Stars
+PASS missing group key defaults true
+failures=0

@@ -1,0 +1,15 @@
+21:57:28.163 [INFO] [Scenario] Starting scenario 'A10-114' from C:/Users/13167/Desktop/Mod/STS2Mod-优化棱彩宝石/8.TEST/0.0.16/A10-114.txt
+21:57:28.178 [INFO] [Scenario] Parsed 5 statements from C:/Users/13167/Desktop/Mod/STS2Mod-优化棱彩宝石/8.TEST/0.0.16/A10-114.txt
+21:57:28.179 [INFO] [Scenario] FastMode=Fast
+21:57:28.182 [INFO] [Scenario] Starting run with seed=CHILD020
+21:57:40.894 [INFO] [Scenario] Run started
+21:57:40.897 [INFO] [Scenario] Line 5: relic PRISMATIC_GEM
+21:57:40.900 [INFO] [Scenario] Line 5: Added relic 'PRISMATIC_GEM'
+21:57:40.917 [INFO] [Scenario] Line 6: fight CULTISTS_NORMAL
+21:57:40.950 [INFO] [Scenario] Line 6: Jumped to encounter: 'CULTISTS_NORMAL' (rng seed 85489169716668672)
+21:57:42.324 [INFO] [Scenario] Line 7: wait combat-started
+21:57:43.843 [INFO] [Scenario] Line 8: kill all
+21:57:44.150 [INFO] [Scenario] Line 8: Killed: [CALCIFIED_CULTIST,DAMP_CULTIST]
+21:57:44.223 [INFO] [Scenario] Line 9: wait 3s
+21:57:47.225 [INFO] [Scenario] Scenario completed successfully: A10-114
+21:57:47.226 [INFO] [Scenario] Quitting game with exit code 0

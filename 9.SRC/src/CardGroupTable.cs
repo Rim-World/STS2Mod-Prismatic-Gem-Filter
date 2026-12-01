@@ -172,10 +172,11 @@ internal static class CardGroupTable
         ("forge", "THE_SMITH", "RegentCardPool"),
         ("forge", "WROUGHT_IN_WAR", "RegentCardPool"),
 
-        // star：27 张
+        // star：28 张
         ("star", "ALIGNMENT", "RegentCardPool"),
         ("star", "ASTRAL_PULSE", "RegentCardPool"),
         ("star", "BIG_BANG", "RegentCardPool"),
+        ("star", "CHILD_OF_THE_STARS", "RegentCardPool"),
         ("star", "CLOAK_OF_STARS", "RegentCardPool"),
         ("star", "COMET", "RegentCardPool"),
         ("star", "CONVERGENCE", "RegentCardPool"),
