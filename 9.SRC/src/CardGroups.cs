@@ -33,7 +33,7 @@ internal sealed record CardGroup(
 
 /// <summary>
 ///     18 个分组开关的静态定义。成员来自 <see cref="CardGroupTable" />，该表由名单 CSV 生成。
-///     <para>默认值依据 SP-012：15 项勾选、3 项不勾。0.111 上愚者相关的组会被隐藏，见 SP-030。</para>
+///     <para>默认值依据 SP-012：16 项勾选、2 项不勾。0.111 上愚者相关的组会被隐藏，见 SP-030。</para>
 /// </summary>
 internal static class CardGroups
 {
