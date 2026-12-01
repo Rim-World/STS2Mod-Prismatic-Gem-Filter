@@ -198,6 +198,9 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | `scenario-114-child-exit.txt` | 2026-12-01 22:00 | 否 | 0.01 | 场景退出码 0 | 是 |
 | `load-020-headless-console.log` | 2026-12-01 22:01 | 否 | 329 | 0.114.0 无头加载：`Version=0.0.20.0`、`entries=211`、`filtered=158`、加载 PCK；因无头常驻，75 秒超时退出码 124 | 是 |
 | `load-020-headless-exit.txt` | 2026-12-01 22:01 | 否 | 0.01 | 无头加载退出码 124（超时终止，不是加载失败） | 是 |
+| `CoverLoadGate/` | 2026-12-02 00:45 | 否 | 69 | 封面加载测试门源码与构建；读取 `res://PrismaticGemFilter/mod_image.png` 并打印尺寸 | 是 |
+| `CoverLoadGate-used/` | 2026-12-02 00:45 | 否 | 7 | 从游戏 `mods/` 移出的测试门 DLL 与清单 | 是 |
+| `cover-load-gate-headless.log` | 2026-12-02 00:45 | 否 | 338 | 0.114.0 无头：PCK 加载、`exists=true loaded=true size=(1200,1200) class=CompressedTexture2D`；45 秒超时退出码 124 | 是 |
 
 ## 0.0.19
 
