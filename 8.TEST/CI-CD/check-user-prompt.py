@@ -2,17 +2,18 @@
 """提交门禁：改动源码或配置的提交，必须带来至少一条新的用户 prompt。
 
 规则：
-    1. 暂存区里有「非文档」路径（源码、项目文件、文案 JSON、脚本、清单、配置）时，
-       必须出现一个新的用户 prompt 文件，否则拒绝提交。
-    2. 暂存区里全是文档与测试日志（`.md`、`8.TEST` 下的 `.log`）时，放行，不消耗 prompt。
-       文档回填、版本日志补记、测试日志登记都属于这一类。
+    1. 暂存区里有「需要 prompt」的路径（源码、项目文件、文案 JSON、脚本、清单、配置、
+       门禁脚本）时，必须出现一个新的用户 prompt 文件，否则拒绝提交。
+    2. 暂存区里全是文档、测试日志与展示图片（`.md`、`8.TEST` 下的 `.log`、
+       `pics/` 下的图片）时，放行，不消耗 prompt。
+       文档回填、版本日志补记、测试日志登记与预览图补充都属于这一类。
     3. 只改提交信息的 amend 放行，不看 prompt。
 
 为什么不看 git 的暂存区里的 prompt 文件：`1.PRD/用户prompt/` 在 `.gitignore` 里，git 看不到。
 因此 prompt 侧只能读文件系统，并把「已被提交消费过的文件名」记在 `.git` 目录下，不进入版本库。
 
-文档与代码的判定见 `is_documentation`。原则是宁可误拦不可漏放：
-只有明确属于文档或测试产物的路径才算文档，其余一律按代码处理。
+是否需要 prompt 的判定见 `is_non_code`。原则是宁可误拦不可漏放：
+只有明确属于文档、测试产物或 `pics/` 图片的路径才放行，其余一律按代码处理。
 
 用法（由钩子调用，也可以手动跑）：
 
@@ -42,6 +43,12 @@ LOG_NAME = "user-prompt-gate.log"
 # 源码目录里只认这两个文档文件，其余一律按代码处理。
 SRC_DOC_FILES = ("9.SRC/README.md", "9.SRC/CHANGELOG.md")
 
+# 展示素材目录。只放行图片扩展名；同目录下的脚本、压缩包等仍按代码处理。
+PICS_DIR = "pics/"
+IMAGE_SUFFIXES = (
+    ".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp", ".tga", ".svg", ".avif",
+)
+
 
 def repo_root() -> Path:
     """优先问 git，问不到就按脚本位置推。"""
@@ -68,11 +75,12 @@ def git_dir(root: Path) -> Path:
         return root / ".git"
 
 
-def is_documentation(path: str) -> bool:
-    """这条路径是否属于「改了也不改行为」的文档或测试产物。
+def is_non_code(path: str) -> bool:
+    """这条路径是否属于「改了也不改行为」的文档、测试产物或展示图片。
 
     判定顺序有意如此，宁可误拦：
         - 门禁自身所在目录先排除，脚本改动必须带 prompt。
+        - `pics/` 下只放行图片扩展名，展示素材不带 prompt。
         - `9.SRC/` 是源码目录，只认 README 与 CHANGELOG。
         - `TOOLS/` 下的脚本不算文档，只有 `.md` 说明算。
         - 其余位置只有 `.md` 算文档。
@@ -85,6 +93,8 @@ def is_documentation(path: str) -> bool:
         return True
     if p.startswith("8.TEST/CI-CD/"):
         return False
+    if p.startswith(PICS_DIR) and p.lower().endswith(IMAGE_SUFFIXES):
+        return True
     if p.startswith("9.SRC/"):
         return False
     if p.startswith("TOOLS/"):
@@ -235,7 +245,7 @@ def main() -> int:
         consumed = set(state or [])
         pending = [name for name in present if name not in consumed]
         paths = staged_paths(root) or []
-        code = [p for p in paths if not is_documentation(p)]
+        code = [p for p in paths if not is_non_code(p)]
         print(f"目录：{PROMPT_DIR_REL}")
         print(f"总条数：{len(present)}，最新：{present[-1]}")
         print(f"状态文件：{state_path}")
@@ -245,7 +255,7 @@ def main() -> int:
         elif code:
             print(f"暂存区：{len(paths)} 个路径，其中 {len(code)} 个要 prompt：{describe_paths(code)}")
         else:
-            print(f"暂存区：{len(paths)} 个路径，全部是文档或测试日志，不需要 prompt")
+            print(f"暂存区：{len(paths)} 个路径，全部是文档、测试日志或展示图片，不需要 prompt")
         return 0
 
     if state is None:
@@ -285,9 +295,9 @@ def main() -> int:
     if paths is None:
         print("[门禁] 读不到暂存区路径，按需要 prompt 处理。", file=sys.stderr)
     else:
-        code = [p for p in paths if not is_documentation(p)]
+        code = [p for p in paths if not is_non_code(p)]
         if not code:
-            print(f"[门禁] 本次提交只改文档与测试日志（{len(paths)} 个路径），不需要新的用户 prompt。")
+            print(f"[门禁] 本次提交只改文档、测试日志与展示图片（{len(paths)} 个路径），不需要新的用户 prompt。")
             return 0
 
     if skip_path.exists():
@@ -307,7 +317,7 @@ def main() -> int:
         print(f"[门禁] 已使用一次性豁免并记入日志：「{reason}」")
         return 0
 
-    code = [p for p in (paths or []) if not is_documentation(p)]
+    code = [p for p in (paths or []) if not is_non_code(p)]
     print("", file=sys.stderr)
     print("[门禁] 本次提交改动了源码或配置，但没有新增用户 prompt，拒绝提交。", file=sys.stderr)
     print("", file=sys.stderr)
@@ -316,7 +326,7 @@ def main() -> int:
     print(f"  要求：{PROMPT_DIR_REL}/ 下必须出现一个新的 .md，一轮一条，四位递增编号。", file=sys.stderr)
     print(f"  现状：已登记 {len(present)} 条，最新 {present[-1]}，它们都已随此前的提交入库。", file=sys.stderr)
     print(f"  下一步：把本轮用户的原话写进 {PROMPT_DIR_REL}/{len(present) + 1:04d}.md 再提交。", file=sys.stderr)
-    print("  只改文档与测试日志的提交不需要 prompt，可以直接提交。", file=sys.stderr)
+    print("  只改文档、测试日志与展示图片的提交不需要 prompt，可以直接提交。", file=sys.stderr)
     print(f"  确需跳过：在 {skip_path} 写一行理由，门禁会放行一次并记入日志。", file=sys.stderr)
     print("", file=sys.stderr)
     return 1

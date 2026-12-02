@@ -42,7 +42,7 @@
 
 | 文件名 | 放入时间 | 用途 | 依赖 |
 |---|---|---|---|
-| `CI-CD/check-user-prompt.py` | 2026-11-16 20:10 | 提交门禁：改动源码或配置的提交必须带入一条新的用户 prompt；只改文档与测试日志的提交放行 | Python 3.8 以上，无第三方库 |
+| `CI-CD/check-user-prompt.py` | 2026-11-16 20:10 | 提交门禁：改动源码或配置的提交必须带入一条新的用户 prompt；只改文档、测试日志与 `pics/` 图片的提交放行 | Python 3.8 以上，无第三方库 |
 | `CI-CD/install-hooks.ps1` | 2026-11-16 20:12 | 把上面那个脚本装成 `.git/hooks/pre-commit` 与 `post-commit`，已有同名钩子先备份 | PowerShell 5.1 以上 |
 
 安装：
@@ -65,7 +65,7 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 
 **首次启用**：以 HEAD 的提交时间为界。比 HEAD 早的文件记为已消费，比 HEAD 晚的算作本次带入。这样装门禁不会把历史 prompt 误判成待消费，也不会白送一次放行。
 
-**判定哪些改动要 prompt**：先看暂存区相对 HEAD 改了哪些路径，再按 `is_documentation` 逐个分类。只要有一个路径不是文档，这次提交就要 prompt。规则是宁可误拦不可漏放。
+**判定哪些改动要 prompt**：先看暂存区相对 HEAD 改了哪些路径，再按 `is_non_code` 逐个分类。只要有一个路径不是文档、测试日志或展示图片，这次提交就要 prompt。规则是宁可误拦不可漏放。
 
 | 路径 | 分类 | 说明 |
 |---|---|---|
@@ -74,6 +74,7 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | `9.SRC/` 下其余路径 | 代码 | 源码、项目文件、清单、文案 JSON 都算 |
 | `TOOLS/` 下的 `.md` | 文档 | 工具说明 |
 | `TOOLS/` 下其余路径 | 代码 | 脚本算代码 |
+| `pics/` 下的图片 | 展示素材 | 只认 `.png`、`.jpg`、`.jpeg`、`.webp`、`.gif`、`.bmp`、`.tga`、`.svg`、`.avif`；不改变运行行为 |
 | `8.TEST/CI-CD/` | 代码 | 门禁脚本改动必须带 prompt |
 | `8.TEST/` 下的 `.log` | 文档 | 测试产物 |
 | `8.TEST/` 下其余路径 | 代码 | 附件、临时文件都不放过 |
@@ -84,7 +85,7 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | 情形 | 处理 |
 |---|---|
 | 目录里有未消费的 prompt | 放行，并打印带入了哪几条 |
-| 暂存区里全是文档与测试日志 | 放行，不消耗 prompt。文档回填、版本日志补记、测试日志登记走这条 |
+| 暂存区里全是文档、测试日志与展示图片 | 放行，不消耗 prompt。文档回填、版本日志补记、测试日志登记、`pics/` 预览图补充走这条 |
 | 暂存区相对 HEAD 没有改动（只改提交信息） | 放行，提示这是 amend |
 | `.git/user-prompt-gate.skip` 里写了理由 | 放行一次，理由记入 `.git/user-prompt-gate.log`，随后删除该文件 |
 
@@ -97,6 +98,7 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 - 文件名不是四位递增编号时只提示，不拦。编号规则靠人和 `--mode show` 的输出维护。
 - 状态文件删掉后会按「首次启用」重建基线，等于重置门禁。
 - 分类按路径判断，不看内容。改动 `.md` 正文里贴的示例代码不会被算作源码改动。
+- 展示图片只放行 `pics/` 下白名单扩展名；其他目录的图片、`pics/` 下的脚本与压缩包仍按代码处理。
 - 一次提交同时改文档与源码时按源码处理，要 prompt。
 
 ## 0.0.16
