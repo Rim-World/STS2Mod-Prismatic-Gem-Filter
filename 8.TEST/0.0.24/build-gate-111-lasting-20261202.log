@@ -1,0 +1,16 @@
+  正在确定要还原的项目…
+  已还原 C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\AutoSlayGate.csproj (用时 86 毫秒)。
+C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\Gate.cs(187,13): warning CS4014: 由于此调用不会等待，因此在此调用完成之前将会继续执行当前方法。请考虑将 "await" 运算符应用于调用结果。 [C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\AutoSlayGate.csproj]
+C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\Gate.cs(318,21): warning CS8602: 解引用可能出现空引用。 [C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\AutoSlayGate.csproj]
+C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\Gate.cs(327,40): warning CS8602: 解引用可能出现空引用。 [C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\AutoSlayGate.csproj]
+  AutoSlayGate -> C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\bin\Release\AutoSlayGate.dll
+
+已成功生成。
+
+C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\Gate.cs(187,13): warning CS4014: 由于此调用不会等待，因此在此调用完成之前将会继续执行当前方法。请考虑将 "await" 运算符应用于调用结果。 [C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\AutoSlayGate.csproj]
+C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\Gate.cs(318,21): warning CS8602: 解引用可能出现空引用。 [C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\AutoSlayGate.csproj]
+C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\Gate.cs(327,40): warning CS8602: 解引用可能出现空引用。 [C:\Users\13167\Desktop\Mod\STS2Mod-优化棱彩宝石\8.TEST\0.0.24\AutoSlayGate111\AutoSlayGate.csproj]
+    3 个警告
+    0 个错误
+
+已用时间 00:00:04.80

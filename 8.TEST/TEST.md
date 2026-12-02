@@ -8,6 +8,8 @@
 
 2026-12-02 07:32 至 07:51 完成 0.0.24 的 0.111.1 复测。游戏 v0.111.1、RitsuLib 0.6.16；无头加载 `patches=2/2`、`groups=12/14`、`entries=173`、`filtered=133`、`exemptions=16`、`schema=9`、`pages=15`。持宝石自动局 66 条过滤，均为 `candidates=429 removed=106 kept=323 poolGate=27 otherPool=343`，无过滤失败；无宝石对照 0 条 `[filter]`；两局退出码均为 0。设置文件测试前后哈希一致。详情见 `3.DOCS/041-T-0.0.24-0.111复测.md`。
 
+2026-12-02 18:25 至 18:27 完成 0.0.24 在 0.111.1 的「吃不完的糖」额外牌补测。测试门加入 `gatelasting` 与 `gatelastingroll`，由 `GATE_CASE=lasting` 注入 `LASTING_CANDY` 后执行。直接探针删除 `DEFRAGMENT`、保留 `BARRICADE`；真实路径 20 次中删除 `COUNTDOWN` 2 次与 `ACCELERANT` 2 次，其余 16 次保留；退出码 0，设置哈希未变。测试门已移出游戏目录。详情见 `3.DOCS/041-T` 第 8 节与 `8.TEST/0.0.24/lasting-candy-111-result-20261202.md`。
+
 `9.SRC` 已建立 0.0.23。2026-12-02 03:38 完成 0.0.23 的 Release 构建：0 警告 0 错误，DLL 124,928 字节，`FileVersion=0.0.23.0`。中毒牌组改为默认勾选，腐蚀波与弹跳药瓶加入默认豁免；设置架构版本升到 9。0.114.0 首次启动输出 `reset. schema 8 -> 9, groups=16/18 exemptions=16 filtered=168`，设置档 `schema=9`、`poison=true`、毒牌豁免仅两张；第二次启动无重置行。14 种语言键检查与名单文档 `--check` 通过。0.111.1 未复测 0.0.23；用户 2026-12-02 验收设置页，无问题。
 
 `9.SRC` 已建立 0.0.22。2026-12-02 03:03 完成 0.0.22 的最终 Release 构建：0 警告 0 错误，DLL 124,928 字节，`FileVersion=0.0.22.0`。14 种语言各 76 个键；键、占位符与标题固定值检查通过。0.114.0 无头探针确认 `zhs` 与 `zht` 的两个标题都是「棱彩宝石过滤」，`jpn` 的两个标题都是 `Prismatic Gem Filter`，三种语言各加载 76 条。最终 DLL 不含 `i18n-test`；无探针的 0.114.0 无头加载通过，`groups=15/18`、`entries=211`、`filtered=158`、`exemptions=14`、`schema=8`、补丁 1/1。0.111.1 未复测 0.0.22。
@@ -218,6 +220,15 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 | `autoslay-111-gem-console-20261202.log` | 2026-12-02 07:42 | 否 | 1500.1 | 0.111.1 持宝石自动局：66 条过滤，`candidates=429 removed=106 kept=323`；退出码 0 | 是 |
 | `autoslay-111-nogem-console-20261202.log` | 2026-12-02 07:50 | 否 | 1329.2 | 0.111.1 无宝石对照：0 条 `[filter]`、598 条探针、23 条奖励；退出码 0 | 是 |
 | `settings-before-autoslay-111-20261202.txt` | 2026-12-02 07:35 | 否 | 0.3 | 0.111 自动局前设置哈希，测试后一致 | 是 |
+| `build-gate-111-lasting-20261202.log` | 2026-12-02 18:24 | 否 | 0.8 | 0.111 专用测试门构建：3 个警告、0 错误 | 是 |
+| `lasting-candy-111-console-20261202.log` | 2026-12-02 18:26 | 否 | 536.5 | 0.111.1 额外牌补测控制台：直接探针与真实路径 20 次；退出码 0 | 是 |
+| `lasting-candy-111-godot-20261202.log` | 2026-12-02 18:26 | 否 | 533.2 | 上述运行的完整 Godot 日志 | 是 |
+| `lasting-candy-111-exit-20261202.txt` | 2026-12-02 18:26 | 否 | 0.0 | 上述运行退出码 0 | 是 |
+| `settings-before-lasting-111-20261202.txt` | 2026-12-02 18:25 | 否 | 0.3 | 0.111.1 额外牌补测前设置哈希；测试后一致 | 是 |
+| `lasting-candy-111-result-20261202.md` | 2026-12-02 18:28 | 否 | 1.9 | 0.111.1 额外牌补测摘要、判据与限制 | 是 |
+| `AutoSlayGate111/Gate.cs` | 2026-12-02 18:24 | 否 | 28.1 | 0.111.1 专用测试门源码；加入额外牌探针、直接命令与 lasting 案例 | 是 |
+| `AutoSlayGate111/AutoSlayGate.csproj` | 2026-12-02 18:24 | 否 | 1.6 | 0.111.1 专用测试门工程 | 是 |
+| `AutoSlayGate111/mod_manifest.json` | 2026-12-02 18:24 | 否 | 0.3 | 测试门清单 | 是 |
 | `lasting-candy-scenario.txt` | 2026-12-02 07:10 | 否 | 0.4 | 额外牌直接探针与 20 次真实路径场景 | 是 |
 | `lasting-candy-direct-console-20261202.log` | 2026-12-02 07:10 | 否 | 269.0 | 旧版直接探针首次运行；用于确认命令注册与场景格式 | 否 |
 | `lasting-candy-new-console-20261202.log` | 2026-12-02 07:12 | 否 | 289.0 | 首次实机战斗场景；一次奖励未触发额外牌，保留为过程记录 | 否 |
