@@ -6,6 +6,7 @@
 
 | 放入时间 | 文件名 | 版本号 | 大小（KB） | 说明 |
 |---|---|---|---|---|
+| 2026-12-02 19:22 | `0.0.24/PrismaticGemFilter-0.0.24.zip` | 0.0.24 | 1021.5 | GitHub Release 安装包；含 DLL、PCK、清单，解压到 `mods/PrismaticGemFilter/`，SHA-256 `c10b32526346e17825d0be5bad806b9364a1adab2ee82b0c6c31f1415417f7ef` |
 | 2026-12-02 07:22 | `0.0.24/PrismaticGemFilter.dll` | 0.0.24 | 123.5 | Release 程序集，`FileVersion=0.0.24.0`，`ProductVersion=0.0.24+5b276149`；审计整改 |
 | 2026-12-02 07:22 | `0.0.24/mod_manifest.json` | 0.0.24 | 0.6 | 模组清单，`has_pck=true` |
 | 2026-12-02 07:22 | `0.0.24/PrismaticGemFilter.pck` | 0.0.24 | 982.2 | Mod 信息页 1∶1 封面 PCK，方案3，1200×1200 |
