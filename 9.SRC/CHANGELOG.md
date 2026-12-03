@@ -18,6 +18,7 @@
 
 - 0.114.0 与 0.111.1 的 `cards.json` 均含两张牌的官方标题；模组设置页继续从游戏 `cards` 表取卡名，不维护自行翻译。
 - 数据级与纯函数 55 项 PASS；0.114.0 无头加载 `entries=215`、`filtered=172`、`patches=2/2`、`schema=9`。
+- 最终 DLL SHA-256：`bafe081a766ee890456f20c492d5e78de0f4585b2018be795c0cea06866caeac`；`ProductVersion=0.0.26+d75eff3`。
 - 结果与证据见 `8.TEST/0.0.26/`。
 
 ## [0.0.25] - 2026-12-03
