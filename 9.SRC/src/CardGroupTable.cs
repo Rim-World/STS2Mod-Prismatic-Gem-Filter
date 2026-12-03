@@ -172,7 +172,7 @@ internal static class CardGroupTable
         ("forge", "THE_SMITH", "RegentCardPool"),
         ("forge", "WROUGHT_IN_WAR", "RegentCardPool"),
 
-        // star：28 张
+        // star：30 张
         ("star", "ALIGNMENT", "RegentCardPool"),
         ("star", "ASTRAL_PULSE", "RegentCardPool"),
         ("star", "BIG_BANG", "RegentCardPool"),
@@ -186,6 +186,7 @@ internal static class CardGroupTable
         ("star", "DYING_STAR", "RegentCardPool"),
         ("star", "GAMMA_BLAST", "RegentCardPool"),
         ("star", "GATHER_LIGHT", "RegentCardPool"),
+        ("star", "GENESIS", "RegentCardPool"),
         ("star", "GLOW", "RegentCardPool"),
         ("star", "GUIDING_STAR", "RegentCardPool"),
         ("star", "HIDDEN_CACHE", "RegentCardPool"),
@@ -200,6 +201,7 @@ internal static class CardGroupTable
         ("star", "SEVEN_STARS", "RegentCardPool"),
         ("star", "SHINING_STRIKE", "RegentCardPool"),
         ("star", "SOLAR_STRIKE", "RegentCardPool"),
+        ("star", "STARDUST", "RegentCardPool"),
         ("star", "THE_SMITH", "RegentCardPool"),
 
         // arrow：13 张

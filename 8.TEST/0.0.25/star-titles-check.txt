@@ -1,0 +1,30 @@
+## 5.STS2-114Reference
+eng  Genesis	Stardust
+zhs  创世纪	星尘
+zht  創世	星塵
+jpn  ジェネシス	星屑
+kor  창세	우주 먼지
+deu  Genese	Sternenstaub
+fra  Genèse	Poussière d'étoiles
+ita  Genesi	Polvere Stellare
+ptb  Gênesis	Poeira Estelar
+rus  Бытие	Звездная пыль
+pol  Początek	Gwiezdny pył
+esp  Primigenia	Polvo estelar
+spa  Génesis	Polvo de estrellas
+ind  Kejadian	Debu Bintang
+## 2.STS2-111Reference
+eng  Genesis	Stardust
+zhs  创世纪	星尘
+zht  創世	星塵
+jpn  ジェネシス	星屑
+kor  창세	우주 먼지
+deu  Genese	Sternenstaub
+fra  Genèse	Poussière d'étoiles
+ita  Genesi	Polvere Stellare
+ptb  Gênesis	Poeira Estelar
+rus  Бытие	Звездная пыль
+pol  Początek	Gwiezdny pył
+esp  Primigenia	Polvo estelar
+spa  Génesis	Polvo de estrellas
+ind  Kejadian	Debu Bintang

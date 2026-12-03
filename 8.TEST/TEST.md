@@ -4,6 +4,8 @@
 
 > 2026-12-01 04:46：非发布项验收已完成。A1/A2 用户验收；A3 跳过；A4、A5 六项与 A7 通过；A8 发布、A9 1000 次统计与 0.111.1 无宝石逐卡对照按用户决定跳过。0.0.18 的 0.111.1 启动日志未单独留存，A2 界面验收覆盖实际加载。
 
+`9.SRC` 已建立 0.0.25。2026-12-03 20:25 完成 Release 构建：0 警告 0 错误，DLL 126,976 字节，`FileVersion=0.0.25.0`。辉星牌补入「创世纪」（`GENESIS`）与「星尘」（`STARDUST`），成员 28 → 30；名单 213 行、去重 210 张；0.114.0 默认池 170，0.111.1 可见池 135。数据级与纯函数 48 项 PASS；14 种语言在 0.114.0 与 0.111.1 都有两张牌的官方标题。0.114.0 无头加载 `Version=0.0.25.0`、`entries=213`、`filtered=170`、`patches=2/2`、`schema=9`；日志就绪后由超时终止，退出码 124，不作为失败。0.111.1 的 0.0.25 实机未跑。
+
 `9.SRC` 已建立 0.0.24。2026-12-02 07:22 在源码提交 `5b276149` 后完成最终 Release 构建：0 警告 0 错误，DLL 126,464 字节，`FileVersion=0.0.24.0`，`ProductVersion=0.0.24+5b276149`，SHA-256 `2c9d96ad221d9ba6b797b158b89cbed76ce9f8380f293156471384356b2058ac`。0.114.0 无头加载为 `patches=2/2`、`groups=16/18`、`entries=211`、`filtered=168`、`exemptions=16`、`schema=9`。数据级与纯函数检查 41 项 PASS。额外牌直接探针中 `DEFRAGMENT` 被删除、`BARRICADE` 保留；真实遗物路径 20 次中 `ALL_IS_WELL` 被删除；无宝石对照两者都保留且无 `source=lasting_candy`。版本门禁反向构建因清单版本或程序集版本不一致失败，退出码 1。最终产物在提交后再次无头加载，`patches=2/2`；ready 后由测试清理主动结束，`HEADLESS_EXIT=1` 不是模组失败。0.111.1 的复测见下一段。
 
 2026-12-02 07:32 至 07:51 完成 0.0.24 的 0.111.1 复测。游戏 v0.111.1、RitsuLib 0.6.16；无头加载 `patches=2/2`、`groups=12/14`、`entries=173`、`filtered=133`、`exemptions=16`、`schema=9`、`pages=15`。持宝石自动局 66 条过滤，均为 `candidates=429 removed=106 kept=323 poolGate=27 otherPool=343`，无过滤失败；无宝石对照 0 条 `[filter]`；两局退出码均为 0。设置文件测试前后哈希一致。详情见 `3.DOCS/041-T-0.0.24-0.111复测.md`。
@@ -201,6 +203,20 @@ python 8.TEST/CI-CD/check-user-prompt.py --mode show
 - 正常过滤：3 条 `[filter]`，均为 `candidates=514 removed=127 kept=387`；`[filter] failed` 0 条；索引 1 次；6 条 `[rng]` 全部 `delta=0`；10,000 次 `CardFilter.Apply` 平均 10.89 µs，`FilterIndex.Get` 平均 504.0 ns。
 - 空候选回退：3 条 `filter abandoned`，回退候选 514 张；6 条 `[rng]` 全部 `delta=0`；索引 1 次；退出码 0。
 - 证据：`A10-result.txt`、`A10-114-normal-console.log`、`A10-114-empty-console.log`；分析见 `3.DOCS/028-T-A10边界回归.md`。
+
+## 0.0.25
+
+| 文件名 | 创建时间 | 是否清理 | 文件大小（KB） | 用途 | 引用和复用 |
+|---|---|---|---|---|---|
+| `build-0.0.25-20261203.log` | 2026-12-03 20:25 | 否 | 0.4 | Release 构建：0 警告 0 错误；DLL 126,976 字节；部署成功 | 是 |
+| `build-exit-20261203.txt` | 2026-12-03 20:25 | 否 | 0.0 | 构建退出码 0 | 是 |
+| `state-check-result.txt` | 2026-12-03 20:26 | 否 | 1.7 | 数据级与纯函数 48 项 PASS，`failures=0`；含星牌 30 张、两张新牌、池计数 | 是 |
+| `state-check-exit.txt` | 2026-12-03 20:26 | 否 | 0.0 | 数据级检查退出码 0 | 是 |
+| `state-check/Program.cs` | 2026-12-03 20:24 | 否 | 11.2 | 0.0.25 反射测试源码；新增 `GENESIS`、`STARDUST` 断言 | 是 |
+| `state-check/state-check.csproj` | 2026-12-03 20:24 | 否 | 1.7 | 上述测试工程 | 是 |
+| `star-titles-check.txt` | 2026-12-03 20:27 | 否 | 0.8 | 0.114.0 与 0.111.1 各 14 种语言的 `GENESIS.title`、`STARDUST.title` 对照 | 是 |
+| `load-headless-console.log` | 2026-12-03 20:28 | 否 | 386.7 | 0.114.0 无头加载：0.0.25、`entries=213`、`filtered=170`、补丁 2/2、schema=9 | 是 |
+| `load-headless-exit.txt` | 2026-12-03 20:28 | 否 | 0.0 | 无头进程由 75 秒超时终止，退出码 124；日志已就绪 | 是 |
 
 ## 0.0.24
 

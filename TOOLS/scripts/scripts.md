@@ -5,8 +5,8 @@
 | 文件名 | 放入时间 | 用途 | 依赖 | 输入 | 输出 | 版本 |
 |---|---|---|---|---|---|---|
 | `build-multiplayer-card-list.py` | 2026-11-15 07:38 | 从反编译源码与本地化文件生成多人模式限定卡牌的中文清单 | Python 3.14 | 反编译单文件 `sts2.decompiled.cs`、`card-index-eng-zhs.json`、`localization/zhs` | Markdown 表格 | 1.0 |
-| `build-card-group-table.py` | 2026-11-15 23:10 | 把卡牌名单 CSV 转成源码里的数据表，并可核对源码与 CSV 是否同步；生成前跑四道名单门禁 | Python 3.14，无第三方库 | `3.DOCS/024-卡牌名单/卡牌分组名单.csv`、`多人卡牌组.csv`；核对用参考库 `4.STS2-113.1Reference` | `9.SRC/src/CardGroupTable.cs` | 3.0 |
-| `render-card-list-doc.py` | 2026-11-24 00:49 | 从名单 CSV 与 `ExclusionTable.cs` 生成带「默认豁免」列的 Markdown 名单 | Python 3.14，无第三方库 | `3.DOCS/024-卡牌名单/*.csv`、`9.SRC/src/ExclusionTable.cs` | `3.DOCS/024-T-卡牌过滤名单.md` | 1.0 |
+| `build-card-group-table.py` | 2026-11-15 23:10 | 把卡牌名单 CSV 转成源码里的数据表，并可核对源码与 CSV 是否同步；生成前跑四道名单门禁 | Python 3.14，无第三方库 | `3.DOCS/024-卡牌名单/卡牌分组名单.csv`、`多人卡牌组.csv`；核对用参考库 `5.STS2-114Reference` | `9.SRC/src/CardGroupTable.cs` | 3.0 |
+| `render-card-list-doc.py` | 2026-11-24 00:49 | 从名单 CSV 与 `ExclusionTable.cs` 生成带「默认豁免」列的 Markdown 名单 | Python 3.14，无第三方库 | `3.DOCS/024-卡牌名单/*.csv`、`9.SRC/src/ExclusionTable.cs` | `3.DOCS/024-T-卡牌过滤名单.md` | 1.1 |
 | `check-localization-keys.py` | 2026-11-15 23:20 | 检查三份界面文案 JSON 的键集合是否一致，以及源码引用的键是否齐全、有无多余 | Python 3.14，无第三方库 | `9.SRC/localization/*.json`、`9.SRC/src/*.cs` | 控制台结论，退出码非零表示失败 | 1.0 |
 
 ## build-card-group-table.py
@@ -27,8 +27,8 @@ python TOOLS\scripts\build-card-group-table.py --check  # 只比对，不写盘
 
 | 序 | 核对 | 数据来源 |
 |---|---|---|
-| 1 | 每个标识在游戏 `cards` 表里都有 `<标识>.title` | `4.STS2-113.1Reference/localization/eng/cards.json` |
-| 2 | 稀有度不在 `Basic`、`Ancient`、`Token`、`Status`、`Curse`、`Event`、`Quest`、`None` 之内 | `4.STS2-113.1Reference/decompiled/MegaCrit.Sts2.Core.Models.Cards/*.cs` |
+| 1 | 每个标识在游戏 `cards` 表里都有 `<标识>.title` | `5.STS2-114Reference/localization/eng/cards.json` |
+| 2 | 稀有度不在 `Basic`、`Ancient`、`Token`、`Status`、`Curse`、`Event`、`Quest`、`None` 之内 | `5.STS2-114Reference/decompiled/MegaCrit.Sts2.Core.Models.Cards/*.cs` |
 | 3 | `MultiplayerConstraint` 为 `MultiplayerOnly` 的卡只出现在「多人卡牌」组 | 同上 |
 | 4 | 同时属于两个分组的卡只有 `BIG_BANG` 与 `THE_SMITH` | 名单本身 |
 
@@ -42,7 +42,7 @@ python TOOLS\scripts\build-card-group-table.py --check  # 只比对，不写盘
 - 类名转标识只处理无缩写的 PascalCase。若卡牌类名含连续大写（例如 `XYSomething`），生成的标识会错，需要人工确认。
 - 分组标识一旦发布不得改动，否则玩家存档里的键失效。
 - 第 4 条的允许集合写成脚本里的常量 `TWINS`。新增允许双组的卡要同时改那里，否则生成被拦下。
-- 第 2、3 条读的是参考库里的 0.113.1 反编译源码。换游戏版本后必须重跑，否则门禁结论还是旧版本的。
+- 第 2、3 条读的是参考库里的 0.114.0 反编译源码。换游戏版本后必须重跑，否则门禁结论还是旧版本的。
 - 参考库缺失时脚本照常生成，只是三道核对跳过。输出里会有一行「跳过…核对」。
 
 ## render-card-list-doc.py

@@ -26,8 +26,8 @@ LIST_DIR = ROOT / "3.DOCS" / "024-卡牌名单"
 OUTPUT = ROOT / "3.DOCS" / "024-T-卡牌过滤名单.md"
 EXCLUSION = ROOT / "9.SRC" / "src" / "ExclusionTable.cs"
 
-DOC_DATE = "2026-12-02"
-VERSION = "0.0.23"
+DOC_DATE = "2026-12-03"
+VERSION = "0.0.25"
 
 # 分组标识、中文界面名、判据、默认值。成员与张数从 CSV 读。
 GROUPS = OrderedDict([
@@ -43,7 +43,7 @@ GROUPS = OrderedDict([
     ("shiv", ("小刀牌", "引用 `Shiv`", "静默猎手")),
     ("poison", ("中毒牌", "`PoisonPower`", "静默猎手")),
     ("forge", ("铸造牌", "`ForgeVar` 或 `ForgeCmd`", "储君")),
-    ("star", ("辉星牌", "`StarsVar`、`CanonicalStarCost` 或星费响应", "储君")),
+    ("star", ("辉星牌", "`StarsVar`、`StarsPerTurn`、`CanonicalStarCost`、`HasStarCostX` 或星费响应", "储君")),
     ("arrow", ("箭矢牌", "`CardTag.Shoot`", "愚者")),
     ("impale", ("扎穿牌", "`ImpaledPower`", "愚者")),
     ("multiplayer", ("多人专属牌", "类名枚举", "跨 5 职业")),
@@ -337,6 +337,7 @@ def build():
         "- 0.0.19：新增虚无牌组 6 张，默认勾选、无默认豁免；默认池 157。",
         "- 0.0.20：辉星牌补入群星之子，成员由 27 张增至 28 张；默认池 158。",
         "- 0.0.23：中毒牌改为默认勾选；腐蚀波与弹跳药瓶默认豁免；默认池 168。",
+        "- 0.0.25：辉星牌补入创世纪与星尘，成员由 28 张增至 30 张；默认池 170。",
     ]
     return "\n".join(lines) + "\n"
 
