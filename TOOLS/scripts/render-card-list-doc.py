@@ -27,7 +27,7 @@ OUTPUT = ROOT / "3.DOCS" / "024-T-卡牌过滤名单.md"
 EXCLUSION = ROOT / "9.SRC" / "src" / "ExclusionTable.cs"
 
 DOC_DATE = "2026-12-03"
-VERSION = "0.0.26"
+VERSION = "0.0.27"
 
 # 分组标识、中文界面名、判据、默认值。成员与张数从 CSV 读。
 GROUPS = OrderedDict([
@@ -44,7 +44,7 @@ GROUPS = OrderedDict([
     ("poison", ("中毒牌", "`PoisonPower`", "静默猎手")),
     ("forge", ("铸造牌", "`ForgeVar`、`ForgeCmd`，或引用/强化 `SovereignBlade`", "储君")),
     ("star", ("辉星牌", "`StarsVar`、`StarsPerTurn`、`CanonicalStarCost`、`HasStarCostX` 或星费响应", "储君")),
-    ("arrow", ("箭矢牌", "`CardTag.Shoot`", "愚者")),
+    ("arrow", ("箭矢牌", "`CardTag.Shoot`、`AimPower`、`ArrowCmd` 或箭矢联动", "愚者")),
     ("impale", ("扎穿牌", "`ImpaledPower`", "愚者")),
     ("multiplayer", ("多人专属牌", "类名枚举", "跨 5 职业")),
     ("bugged", ("现版本有 bug 的牌", "类名枚举", "其他")),
@@ -86,7 +86,7 @@ DESCRIPTIONS = {
     "poison": "施加或消耗中毒",
     "forge": "铸造，强化君王之剑",
     "star": "消耗或产生辉星",
-    "arrow": "发射箭矢",
+    "arrow": "发射箭矢，或获得瞄准、箭矢位",
     "impale": "施加或消耗扎穿",
     "multiplayer": "只在多人模式中出现",
     "bugged": "别的职业获取时效果异常",
@@ -333,6 +333,14 @@ def build():
         "- 0.114.0 默认过滤池由 170 张增至 172 张；0.111.1 可见池由 135 张增至 137 张。",
         "- Token「君王之剑」与多人限定「锤子时间」仍按 SP-023、SP-014 不放入本组；设置架构版本仍为 9。",
         "",
+        "## 0.0.27 名单变化",
+        "",
+        "- 2026-12-03 按用户报告补入「箭术」（`ARCHERY`）、「不喜欢你」（`DISLIKE_YOU`）与「呼哨箭矢」（`WHISTLING_ARROWS`）。",
+        "- 同一轮扫描又补入「绷紧」（`BRACE`）、「磨砺」（`HONING`）、「搭箭」（`NOCK`）、「寂灭」（`QUIETUS`）、「箭袋」（`QUIVER`）、「炫技」（`SHOW_OFF`）与「呀！」（`YAH`）。",
+        "- 判据扩为 `CardTag.Shoot`、`AimPower`、`ArrowCmd` 或其他直接箭矢联动；不再只按 `CardTag.Shoot` 生成。",
+        "- 箭矢牌由 13 张增至 23 张；名单由 215 行增至 225 行，去重由 212 张增至 222 张。",
+        "- 0.114.0 默认过滤池由 172 张增至 182 张；0.111.1 可见池仍为 137 张。设置架构版本仍为 9。",
+        "",
         "## 名单变化历史",
         "",
         "- 0.0.5：剔除初始牌与先古牌；多人限定卡移入「多人卡牌」组；铸剑与辉星改为默认勾选。",
@@ -347,6 +355,7 @@ def build():
         "- 0.0.23：中毒牌改为默认勾选；腐蚀波与弹跳药瓶默认豁免；默认池 168。",
         "- 0.0.25：辉星牌补入创世纪与星尘，成员由 28 张增至 30 张；默认池 170。",
         "- 0.0.26：铸造牌补入招架与剑圣，成员由 11 张增至 13 张；默认池 172。",
+        "- 0.0.27：箭矢牌补入十张联动牌，成员由 13 张增至 23 张；默认池 182。",
     ]
     return "\n".join(lines) + "\n"
 

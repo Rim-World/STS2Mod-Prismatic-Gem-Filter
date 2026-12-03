@@ -206,7 +206,7 @@ internal static class CardGroupTable
         ("star", "STARDUST", "RegentCardPool"),
         ("star", "THE_SMITH", "RegentCardPool"),
 
-        // arrow：13 张
+        // arrow：23 张
         ("arrow", "ARROW_STAB", "FoolCardPool"),
         ("arrow", "BLOSSOM_SHOT", "FoolCardPool"),
         ("arrow", "FLORESCENCE", "FoolCardPool"),
@@ -220,6 +220,16 @@ internal static class CardGroupTable
         ("arrow", "REPEAT_SHOT", "FoolCardPool"),
         ("arrow", "SKY_SHOT", "FoolCardPool"),
         ("arrow", "TRICK_SHOT", "FoolCardPool"),
+        ("arrow", "ARCHERY", "FoolCardPool"),
+        ("arrow", "BRACE", "FoolCardPool"),
+        ("arrow", "DISLIKE_YOU", "FoolCardPool"),
+        ("arrow", "HONING", "FoolCardPool"),
+        ("arrow", "NOCK", "FoolCardPool"),
+        ("arrow", "QUIETUS", "FoolCardPool"),
+        ("arrow", "QUIVER", "FoolCardPool"),
+        ("arrow", "SHOW_OFF", "FoolCardPool"),
+        ("arrow", "WHISTLING_ARROWS", "FoolCardPool"),
+        ("arrow", "YAH", "FoolCardPool"),
 
         // impale：10 张
         ("impale", "BOW_SMACK", "FoolCardPool"),

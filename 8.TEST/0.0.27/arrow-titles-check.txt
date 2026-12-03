@@ -1,0 +1,4 @@
+LANGUAGES=deu eng esp fra ind ita jpn kor pol ptb rus spa zhs zht
+TITLES=10 per language
+MISSING=none
+RESULT=PASS
