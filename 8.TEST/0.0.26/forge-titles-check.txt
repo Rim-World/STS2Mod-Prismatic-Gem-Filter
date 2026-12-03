@@ -1,0 +1,30 @@
+## 5.STS2-114Reference
+eng  Parry	Sword Sage
+zhs  招架	剑圣
+zht  招架	劍聖
+jpn  パリィ	剣聖
+kor  쳐내기	검성
+deu  Parieren	Schwertmeister
+fra  Parade	Sage à l'épée
+ita  Controparata	Maestro Spadaccino
+ptb  Aparar	Mestre Espadachim
+rus  Парирование	Мастер меча
+pol  Riposta	Mistrz miecza
+esp  Desvío	Espadachín sabio
+spa  Parada	Maestro espadachín
+ind  Tangkis	Pendekar Pedang
+## 2.STS2-111Reference
+eng  Parry	Sword Sage
+zhs  招架	剑圣
+zht  招架	劍聖
+jpn  パリィ	剣聖
+kor  쳐내기	검성
+deu  Parieren	Schwertmeister
+fra  Parade	Sage à l'épée
+ita  Controparata	Maestro Spadaccino
+ptb  Aparar	Mestre Espadachim
+rus  Парирование	Мастер меча
+pol  Riposta	Mistrz miecza
+esp  Desvío	Espadachín sabio
+spa  Parada	Maestro espadachín
+ind  Tangkis	Pendekar Pedang

@@ -1,0 +1,57 @@
+SentryGodotInitializer: Sentry GDExtension not loaded in this process; skipping. If you see this in a running game (not during project export or IDE script analysis), check Godot's log for extension load failures.
+PASS group count 18
+PASS default groups 18
+PASS default enabled 16
+PASS visible 114 18
+PASS visible 111 14
+PASS visible entries 114 215
+PASS visible entries 111 177
+PASS default excluded 172
+PASS default pool 114 == default excluded
+PASS default pool 111 137
+PASS pool 111 has no hidden Fool entry
+PASS explicit exemptions 16
+PASS explicit exemptions unique
+PASS explicit exemptions sorted
+PASS visible 111 exemptions 14
+PASS multiplayer 114 12 / 111 11
+PASS no hidden group visible on 111
+PASS group member counts
+PASS star has 30 members
+PASS star has Genesis
+PASS star has Stardust
+PASS forge has Parry
+PASS forge has Sword Sage
+PASS forge has 13 members
+PASS Parry not default exempt
+PASS Sword Sage not default exempt
+PASS default pool has Parry
+PASS default pool has Sword Sage
+PASS Genesis not default exempt
+PASS Stardust not default exempt
+PASS default pool has Genesis
+PASS default pool has Stardust
+PASS pool group off empty
+PASS pool group on 8
+PASS pool group on exemption 7
+PASS pool cross-group BIG_BANG
+PASS pool cross-group exemption
+PASS set exemption sorted add
+PASS set exemption remove
+PASS set exemption input untouched
+PASS set group preserves source
+PASS set group fills defaults
+PASS missing group key uses default
+PASS count in pool
+PASS CardFilter keeps own-pool excluded card
+PASS CardFilter keeps non-excluded card
+PASS CardFilter removes other-pool excluded card
+PASS CardFilter stats candidates
+PASS CardFilter stats removed
+PASS CardFilter stats kept
+PASS CardFilter stats pool gate
+PASS CardFilter stats other pool
+PASS LastingCandy patch has one target
+PASS LastingCandy patch target signature
+PASS LastingCandy patch optional
+failures=0

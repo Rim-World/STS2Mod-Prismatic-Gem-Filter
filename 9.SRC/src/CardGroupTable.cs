@@ -159,16 +159,18 @@ internal static class CardGroupTable
         ("poison", "POISONED_STAB", "SilentCardPool"),
         ("poison", "SNAKEBITE", "SilentCardPool"),
 
-        // forge：11 张
+        // forge：13 张
         ("forge", "BEAT_INTO_SHAPE", "RegentCardPool"),
         ("forge", "BIG_BANG", "RegentCardPool"),
         ("forge", "BULWARK", "RegentCardPool"),
         ("forge", "CONQUEROR", "RegentCardPool"),
         ("forge", "FURNACE", "RegentCardPool"),
+        ("forge", "PARRY", "RegentCardPool"),
         ("forge", "REFINE_BLADE", "RegentCardPool"),
         ("forge", "SEEKING_EDGE", "RegentCardPool"),
         ("forge", "SPOILS_OF_BATTLE", "RegentCardPool"),
         ("forge", "SUMMON_FORTH", "RegentCardPool"),
+        ("forge", "SWORD_SAGE", "RegentCardPool"),
         ("forge", "THE_SMITH", "RegentCardPool"),
         ("forge", "WROUGHT_IN_WAR", "RegentCardPool"),
 
