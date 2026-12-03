@@ -18,7 +18,8 @@
 ### Notes
 
 - 0.114.0 的 14 种语言 `cards.json` 均含十张牌的官方标题；模组设置页继续从游戏 `cards` 表取卡名，不维护自行翻译。
-- 数据级与纯函数 69 项 PASS；0.114.0 无头加载结果在最终构建后回填。
+- 数据级与纯函数 69 项 PASS；0.114.0 无头加载 `entries=225`、`filtered=182`、`patches=2/2`、`schema=9`。
+- 最终 DLL SHA-256：`bbf00cf6e8c904fbdf44e9e122db890d22cf9a1b456e8c1c0e77deddd1031260`；`ProductVersion=0.0.27+143edcab`。
 - 结果与证据见 `8.TEST/0.0.27/`。
 
 ## [0.0.26] - 2026-12-03
