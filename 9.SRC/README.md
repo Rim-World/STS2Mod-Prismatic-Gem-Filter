@@ -8,7 +8,7 @@ Slay the Spire 2 模组。玩家持有遗物「棱彩宝石」时，按玩家勾
 作者：
 - steam@再玩小卡组找人弄你
 - github@Rim-World
-许可：MIT
+许可：MITNC-1.0（MIT + No Claude，源码可用，非 OSI 开源许可）
 
 ## 状态
 
@@ -150,4 +150,4 @@ dotnet build PrismaticGemFilter.csproj -c Release "/p:Sts2Dir=D:\Steam\steamapps
 
 ## 许可
 
-MIT。
+本项目原创代码与文档采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可，许可证全文见 [LICENSE](../LICENSE)。该许可基于 MIT 风格条款，排除了 Anthropic, PBC 及其关联方，并要求衍生作品保留相同的排除条款；它是源码可用许可，不是 OSI 认可的开源许可。
