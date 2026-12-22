@@ -35,16 +35,12 @@ OUTPUT = ROOT / "9.SRC" / "src" / "CardGroupTable.cs"
 
 # 卡名核对用的参考文件。只用来验证「类名转标识」这一步没转错，不参与生成。
 # 找不到时脚本给出提示并跳过，不阻断生成。
-REF_CARDS = Path(
-    r"C:\Users\13167\Desktop\Mod\STS2-Reference\5.STS2-114Reference\localization\eng\cards.json"
-)
+REF_ROOT = ROOT.parent / "STS2-Reference" / "01-References" / "STS2" / "v0.114.0"
+REF_CARDS = REF_ROOT / "localization" / "eng" / "cards.json"
 
 # 稀有度与多人限制的核对来源：0.114.0 的反编译卡牌源码。
 # 同样在找不到时跳过，不阻断生成。
-REF_CARD_CLASSES = Path(
-    r"C:\Users\13167\Desktop\Mod\STS2-Reference\5.STS2-114Reference\decompiled"
-    r"\MegaCrit.Sts2.Core.Models.Cards"
-)
+REF_CARD_CLASSES = REF_ROOT / "decompiled" / "MegaCrit.Sts2.Core.Models.Cards"
 
 # 这些稀有度不会进入发牌候选，名单里不得出现。见 SPEC 的 SP-023。
 BANNED_RARITIES = {

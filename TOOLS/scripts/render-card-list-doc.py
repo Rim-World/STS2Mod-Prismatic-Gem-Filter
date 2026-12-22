@@ -227,7 +227,7 @@ def build():
         "",
         f"- 当前版本：{VERSION}（{DOC_DATE}）",
         "- 游戏版本：0.114.0（提交 `a7b9a9c0`，2026-11-25）",
-        "- 数据来源：`C:\\Users\\13167\\Desktop\\Mod\\STS2-Reference\\5.STS2-114Reference`",
+        "- 数据来源：`C:\\Users\\13167\\Desktop\\Mod\\STS2-Reference\\01-References\\STS2\\v0.114.0`",
         "- 名单来源：`3.DOCS/024-卡牌名单/` 下的三份 CSV；本文件由 `TOOLS/scripts/render-card-list-doc.py` 生成，不要手改表格。",
         "- 默认豁免来源：`9.SRC/src/ExclusionTable.cs` 的 `ExplicitExemptionKeysValue`。",
         f"- 条目：{len(rows)} 行，去重 {len({row['entry'] for row in rows})} 张，跨组重复 {len(duplicate_rows)} 条；token 卡牌 {len(load_csv(LIST_DIR / 'Token卡牌附表.csv'))} 条单列于文末。",

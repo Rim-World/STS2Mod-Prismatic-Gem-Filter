@@ -8,7 +8,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="PrismaticGemFilter" HintPath="..\..\..\9.SRC\bin\Release\PrismaticGemFilter.dll" Private="true" />
-    <Reference Include="sts2" HintPath="C:\Users\13167\Desktop\Mod\STS2-Reference\2.STS2-111Reference\assemblies\sts2.dll" Private="true" />
+    <Reference Include="sts2" HintPath="C:\Users\13167\Desktop\Mod\STS2-Reference\01-References\STS2\v0.111.1\assemblies\sts2.dll" Private="true" />
     <Reference Include="GodotSharp" HintPath="C:\Game\Steam\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64\GodotSharp.dll" Private="true" />
     <Reference Include="0Harmony" HintPath="C:\Game\Steam\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64\0Harmony.dll" Private="true" />
     <Reference Include="SmartFormat" HintPath="C:\Game\Steam\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64\SmartFormat.dll" Private="true" />
